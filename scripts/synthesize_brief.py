@@ -18,12 +18,57 @@ import hashlib
 import json
 import os
 import pathlib
+import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE_PATH = ROOT / "data" / "synthesis_cache.json"
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
-API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+PREFERRED_MODEL = os.environ.get("GEMINI_MODEL", "").strip()
+MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
+
+
+def _resolve_model(api_key: str) -> str:
+    if PREFERRED_MODEL:
+        return PREFERRED_MODEL
+    try:
+        req = urllib.request.Request(MODELS_URL, headers={"x-goog-api-key": api_key})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        available = [
+            m["name"].split("/", 1)[-1]
+            for m in (data.get("models") or [])
+            if "generateContent" in (m.get("supportedGenerationMethods") or [])
+            and "gemini" in m.get("name", "").lower()
+        ]
+        # Prefer newest stable flash models first, excluding tts/image/audio/thinking-only/lite-preview
+        skip = ("tts", "image", "audio", "live", "embedding", "imagen", "veo", "aqa", "learnlm")
+        flash = [m for m in available if "flash" in m and not any(s in m for s in skip)]
+        print(f"[synthesize_brief] available flash models: {flash[:10]}", flush=True)
+        for pref in (
+            "gemini-2.5-flash",
+            "gemini-3-flash-preview",
+            "gemini-3.0-flash",
+            "gemini-2.5-flash-lite",
+            "gemini-2.0-flash",
+            "gemini-2.0-flash-001",
+            "gemini-1.5-flash",
+        ):
+            if pref in flash:
+                return pref
+        # Otherwise pick highest-version non-preview flash model if available
+        stable_flash = sorted([m for m in flash if "preview" not in m and "exp" not in m], reverse=True)
+        if stable_flash:
+            return stable_flash[0]
+        if flash:
+            return sorted(flash, reverse=True)[0]
+        if available:
+            return available[0]
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="ignore")[:300]
+        print(f"[synthesize_brief] ListModels HTTP {exc.code}: {body}", flush=True)
+    except Exception as exc:
+        print(f"[synthesize_brief] ListModels failed: {exc}", flush=True)
+    return "gemini-2.5-flash"
 
 
 def _load_cache() -> dict:
@@ -58,7 +103,7 @@ def _signature(story: dict) -> str:
     return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
 
 
-def _call_gemini(api_key: str, batch: list[dict]) -> list[dict]:
+def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]:
     compact_inputs = []
     for s in batch:
         angles = (s.get("perspectives") or {}).get("angles") or []
@@ -111,8 +156,9 @@ def _call_gemini(api_key: str, batch: list[dict]) -> list[dict]:
         }
     ).encode("utf-8")
 
+    api_url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
     req = urllib.request.Request(
-        API_URL,
+        api_url,
         data=body,
         headers={
             "Content-Type": "application/json",
@@ -120,7 +166,7 @@ def _call_gemini(api_key: str, batch: list[dict]) -> list[dict]:
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=45) as resp:
+    with urllib.request.urlopen(req, timeout=60) as resp:
         data = json.loads(resp.read().decode("utf-8"))
 
     candidates = data.get("candidates") or []
@@ -205,11 +251,14 @@ def synthesize_stories(articles: list[dict], max_stories: int = 20) -> int:
             s["_syn_sig"] = sig
             to_call.append(s)
 
+    model_name = _resolve_model(api_key)
+    print(f"[synthesize_brief] using model: {model_name}", flush=True)
+
     # Batch 4 stories per Gemini call to keep latency & JSON accuracy sharp
     for i in range(0, len(to_call), 4):
         batch = to_call[i : i + 4]
         try:
-            results = _call_gemini(api_key, batch)
+            results = _call_gemini(api_key, model_name, batch)
             by_id = {str(r.get("id")): r for r in results if isinstance(r, dict)}
             for s in batch:
                 sig = s.pop("_syn_sig", "")
@@ -219,11 +268,16 @@ def synthesize_stories(articles: list[dict], max_stories: int = 20) -> int:
                     if sig:
                         cache[sig] = syn
                     applied += 1
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="ignore")[:300]
+            print(f"[synthesize_brief] batch HTTP {exc.code}: {body}", flush=True)
+            for s in batch:
+                s.pop("_syn_sig", None)
         except Exception as exc:
             print(f"[synthesize_brief] batch error: {exc}", flush=True)
             for s in batch:
                 s.pop("_syn_sig", None)
 
     _save_cache(cache)
-    print(f"[synthesize_brief] synthesized {applied}/{len(targets)} top stories ({MODEL})", flush=True)
+    print(f"[synthesize_brief] synthesized {applied}/{len(targets)} top stories ({model_name})", flush=True)
     return applied
