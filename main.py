@@ -114,6 +114,16 @@ def refresh_if_needed(force: bool = False) -> dict:
     remote = _pull_remote_latest(payload, force=force)
     if remote is not None:
         payload = remote
+        if not _is_stale(payload) and int(payload.get("ai_synthesized_count") or 0) > 0:
+            return payload
+
+    # Keep current AI-synthesized edition intact when Cloud Run itself has no GEMINI_API_KEY
+    if (
+        not _is_stale(payload)
+        and int(payload.get("ai_synthesized_count") or 0) > 0
+        and not (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY"))
+    ):
+        return payload
 
     now_ts = time.time()
     if not force and not _is_stale(payload):
