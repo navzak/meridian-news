@@ -1,11 +1,11 @@
 {
-  "generated_at_ist": "2026-12-26T09:08:05.217207+05:30",
-  "generated_label_ist": "26 Dec 2026, 09:08 IST",
+  "generated_at_ist": "2026-12-26T09:09:52.904449+05:30",
+  "generated_label_ist": "26 Dec 2026, 09:09 IST",
   "edition_id": "2026-12-26-am",
   "edition": "morning",
   "boundary_ist": "2026-12-26T06:15:00+05:30",
   "schedule_ist": "06:45 AM & 09:00 PM IST",
-  "story_count": 144,
+  "story_count": 143,
   "top_count": 22,
   "noise_dropped": 3,
   "live_sources": [
@@ -49,9 +49,9 @@
     "Times of India",
     "India Today"
   ],
-  "multi_view_count": 35,
+  "multi_view_count": 36,
   "ai_synthesized_count": 0,
-  "new_count": 144,
+  "new_count": 143,
   "ongoing_count": 0,
   "articles": [
     {
@@ -231,7 +231,7 @@
         "Bloomberg"
       ],
       "published": "2026-12-26T07:02:40+05:30",
-      "relevanceScore": 29.74,
+      "relevanceScore": 29.73,
       "tier": "top"
     },
     {
@@ -405,7 +405,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T01:53:39+05:30",
-      "relevanceScore": 27.41,
+      "relevanceScore": 27.4,
       "tier": "top"
     },
     {
@@ -577,7 +577,7 @@
         "Malayala Manorama"
       ],
       "published": "2026-12-26T06:53:24+05:30",
-      "relevanceScore": 27.01,
+      "relevanceScore": 27.0,
       "tier": "top"
     },
     {
@@ -659,7 +659,7 @@
         "TIME"
       ],
       "published": "2026-12-26T01:27:08+05:30",
-      "relevanceScore": 24.61,
+      "relevanceScore": 24.6,
       "tier": "top"
     },
     {
@@ -749,7 +749,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T07:27:24+05:30",
-      "relevanceScore": 24.03,
+      "relevanceScore": 24.02,
       "tier": "top"
     },
     {
@@ -831,7 +831,7 @@
         "TIME"
       ],
       "published": "2026-12-25T22:13:36+05:30",
-      "relevanceScore": 23.9,
+      "relevanceScore": 23.89,
       "tier": "top"
     },
     {
@@ -1113,7 +1113,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T21:58:33+05:30",
-      "relevanceScore": 19.75,
+      "relevanceScore": 19.74,
       "tier": "top"
     },
     {
@@ -1253,7 +1253,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:24:06+05:30",
-      "relevanceScore": 17.98,
+      "relevanceScore": 17.97,
       "tier": "top"
     },
     {
@@ -1311,7 +1311,7 @@
         "Mint"
       ],
       "published": "2026-12-26T07:10:50+05:30",
-      "relevanceScore": 17.77,
+      "relevanceScore": 17.76,
       "tier": "top"
     },
     {
@@ -1377,7 +1377,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:21:09+05:30",
-      "relevanceScore": 17.75,
+      "relevanceScore": 17.74,
       "tier": "top"
     },
     {
@@ -1493,7 +1493,65 @@
         "The Hindu"
       ],
       "published": "2026-12-26T03:00:16+05:30",
-      "relevanceScore": 16.85,
+      "relevanceScore": 16.84,
+      "tier": "top"
+    },
+    {
+      "id": "live-1e17f64bdaee",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 09:00 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Rahul Gandhi’s campaign has a long road ahead to halt the BJP’s juggernaut",
+      "dek": "Rahul Gandhi seems to have emerged as the face of Opposition, but he faces challenge of building an alternative to Modi government",
+      "details": {
+        "whenWhere": "26 Dec, 09:00 IST",
+        "paragraphs": [
+          "Rahul Gandhi seems to have emerged as the face of Opposition, but he faces challenge of building an alternative to Modi government"
+        ]
+      },
+      "perspectives": {
+        "note": "Diverse coverage from 1 other outlet",
+        "angles": [
+          {
+            "source": "The Hindu",
+            "region": "India",
+            "stance": "Primary report",
+            "title": "Rahul Gandhi’s campaign has a long road ahead to halt the BJP’s juggernaut",
+            "summary": "Rahul Gandhi seems to have emerged as the face of Opposition, but he faces challenge of building an alternative to Modi government",
+            "url": "https://www.thehindu.com/news/national/rahul-gandhis-campaign-has-a-long-road-ahead-to-halt-the-bjps-juggernaut/article71851466.ece"
+          },
+          {
+            "source": "Hindustan Times",
+            "region": "India · National",
+            "stance": "India · National",
+            "title": "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India",
+            "summary": "Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.",
+            "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-targets-bjp-after-former-up-mla-seeks-reservation-free-india-101798205427470.html"
+          }
+        ],
+        "analysis": ""
+      },
+      "impact": null,
+      "bullets": [
+        "Rahul Gandhi seems to have emerged as the face of Opposition, but he faces challenge of building an alternative to Modi government"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhis-campaign-has-a-long-road-ahead-to-halt-the-bjps-juggernaut/article71851466.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T09:00:25+05:30",
+      "relevanceScore": 16.77,
       "tier": "top"
     },
     {
@@ -1676,7 +1734,7 @@
       ],
       "published": "2026-12-25T18:56:38+05:30",
       "relevanceScore": 15.2,
-      "tier": "top"
+      "tier": "wire"
     },
     {
       "id": "live-b9d6a52a60bd",
@@ -1849,7 +1907,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:25:52+05:30",
-      "relevanceScore": 14.57,
+      "relevanceScore": 14.56,
       "tier": "wire"
     },
     {
@@ -1965,7 +2023,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T03:19:14+05:30",
-      "relevanceScore": 14.02,
+      "relevanceScore": 14.01,
       "tier": "wire"
     },
     {
@@ -2139,7 +2197,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:26:04+05:30",
-      "relevanceScore": 13.39,
+      "relevanceScore": 13.38,
       "tier": "wire"
     },
     {
@@ -2197,7 +2255,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:34:18+05:30",
-      "relevanceScore": 13.2,
+      "relevanceScore": 13.19,
       "tier": "wire"
     },
     {
@@ -2255,7 +2313,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:34:00+05:30",
-      "relevanceScore": 13.2,
+      "relevanceScore": 13.19,
       "tier": "wire"
     },
     {
@@ -2295,7 +2353,7 @@
         "Business Standard"
       ],
       "published": "2026-12-25T23:06:53+05:30",
-      "relevanceScore": 13.1,
+      "relevanceScore": 13.09,
       "tier": "wire"
     },
     {
@@ -2335,7 +2393,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:37:05+05:30",
-      "relevanceScore": 12.19,
+      "relevanceScore": 12.18,
       "tier": "wire"
     },
     {
@@ -2374,7 +2432,7 @@
         "Mint"
       ],
       "published": "2026-12-26T04:49:10+05:30",
-      "relevanceScore": 11.75,
+      "relevanceScore": 11.74,
       "tier": "wire"
     },
     {
@@ -2519,7 +2577,44 @@
         "Mint"
       ],
       "published": "2026-12-26T07:29:53+05:30",
-      "relevanceScore": 11.54,
+      "relevanceScore": 11.53,
+      "tier": "wire"
+    },
+    {
+      "id": "live-3ca5f0a37332",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 08:02 IST",
+      "topic": "international",
+      "segments": [],
+      "subtopic": "International",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
+      "dek": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea.",
+      "details": {
+        "whenWhere": "26 Dec, 08:02 IST",
+        "paragraphs": [
+          "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
+      "tags": [
+        "International",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T08:02:54+05:30",
+      "relevanceScore": 11.45,
       "tier": "wire"
     },
     {
@@ -2558,7 +2653,7 @@
         "Mint"
       ],
       "published": "2026-12-26T06:30:19+05:30",
-      "relevanceScore": 11.32,
+      "relevanceScore": 11.31,
       "tier": "wire"
     },
     {
@@ -2595,7 +2690,7 @@
         "Bloomberg"
       ],
       "published": "2026-12-26T03:43:06+05:30",
-      "relevanceScore": 10.51,
+      "relevanceScore": 10.5,
       "tier": "wire"
     },
     {
@@ -2634,44 +2729,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T21:21:21+05:30",
-      "relevanceScore": 10.51,
-      "tier": "wire"
-    },
-    {
-      "id": "live-3ca5f0a37332",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 08:02 IST",
-      "topic": "international",
-      "segments": [],
-      "subtopic": "International",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/trade.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
-      "dek": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea.",
-      "details": {
-        "whenWhere": "26 Dec, 08:02 IST",
-        "paragraphs": [
-          "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members in the State, has protected thousands of nests and helped release lakhs of hatchlings into the sea."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
-      "tags": [
-        "International",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T08:02:54+05:30",
-      "relevanceScore": 10.26,
+      "relevanceScore": 10.5,
       "tier": "wire"
     },
     {
@@ -2710,7 +2768,7 @@
         "Mint"
       ],
       "published": "2026-12-25T20:04:06+05:30",
-      "relevanceScore": 10.23,
+      "relevanceScore": 10.22,
       "tier": "wire"
     },
     {
@@ -2747,7 +2805,7 @@
         "Financial Times"
       ],
       "published": "2026-12-26T07:30:09+05:30",
-      "relevanceScore": 10.14,
+      "relevanceScore": 10.13,
       "tier": "wire"
     },
     {
@@ -2784,7 +2842,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T07:05:39+05:30",
-      "relevanceScore": 10.05,
+      "relevanceScore": 10.04,
       "tier": "wire"
     },
     {
@@ -2821,7 +2879,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:39:43+05:30",
-      "relevanceScore": 9.96,
+      "relevanceScore": 9.95,
       "tier": "wire"
     },
     {
@@ -2879,7 +2937,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T07:31:31+05:30",
-      "relevanceScore": 9.95,
+      "relevanceScore": 9.94,
       "tier": "wire"
     },
     {
@@ -2916,7 +2974,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T05:41:02+05:30",
-      "relevanceScore": 9.74,
+      "relevanceScore": 9.73,
       "tier": "wire"
     },
     {
@@ -3029,7 +3087,7 @@
         "Mint"
       ],
       "published": "2026-12-26T06:00:19+05:30",
-      "relevanceScore": 9.41,
+      "relevanceScore": 9.4,
       "tier": "wire"
     },
     {
@@ -3068,7 +3126,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T06:59:49+05:30",
-      "relevanceScore": 9.33,
+      "relevanceScore": 9.32,
       "tier": "wire"
     },
     {
@@ -3111,6 +3169,80 @@
       "tier": "wire"
     },
     {
+      "id": "live-3095b25adc8a",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 09:04 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "23 juveniles escape from Korba observation home, search on",
+      "dek": "The breakout occurred around 5 p.m. on December 25 at the juvenile observation home in Kohadiya, which falls under the CSEB police outpost and the Civil Lines police station limits, an official said",
+      "details": {
+        "whenWhere": "26 Dec, 09:04 IST",
+        "paragraphs": [
+          "The breakout occurred around 5 p.m. on December 25 at the juvenile observation home in Kohadiya, which falls under the CSEB police outpost and the Civil Lines police station limits, an official said"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "The breakout occurred around 5 p.m. on December 25 at the juvenile observation home in Kohadiya, which falls under the CSEB police outpost and the Civil Lines police station limits, an official said"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/juveniles-escape-from-korba-observation-home-updates/article71858354.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T09:04:52+05:30",
+      "relevanceScore": 9.08,
+      "tier": "wire"
+    },
+    {
+      "id": "live-abd776ba8040",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 08:52 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
+      "dek": "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis",
+      "details": {
+        "whenWhere": "26 Dec, 08:52 IST",
+        "paragraphs": [
+          "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T08:52:35+05:30",
+      "relevanceScore": 9.04,
+      "tier": "wire"
+    },
+    {
       "id": "live-9377956bd59e",
       "edition": "morning",
       "status": "new",
@@ -3144,7 +3276,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-26T08:50:55+05:30",
-      "relevanceScore": 9.04,
+      "relevanceScore": 9.03,
       "tier": "wire"
     },
     {
@@ -3181,7 +3313,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T08:26:29+05:30",
-      "relevanceScore": 8.95,
+      "relevanceScore": 8.94,
       "tier": "wire"
     },
     {
@@ -3292,7 +3424,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:58:56+05:30",
-      "relevanceScore": 8.63,
+      "relevanceScore": 8.62,
       "tier": "wire"
     },
     {
@@ -3329,44 +3461,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:59:01+05:30",
-      "relevanceScore": 8.49,
-      "tier": "wire"
-    },
-    {
-      "id": "live-abd776ba8040",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 06:14 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
-      "dek": "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis",
-      "details": {
-        "whenWhere": "26 Dec, 06:14 IST",
-        "paragraphs": [
-          "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T06:14:27+05:30",
-      "relevanceScore": 8.46,
+      "relevanceScore": 8.48,
       "tier": "wire"
     },
     {
@@ -3403,7 +3498,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:10:44+05:30",
-      "relevanceScore": 8.45,
+      "relevanceScore": 8.44,
       "tier": "wire"
     },
     {
@@ -3440,7 +3535,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:34:17+05:30",
-      "relevanceScore": 8.4,
+      "relevanceScore": 8.39,
       "tier": "wire"
     },
     {
@@ -3514,7 +3609,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:37:29+05:30",
-      "relevanceScore": 8.19,
+      "relevanceScore": 8.18,
       "tier": "wire"
     },
     {
@@ -3551,7 +3646,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:30:04+05:30",
-      "relevanceScore": 8.16,
+      "relevanceScore": 8.15,
       "tier": "wire"
     },
     {
@@ -3662,7 +3757,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T21:17:53+05:30",
-      "relevanceScore": 7.9,
+      "relevanceScore": 7.89,
       "tier": "wire"
     },
     {
@@ -3736,7 +3831,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:48:08+05:30",
-      "relevanceScore": 7.79,
+      "relevanceScore": 7.78,
       "tier": "wire"
     },
     {
@@ -3810,7 +3905,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T20:37:09+05:30",
-      "relevanceScore": 7.75,
+      "relevanceScore": 7.74,
       "tier": "wire"
     },
     {
@@ -3884,7 +3979,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:16:02+05:30",
-      "relevanceScore": 7.53,
+      "relevanceScore": 7.52,
       "tier": "wire"
     },
     {
@@ -4069,7 +4164,7 @@
         "Mint"
       ],
       "published": "2026-12-25T21:15:13+05:30",
-      "relevanceScore": 7.49,
+      "relevanceScore": 7.48,
       "tier": "wire"
     },
     {
@@ -4143,7 +4238,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T01:21:22+05:30",
-      "relevanceScore": 7.39,
+      "relevanceScore": 7.38,
       "tier": "wire"
     },
     {
@@ -4180,7 +4275,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:34:38+05:30",
-      "relevanceScore": 7.34,
+      "relevanceScore": 7.33,
       "tier": "wire"
     },
     {
@@ -4217,7 +4312,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T01:02:15+05:30",
-      "relevanceScore": 7.32,
+      "relevanceScore": 7.31,
       "tier": "wire"
     },
     {
@@ -4332,43 +4427,6 @@
       "tier": "wire"
     },
     {
-      "id": "live-bcb89832ea75",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 25 Dec, 20:15 IST",
-      "topic": "markets",
-      "segments": [],
-      "subtopic": "Markets",
-      "source": "Mint",
-      "sourceTag": "Mint",
-      "image": "./assets/editorial/markets.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
-      "dek": "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan.",
-      "details": {
-        "whenWhere": "25 Dec, 20:15 IST",
-        "paragraphs": [
-          "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html",
-      "tags": [
-        "Markets",
-        "Mint"
-      ],
-      "published": "2026-12-25T20:15:06+05:30",
-      "relevanceScore": 7.27,
-      "tier": "wire"
-    },
-    {
       "id": "live-bd0170746ea3",
       "edition": "morning",
       "status": "new",
@@ -4406,77 +4464,40 @@
       "tier": "wire"
     },
     {
-      "id": "live-8ce7a4c90296",
+      "id": "live-bcb89832ea75",
       "edition": "morning",
       "status": "new",
       "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 00:42 IST",
-      "topic": "india",
+      "arena": "global_general",
+      "updatedSince": "New · 25 Dec, 20:15 IST",
+      "topic": "markets",
       "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
+      "subtopic": "Markets",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/markets.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
-      "dek": "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them",
+      "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
+      "dek": "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan.",
       "details": {
-        "whenWhere": "26 Dec, 00:42 IST",
+        "whenWhere": "25 Dec, 20:15 IST",
         "paragraphs": [
-          "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them"
+          "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan."
         ]
       },
       "perspectives": null,
       "impact": null,
       "bullets": [
-        "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them"
+        "Nine of India’s 19 stock market holidays in 2027 fall on weekends, leaving 10 additional trading holidays. The NSE and BSE will close for occasions including Republic Day, Holi, Eid, and Laxmi Pujan."
       ],
       "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html",
       "tags": [
-        "India & Defence",
-        "The Hindu"
+        "Markets",
+        "Mint"
       ],
-      "published": "2026-12-26T00:42:20+05:30",
-      "relevanceScore": 7.25,
-      "tier": "wire"
-    },
-    {
-      "id": "live-7e6bc748ce73",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 00:39 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
-      "dek": "The investment is expected to support the restaurant chain’s next phase of growth as it looks to strengthen its presence and expand its footprint",
-      "details": {
-        "whenWhere": "26 Dec, 00:39 IST",
-        "paragraphs": [
-          "The investment is expected to support the restaurant chain’s next phase of growth as it looks to strengthen its presence and expand its footprint"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "The investment is expected to support the restaurant chain’s next phase of growth as it looks to strengthen its presence and expand its footprint"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-based-food-chain-junior-kuppanna-raises-50-crore/article71857137.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T00:39:04+05:30",
-      "relevanceScore": 7.23,
+      "published": "2026-12-25T20:15:06+05:30",
+      "relevanceScore": 7.26,
       "tier": "wire"
     },
     {
@@ -4698,7 +4719,7 @@
         "Business Standard"
       ],
       "published": "2026-12-25T23:53:18+05:30",
-      "relevanceScore": 7.07,
+      "relevanceScore": 7.06,
       "tier": "wire"
     },
     {
@@ -4735,7 +4756,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:13:53+05:30",
-      "relevanceScore": 7.04,
+      "relevanceScore": 7.03,
       "tier": "wire"
     },
     {
@@ -4772,7 +4793,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:15:54+05:30",
-      "relevanceScore": 6.93,
+      "relevanceScore": 6.92,
       "tier": "wire"
     },
     {
@@ -4809,7 +4830,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:46:05+05:30",
-      "relevanceScore": 6.82,
+      "relevanceScore": 6.81,
       "tier": "wire"
     },
     {
@@ -4846,43 +4867,6 @@
         "Mint"
       ],
       "published": "2026-12-25T22:14:43+05:30",
-      "relevanceScore": 6.7,
-      "tier": "wire"
-    },
-    {
-      "id": "live-534ad4ad7640",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 22:12 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "Business Standard",
-      "sourceTag": "Business Standard",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
-      "dek": "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle.",
-      "details": {
-        "whenWhere": "25 Dec, 22:12 IST",
-        "paragraphs": [
-          "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
-      "tags": [
-        "India & Defence",
-        "Business Standard"
-      ],
-      "published": "2026-12-25T22:12:58+05:30",
       "relevanceScore": 6.7,
       "tier": "wire"
     },
@@ -4924,6 +4908,43 @@
       "tier": "wire"
     },
     {
+      "id": "live-534ad4ad7640",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 25 Dec, 22:12 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "Business Standard",
+      "sourceTag": "Business Standard",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "dek": "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle.",
+      "details": {
+        "whenWhere": "25 Dec, 22:12 IST",
+        "paragraphs": [
+          "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+      "tags": [
+        "India & Defence",
+        "Business Standard"
+      ],
+      "published": "2026-12-25T22:12:58+05:30",
+      "relevanceScore": 6.69,
+      "tier": "wire"
+    },
+    {
       "id": "live-d246b84707cc",
       "edition": "morning",
       "status": "new",
@@ -4957,7 +4978,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T04:32:56+05:30",
-      "relevanceScore": 6.59,
+      "relevanceScore": 6.58,
       "tier": "wire"
     },
     {
@@ -5031,7 +5052,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:39:47+05:30",
-      "relevanceScore": 6.36,
+      "relevanceScore": 6.35,
       "tier": "wire"
     },
     {
@@ -5142,7 +5163,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:32:08+05:30",
-      "relevanceScore": 6.33,
+      "relevanceScore": 6.32,
       "tier": "wire"
     },
     {
@@ -5179,7 +5200,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:29:34+05:30",
-      "relevanceScore": 6.32,
+      "relevanceScore": 6.31,
       "tier": "wire"
     },
     {
@@ -5290,7 +5311,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:04:19+05:30",
-      "relevanceScore": 6.23,
+      "relevanceScore": 6.22,
       "tier": "wire"
     },
     {
@@ -5476,43 +5497,6 @@
       ],
       "published": "2026-12-25T16:16:01+05:30",
       "relevanceScore": 6.1,
-      "tier": "wire"
-    },
-    {
-      "id": "live-565e7d0be9b9",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 00:40 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-      "dek": "The veteran leader had written several poems inside the prison, he noted.",
-      "details": {
-        "whenWhere": "26 Dec, 00:40 IST",
-        "paragraphs": [
-          "The veteran leader had written several poems inside the prison, he noted."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "The veteran leader had written several poems inside the prison, he noted."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T00:40:48+05:30",
-      "relevanceScore": 6.04,
       "tier": "wire"
     },
     {
@@ -5734,7 +5718,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:54:38+05:30",
-      "relevanceScore": 5.79,
+      "relevanceScore": 5.78,
       "tier": "wire"
     },
     {
@@ -5771,7 +5755,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:57:11+05:30",
-      "relevanceScore": 5.58,
+      "relevanceScore": 5.57,
       "tier": "wire"
     },
     {
@@ -5808,7 +5792,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:55:58+05:30",
-      "relevanceScore": 5.58,
+      "relevanceScore": 5.57,
       "tier": "wire"
     },
     {
@@ -5845,7 +5829,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T21:13:37+05:30",
-      "relevanceScore": 5.48,
+      "relevanceScore": 5.47,
       "tier": "wire"
     },
     {
@@ -5914,7 +5898,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:38:23+05:30",
-      "relevanceScore": 5.15,
+      "relevanceScore": 5.14,
       "tier": "wire"
     },
     {
