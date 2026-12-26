@@ -45,13 +45,13 @@ def _resolve_model(api_key: str) -> str:
         flash = [m for m in available if "flash" in m and not any(s in m for s in skip)]
         print(f"[synthesize_brief] available flash models: {flash[:10]}", flush=True)
         for pref in (
-            "gemini-2.5-flash",
+            "gemini-3.5-flash",
+            "gemini-3.5-flash-lite",
+            "gemini-flash-latest",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
             "gemini-3-flash-preview",
-            "gemini-3.0-flash",
-            "gemini-2.5-flash-lite",
-            "gemini-2.0-flash",
-            "gemini-2.0-flash-001",
-            "gemini-1.5-flash",
+            "gemini-2.5-flash",
         ):
             if pref in flash:
                 return pref
