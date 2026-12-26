@@ -1,11 +1,11 @@
 {
-  "generated_at_ist": "2026-12-26T08:37:13.178908+05:30",
-  "generated_label_ist": "26 Dec 2026, 08:37 IST",
+  "generated_at_ist": "2026-12-26T09:08:05.217207+05:30",
+  "generated_label_ist": "26 Dec 2026, 09:08 IST",
   "edition_id": "2026-12-26-am",
   "edition": "morning",
   "boundary_ist": "2026-12-26T06:15:00+05:30",
   "schedule_ist": "06:45 AM & 09:00 PM IST",
-  "story_count": 138,
+  "story_count": 144,
   "top_count": 22,
   "noise_dropped": 3,
   "live_sources": [
@@ -42,7 +42,7 @@
     "ABC News Australia",
     "Al Jazeera",
     "Jerusalem Post",
-    "Middle East Eye",
+    "NPR",
     "CNBC",
     "Economic Times",
     "Hindustan Times",
@@ -51,7 +51,7 @@
   ],
   "multi_view_count": 35,
   "ai_synthesized_count": 0,
-  "new_count": 138,
+  "new_count": 144,
   "ongoing_count": 0,
   "articles": [
     {
@@ -141,7 +141,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T08:03:22+05:30",
-      "relevanceScore": 31.28,
+      "relevanceScore": 31.16,
       "tier": "top"
     },
     {
@@ -231,43 +231,43 @@
         "Bloomberg"
       ],
       "published": "2026-12-26T07:02:40+05:30",
-      "relevanceScore": 29.85,
+      "relevanceScore": 29.74,
       "tier": "top"
     },
     {
-      "id": "live-ffc0a73ad92c",
+      "id": "live-0598cf1e003a",
       "edition": "morning",
       "status": "new",
       "isLive": true,
       "arena": "china_eastasia",
-      "updatedSince": "New · 26 Dec, 07:33 IST",
+      "updatedSince": "New · 25 Dec, 17:18 IST",
       "topic": "international",
       "segments": [
         "semiconductor"
       ],
       "subtopic": "International",
-      "source": "Malayala Manorama",
-      "sourceTag": "Malayala Manorama",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
       "image": "./assets/editorial/ai_chips.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "dek": "President Trump announced plans to sign bipartisan legislation tightening restrictions on advanced American AI chip exports to China, prompting Beijing to threaten resolute countermeasures and potential rare earth export bans.",
+      "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+      "dek": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
       "details": {
-        "whenWhere": "26 Dec, 07:33 IST",
+        "whenWhere": "25 Dec, 17:18 IST",
         "paragraphs": [
-          "President Trump announced plans to sign bipartisan legislation tightening restrictions on advanced American AI chip exports to China, prompting Beijing to threaten resolute countermeasures and potential rare earth export bans."
+          "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
         ]
       },
       "perspectives": {
         "note": "Diverse coverage from 5 other outlets",
         "angles": [
           {
-            "source": "Malayala Manorama",
+            "source": "The Hindu",
             "region": "India",
             "stance": "Primary report",
-            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-            "summary": "President Trump announced plans to sign bipartisan legislation tightening restrictions on advanced American AI chip exports to China, prompting Beijing to threaten resolute countermeasures and potential rare earth export bans.",
-            "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+            "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+            "summary": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+            "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece"
           },
           {
             "source": "Japan Times",
@@ -278,52 +278,134 @@
             "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/"
           },
           {
-            "source": "SCMP",
-            "region": "Hong Kong · East Asia",
-            "stance": "Hong Kong · East Asia",
-            "title": "Trump signals selective China chip curbs, Beijing vows to retaliate",
-            "summary": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export controls were applied would rest with the White House. “A lot of the details are up to the president,”...",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits"
+            "source": "NPR",
+            "region": "US · Public Radio",
+            "stance": "US · Public Radio",
+            "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+            "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+            "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
           },
           {
-            "source": "Times of India",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
-            "summary": "O’Leary cautioned that banning semiconductor exports to China could push Beijing to develop rival technologies. He supported selling older chips while safeguarding advanced processors, keeping China dependent on US technology. Trump said Washington would protect leading chips but continue selling other semiconductor products globally. O’Leary also called for expanded US power capacity, citing China’s tenfold addition last year and linking electricity demand to AI growth and planned data centres.",
-            "url": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms"
+            "source": "BBC News",
+            "region": "UK · Public",
+            "stance": "UK · Public",
+            "title": "China warns of global economic chaos over US chip law",
+            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Economic Times",
-            "region": "India · Business",
-            "stance": "India · Business",
-            "title": "China threatens to hit back over US chip curbs",
-            "summary": "",
-            "url": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms"
+            "source": "France 24",
+            "region": "France · Europe",
+            "stance": "France · Europe",
+            "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+            "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+            "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
           },
           {
-            "source": "The Hindu",
+            "source": "Malayala Manorama",
             "region": "Preferred",
             "stance": "Also reported by",
-            "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
-            "summary": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
-            "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece"
+            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+            "summary": "President Trump announced plans to sign bipartisan legislation tightening restrictions on advanced American AI chip exports to China, prompting Beijing to threaten resolute countermeasures and potential rare earth export bans.",
+            "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
           }
         ],
         "analysis": ""
       },
       "impact": null,
       "bullets": [
-        "President Trump announced plans to sign bipartisan legislation tightening restrictions on advanced American AI chip exports to China, prompting Beijing to threaten resolute countermeasures and potential rare earth export bans."
+        "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week"
       ],
       "whyItMatters": "",
-      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+      "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
       "tags": [
         "International",
-        "Malayala Manorama"
+        "The Hindu"
       ],
-      "published": "2026-12-26T07:33:09+05:30",
-      "relevanceScore": 29.47,
+      "published": "2026-12-25T17:18:00+05:30",
+      "relevanceScore": 28.2,
+      "tier": "top"
+    },
+    {
+      "id": "live-f700f43fe4fb",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 01:53 IST",
+      "topic": "international",
+      "segments": [],
+      "subtopic": "International",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+      "dek": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
+      "details": {
+        "whenWhere": "26 Dec, 01:53 IST",
+        "paragraphs": [
+          "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
+        ]
+      },
+      "perspectives": {
+        "note": "Diverse coverage from 4 other outlets",
+        "angles": [
+          {
+            "source": "The Hindu",
+            "region": "India",
+            "stance": "Primary report",
+            "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+            "summary": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
+            "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+          },
+          {
+            "source": "France 24",
+            "region": "France · Europe",
+            "stance": "France · Europe",
+            "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+            "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
+            "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+          },
+          {
+            "source": "SCMP",
+            "region": "Hong Kong · East Asia",
+            "stance": "Hong Kong · East Asia",
+            "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+            "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking the re-election of President Bola Tinubu in January’s election. The group said that although its...",
+            "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+          },
+          {
+            "source": "Al Jazeera",
+            "region": "Qatar · Global South",
+            "stance": "Qatar · Global South",
+            "title": "Families in DR Congo grieve over Christmas after deadly floods",
+            "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss"
+          },
+          {
+            "source": "DW",
+            "region": "Germany · Europe",
+            "stance": "Germany · Europe",
+            "title": "Nigeria: Christmas Day stampede leaves many dead",
+            "summary": "Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.",
+            "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-xml-mrss"
+          }
+        ],
+        "analysis": ""
+      },
+      "impact": null,
+      "bullets": [
+        "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+      "tags": [
+        "International",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T01:53:39+05:30",
+      "relevanceScore": 27.41,
       "tier": "top"
     },
     {
@@ -405,97 +487,7 @@
         "Mint"
       ],
       "published": "2026-12-26T06:58:07+05:30",
-      "relevanceScore": 27.44,
-      "tier": "top"
-    },
-    {
-      "id": "live-d2e1cf170c0a",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 07:27 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-      "dek": "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5",
-      "details": {
-        "whenWhere": "26 Dec, 07:27 IST",
-        "paragraphs": [
-          "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5"
-        ]
-      },
-      "perspectives": {
-        "note": "Diverse coverage from 5 other outlets",
-        "angles": [
-          {
-            "source": "The Hindu",
-            "region": "India",
-            "stance": "Primary report",
-            "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
-            "summary": "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5",
-            "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
-          },
-          {
-            "source": "India Today",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "8 workers killed, several feared trapped after blast at illegal Meghalaya coal mine",
-            "summary": "workers killed several feared trapped after blast at illegal Meghalaya coal mine",
-            "url": "https://www.indiatoday.in/india/story/several-workers-feared-trapped-after-blast-at-illegal-rat-hole-mine-in-meghalayas-east-jaintia-hills-ani-3068820-2026-12-25?utm_source=rss"
-          },
-          {
-            "source": "Economic Times",
-            "region": "India · Business",
-            "stance": "India · Business",
-            "title": "Meghalaya coal mine blast: 5 dead, many trapped",
-            "summary": "",
-            "url": "https://economictimes.indiatimes.com/news/india/several-feared-trapped-after-blast-at-illegal-rat-hole-coal-mine-in-meghalayas-east-jaintia-hills/articleshow/137040961.cms"
-          },
-          {
-            "source": "Times of India",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "At least 8 dead, several feared trapped after explosion at illegal coal mine in Meghalaya",
-            "summary": "An explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya’s East Jaintia Hills district on December 24 has reportedly killed at least eight people, with several others feared trapped. Authorities have confirmed the blast and initiated a response. The incident renews concerns over mining safety following a deadly explosion in West Bengal.",
-            "url": "https://timesofindia.indiatimes.com/city/shillong/after-west-bengal-several-feared-trapped-after-explosion-at-illegal-rat-hole-coal-mine-in-meghalaya/articleshow/137040922.cms"
-          },
-          {
-            "source": "Hindustan Times",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
-            "summary": "The incident took place at Thangsko in the Saipung area of the district, around 75 km from the district headquarters at Jowai.",
-            "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html"
-          },
-          {
-            "source": "Malayala Manorama",
-            "region": "Preferred",
-            "stance": "Also reported by",
-            "title": "At least 10 workers killed in explosion at rat-hole coal mine in Meghalaya",
-            "summary": "Several people are feared to be trapped, as authorities coordinate response efforts to manage the unfolding tragedy.",
-            "url": "https://www.onmanorama.com/news/india/2026/12/25/coal-mine-blast-kills-assam-workers-meghalaya.html"
-          }
-        ],
-        "analysis": ""
-      },
-      "impact": null,
-      "bullets": [
-        "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T07:27:24+05:30",
-      "relevanceScore": 27.34,
+      "relevanceScore": 27.32,
       "tier": "top"
     },
     {
@@ -551,9 +543,9 @@
             "source": "Times of India",
             "region": "India · National",
             "stance": "India · National",
-            "title": "Sheikh Hasina to return to Bangladesh by land on December 28, Awami League declares",
-            "summary": "",
-            "url": "https://timesofindia.indiatimes.com/world/south-asia/from-nationwide-lockdown-to-border-alert-hasinas-return-plan-puts-bangladesh-on-edge/articleshow/137038771.cms"
+            "title": "Bangladesh on boil: 1 killed in violence as Hasina says she will return on Dec 28",
+            "summary": "Fresh clashes in Bangladesh left a BNP activist dead as Sheikh Hasina’s announced return from India heightened political tensions. Awami League members reportedly marched with weapons and crude bombs, prompting a BNP counter-rally. BNP activists were later reported to have vandalised and burned businesses and offices linked to Awami League leaders. Her party says Hasina will return December 28; the government warns she faces arrest if she enters.",
+            "url": "https://timesofindia.indiatimes.com/world/south-asia/bnp-activist-killed-in-fresh-bangladesh-violence-after-awami-league-announces-sheikh-hasinas-december-28-return/articleshow/137052120.cms"
           },
           {
             "source": "SCMP",
@@ -585,7 +577,7 @@
         "Malayala Manorama"
       ],
       "published": "2026-12-26T06:53:24+05:30",
-      "relevanceScore": 27.12,
+      "relevanceScore": 27.01,
       "tier": "top"
     },
     {
@@ -667,41 +659,73 @@
         "TIME"
       ],
       "published": "2026-12-26T01:27:08+05:30",
-      "relevanceScore": 24.72,
+      "relevanceScore": 24.61,
       "tier": "top"
     },
     {
-      "id": "live-f700f43fe4fb",
+      "id": "live-d2e1cf170c0a",
       "edition": "morning",
       "status": "new",
       "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 01:53 IST",
-      "topic": "international",
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 07:27 IST",
+      "topic": "india",
       "segments": [],
-      "subtopic": "International",
+      "subtopic": "India & Defence",
       "source": "The Hindu",
       "sourceTag": "The Hindu",
-      "image": "./assets/trade.jpg",
+      "image": "./assets/editorial/macro.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-      "dek": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
+      "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+      "dek": "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5",
       "details": {
-        "whenWhere": "26 Dec, 01:53 IST",
+        "whenWhere": "26 Dec, 07:27 IST",
         "paragraphs": [
-          "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
+          "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5"
         ]
       },
       "perspectives": {
-        "note": "Diverse coverage from 3 other outlets",
+        "note": "Diverse coverage from 5 other outlets",
         "angles": [
           {
             "source": "The Hindu",
             "region": "India",
             "stance": "Primary report",
-            "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-            "summary": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
-            "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+            "title": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+            "summary": "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5",
+            "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
+          },
+          {
+            "source": "India Today",
+            "region": "India · National",
+            "stance": "India · National",
+            "title": "8 workers killed, several feared trapped after blast at illegal Meghalaya coal mine",
+            "summary": "workers killed several feared trapped after blast at illegal Meghalaya coal mine",
+            "url": "https://www.indiatoday.in/india/story/several-workers-feared-trapped-after-blast-at-illegal-rat-hole-mine-in-meghalayas-east-jaintia-hills-ani-3068820-2026-12-25?utm_source=rss"
+          },
+          {
+            "source": "Economic Times",
+            "region": "India · Business",
+            "stance": "India · Business",
+            "title": "Meghalaya coal mine blast: 5 dead, many trapped",
+            "summary": "",
+            "url": "https://economictimes.indiatimes.com/news/india/several-feared-trapped-after-blast-at-illegal-rat-hole-coal-mine-in-meghalayas-east-jaintia-hills/articleshow/137040961.cms"
+          },
+          {
+            "source": "Hindustan Times",
+            "region": "India · National",
+            "stance": "India · National",
+            "title": "Multiple deaths feared after blast at illegal coal mine in Meghalaya, says police",
+            "summary": "The incident took place at Thangsko in the Saipung area of the district, around 75 km from the district headquarters at Jowai.",
+            "url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html"
+          },
+          {
+            "source": "Malayala Manorama",
+            "region": "Preferred",
+            "stance": "Also reported by",
+            "title": "At least 10 workers killed in explosion at rat-hole coal mine in Meghalaya",
+            "summary": "Several people are feared to be trapped, as authorities coordinate response efforts to manage the unfolding tragedy.",
+            "url": "https://www.onmanorama.com/news/india/2026/12/25/coal-mine-blast-kills-assam-workers-meghalaya.html"
           },
           {
             "source": "France 24",
@@ -710,38 +734,22 @@
             "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
             "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
             "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
-          },
-          {
-            "source": "SCMP",
-            "region": "Hong Kong · East Asia",
-            "stance": "Hong Kong · East Asia",
-            "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-            "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement secretariat in Calabar, the capital of Cross River state, police spokesman Sunday Eitokpah said. City Boy Movement is a youth-led group seeking the re-election of President Bola Tinubu in January’s election. The group said that although its...",
-            "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
-          },
-          {
-            "source": "DW",
-            "region": "Germany · Europe",
-            "stance": "Germany · Europe",
-            "title": "Nigeria: Christmas Day stampede leaves many dead",
-            "summary": "Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.",
-            "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-xml-mrss"
           }
         ],
         "analysis": ""
       },
       "impact": null,
       "bullets": [
-        "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed."
+        "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5"
       ],
       "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
       "tags": [
-        "International",
+        "India & Defence",
         "The Hindu"
       ],
-      "published": "2026-12-26T01:53:39+05:30",
-      "relevanceScore": 24.32,
+      "published": "2026-12-26T07:27:24+05:30",
+      "relevanceScore": 24.03,
       "tier": "top"
     },
     {
@@ -823,81 +831,7 @@
         "TIME"
       ],
       "published": "2026-12-25T22:13:36+05:30",
-      "relevanceScore": 24.01,
-      "tier": "top"
-    },
-    {
-      "id": "live-3ea389310404",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "west_asia",
-      "updatedSince": "New · 26 Dec, 03:00 IST",
-      "topic": "international",
-      "segments": [],
-      "subtopic": "International",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/trade.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "dek": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-      "details": {
-        "whenWhere": "26 Dec, 03:00 IST",
-        "paragraphs": [
-          "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
-        ]
-      },
-      "perspectives": {
-        "note": "Diverse coverage from 3 other outlets",
-        "angles": [
-          {
-            "source": "The Hindu",
-            "region": "India",
-            "stance": "Primary report",
-            "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-            "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-            "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
-          },
-          {
-            "source": "Middle East Eye",
-            "region": "West Asia · Regional",
-            "stance": "West Asia · Regional",
-            "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
-            "summary": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait The Iraqi armed group Kataeb Hezbollah on Friday claimed responsibility for Thursday's attack on a US base in Kuwait, saying it came in retaliation for a US strike that killed four people this week. \"Our fighters carried out yesterday an operation targeting a US base in Kuwait... in response to the latest American aggression on Iraq that was launched from there,\" the group said in a statement. Earlier on Friday, Kuwait said that drone attacks were launched from Iraqi territory. The Iraqi government has been pushing to bring armed factions and their military assets in the country under state control. Kuwait has previously accused armed groups of launching attacks against it from Iraqi territory since the United States and Israel started the war on Iran in February.",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait"
-          },
-          {
-            "source": "India Today",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "Iran-backed Iraq militia claims attack on US base in Kuwait",
-            "summary": "",
-            "url": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss"
-          },
-          {
-            "source": "TASS",
-            "region": "Russia · State Agency",
-            "stance": "Russia · State Agency",
-            "title": "Iraq-based militia says it attacked US base in Kuwait",
-            "summary": "Kataib Hezbollah said that the attack was performed \"in response to aggressive US moves against Iraq,\" namely \"an attack on a vehicle in the Al Batha area of Iraq's Dhi Qar province\"",
-            "url": "https://tass.com/world/2241423"
-          }
-        ],
-        "analysis": ""
-      },
-      "impact": null,
-      "bullets": [
-        "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-      "tags": [
-        "International",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T03:00:16+05:30",
-      "relevanceScore": 23.36,
+      "relevanceScore": 23.9,
       "tier": "top"
     },
     {
@@ -923,7 +857,7 @@
         ]
       },
       "perspectives": {
-        "note": "Diverse coverage from 2 other outlets",
+        "note": "Diverse coverage from 3 other outlets",
         "angles": [
           {
             "source": "The Hindu",
@@ -948,6 +882,14 @@
             "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
             "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
             "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+          },
+          {
+            "source": "India Today",
+            "region": "India · National",
+            "stance": "India · National",
+            "title": "4 Odisha tourists killed as massive boulder crushes cab on rain-hit J&K highway",
+            "summary": "Odisha tourists killed as massive boulder crushes cab on rainhit JK highway",
+            "url": "https://www.indiatoday.in/india/story/jammu-kashmir-banihal-nh-44-accident-4-odisha-tourists-killed-as-massive-boulder-crushes-cab-on-rain-hit-jk-highway-injures-four-3068963-2026-12-26?utm_source=rss"
           }
         ],
         "analysis": ""
@@ -963,7 +905,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T08:31:06+05:30",
-      "relevanceScore": 19.98,
+      "relevanceScore": 23.06,
       "tier": "top"
     },
     {
@@ -972,7 +914,7 @@
       "status": "new",
       "isLive": true,
       "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 07:49 IST",
+      "updatedSince": "New · 26 Dec, 08:31 IST",
       "topic": "india",
       "segments": [],
       "subtopic": "India & Defence",
@@ -981,9 +923,12 @@
       "image": "./assets/editorial/macro.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
       "title": "3 Dead, 1 Missing As Avalanche Hits J&K's Bandipora Amid Heavy Snowfall",
-      "dek": "",
+      "dek": "The avalanchehit the Angayikot village in Gurez around 1:40 am.",
       "details": {
-        "whenWhere": "26 Dec, 07:49 IST"
+        "whenWhere": "26 Dec, 08:31 IST",
+        "paragraphs": [
+          "The avalanchehit the Angayikot village in Gurez around 1:40 am."
+        ]
       },
       "perspectives": {
         "note": "Diverse coverage from 3 other outlets",
@@ -993,7 +938,7 @@
             "region": "India",
             "stance": "Primary report",
             "title": "3 Dead, 1 Missing As Avalanche Hits J&K's Bandipora Amid Heavy Snowfall",
-            "summary": "",
+            "summary": "The avalanchehit the Angayikot village in Gurez around 1:40 am.",
             "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand"
           },
           {
@@ -1024,15 +969,83 @@
         "analysis": ""
       },
       "impact": null,
-      "bullets": [],
+      "bullets": [
+        "The avalanchehit the Angayikot village in Gurez around 1:40 am."
+      ],
       "whyItMatters": "",
       "url": "https://www.ndtv.com/india-news/jammu-and-kashmir-avalanche-3-dead-1-missing-as-avalanche-hits-angayikot-village-in-gurez-12513616#publisher=newsstand",
       "tags": [
         "India & Defence",
         "NDTV"
       ],
-      "published": "2026-12-26T07:49:30+05:30",
-      "relevanceScore": 19.33,
+      "published": "2026-12-26T08:31:01+05:30",
+      "relevanceScore": 20.36,
+      "tier": "top"
+    },
+    {
+      "id": "live-46d11ec4baa0",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 08:57 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "IMD weather forecast today, December 26: Heavy snowfall, rain and fog predicted; check affected states",
+      "dek": "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, with the strongest activity forecast for December 25 and 26.",
+      "details": {
+        "whenWhere": "26 Dec, 08:57 IST",
+        "paragraphs": [
+          "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, with the strongest activity forecast for December 25 and 26."
+        ]
+      },
+      "perspectives": {
+        "note": "Diverse coverage from 2 other outlets",
+        "angles": [
+          {
+            "source": "Mint",
+            "region": "India",
+            "stance": "Primary report",
+            "title": "IMD weather forecast today, December 26: Heavy snowfall, rain and fog predicted; check affected states",
+            "summary": "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, with the strongest activity forecast for December 25 and 26.",
+            "url": "https://www.livemint.com/news/india/imd-weather-forecast-today-december-26-heavy-snowfall-rain-and-fog-predicted-check-affected-states-11798255195033.html"
+          },
+          {
+            "source": "Economic Times",
+            "region": "India · Business",
+            "stance": "India · Business",
+            "title": "Delhi Weather Today: Check IMD fog and rain alert",
+            "summary": "",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/delhi-weather-today-december-26-check-imd-fog-and-rain-alert-for-national-capital-gurgaon-noida-ghaziabad-faridabad/articleshow/137051510.cms"
+          },
+          {
+            "source": "ABC News Australia",
+            "region": "Australia · Indo-Pacific",
+            "stance": "Australia · Indo-Pacific",
+            "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+            "summary": "More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.",
+            "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"
+          }
+        ],
+        "analysis": ""
+      },
+      "impact": null,
+      "bullets": [
+        "An active western disturbance is expected to bring heavy rain, snowfall and possible hailstorms to parts of northern India through December 29, with the strongest activity forecast for December 25 and 26."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/news/india/imd-weather-forecast-today-december-26-heavy-snowfall-rain-and-fog-predicted-check-affected-states-11798255195033.html",
+      "tags": [
+        "India & Defence",
+        "Mint"
+      ],
+      "published": "2026-12-26T08:57:51+05:30",
+      "relevanceScore": 19.96,
       "tier": "top"
     },
     {
@@ -1041,7 +1054,7 @@
       "status": "new",
       "isLive": true,
       "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 19:14 IST",
+      "updatedSince": "New · 25 Dec, 21:58 IST",
       "topic": "india",
       "segments": [
         "manufacturing"
@@ -1054,7 +1067,7 @@
       "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
       "dek": "The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing",
       "details": {
-        "whenWhere": "25 Dec, 19:14 IST",
+        "whenWhere": "25 Dec, 21:58 IST",
         "paragraphs": [
           "The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing"
         ]
@@ -1099,134 +1112,8 @@
         "India & Defence",
         "BusinessLine"
       ],
-      "published": "2026-12-25T19:14:48+05:30",
-      "relevanceScore": 19.26,
-      "tier": "top"
-    },
-    {
-      "id": "live-f4e629b027ab",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 06:30 IST",
-      "topic": "tech",
-      "segments": [
-        "semiconductor"
-      ],
-      "subtopic": "Tech & Auto",
-      "source": "Mint",
-      "sourceTag": "Mint",
-      "image": "./assets/editorial/ai_chips.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-      "dek": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
-      "details": {
-        "whenWhere": "26 Dec, 06:30 IST",
-        "paragraphs": [
-          "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips."
-        ]
-      },
-      "perspectives": {
-        "note": "Diverse coverage from 1 other outlet",
-        "angles": [
-          {
-            "source": "Mint",
-            "region": "India",
-            "stance": "Primary report",
-            "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-            "summary": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
-            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html"
-          },
-          {
-            "source": "Times of India",
-            "region": "India · National",
-            "stance": "India · National",
-            "title": "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
-            "summary": "O’Leary cautioned that banning semiconductor exports to China could push Beijing to develop rival technologies. He supported selling older chips while safeguarding advanced processors, keeping China dependent on US technology. Trump said Washington would protect leading chips but continue selling other semiconductor products globally. O’Leary also called for expanded US power capacity, citing China’s tenfold addition last year and linking electricity demand to AI growth and planned data centres.",
-            "url": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms"
-          }
-        ],
-        "analysis": ""
-      },
-      "impact": null,
-      "bullets": [
-        "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
-      "tags": [
-        "Tech & Auto",
-        "Mint"
-      ],
-      "published": "2026-12-26T06:30:19+05:30",
-      "relevanceScore": 19.13,
-      "tier": "top"
-    },
-    {
-      "id": "live-746057b8e34a",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "west_asia",
-      "updatedSince": "New · 25 Dec, 18:56 IST",
-      "topic": "international",
-      "segments": [],
-      "subtopic": "International",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/trade.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-      "dek": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
-      "details": {
-        "whenWhere": "25 Dec, 18:56 IST",
-        "paragraphs": [
-          "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
-        ]
-      },
-      "perspectives": {
-        "note": "Diverse coverage from 2 other outlets",
-        "angles": [
-          {
-            "source": "The Hindu",
-            "region": "India",
-            "stance": "Primary report",
-            "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-            "summary": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
-            "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece"
-          },
-          {
-            "source": "Al Jazeera",
-            "region": "Qatar · Global South",
-            "stance": "Qatar · Global South",
-            "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-            "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
-          },
-          {
-            "source": "Middle East Eye",
-            "region": "West Asia · Regional",
-            "stance": "West Asia · Regional",
-            "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-            "summary": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port An air attack hit a vessel attempting to unload a fuel cargo at Yemen's Ras Isa port on Friday, Reuters reported, citing two Yemeni military sources. Houthi-run Al Masirah TV said two people were killed and ten wounded in what it described as a Saudi attack on the port, citing a preliminary toll. The extent of any damage was unclear. The Saudi Centre for International Communication, in a statement attributed to the coalition, denied allegations that it targeted civilians at the port. Located on the Red Sea coast in Yemen's western Hodeidah province, Ras Isa is a key entry point for fuel imports into Houthi-controlled areas. The Saudi-led coalition said last Saturday that it had taken action against three vessels it accused of smuggling supplies to the port, saying they had entered Yemeni waters without permits and bypassed a UN inspection mechanism. The Houthis subsequently threatened to attack Saudi Red Sea ports, urging shipping companies to withdraw their vessels and workers to evacuate. The coalition said in late November that it had destroyed five Houthi \"operational capabilities\" at Ras Isa, after issuing an evacuation warning to civilians. The Houthi-run Saba news agency also reported on Friday that five Saudi drones targeting Sanaa and other governorates were shot down over the past 12 hours.",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port"
-          }
-        ],
-        "analysis": ""
-      },
-      "impact": null,
-      "bullets": [
-        "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
-      "tags": [
-        "International",
-        "The Hindu"
-      ],
-      "published": "2026-12-25T18:56:38+05:30",
-      "relevanceScore": 18.4,
+      "published": "2026-12-25T21:58:33+05:30",
+      "relevanceScore": 19.75,
       "tier": "top"
     },
     {
@@ -1366,7 +1253,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:24:06+05:30",
-      "relevanceScore": 18.09,
+      "relevanceScore": 17.98,
       "tier": "top"
     },
     {
@@ -1424,7 +1311,7 @@
         "Mint"
       ],
       "published": "2026-12-26T07:10:50+05:30",
-      "relevanceScore": 17.88,
+      "relevanceScore": 17.77,
       "tier": "top"
     },
     {
@@ -1490,7 +1377,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:21:09+05:30",
-      "relevanceScore": 17.86,
+      "relevanceScore": 17.75,
       "tier": "top"
     },
     {
@@ -1548,7 +1435,65 @@
         "Bloomberg"
       ],
       "published": "2026-12-26T05:31:00+05:30",
-      "relevanceScore": 17.52,
+      "relevanceScore": 17.4,
+      "tier": "top"
+    },
+    {
+      "id": "live-3ea389310404",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "west_asia",
+      "updatedSince": "New · 26 Dec, 03:00 IST",
+      "topic": "international",
+      "segments": [],
+      "subtopic": "International",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+      "dek": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
+      "details": {
+        "whenWhere": "26 Dec, 03:00 IST",
+        "paragraphs": [
+          "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
+        ]
+      },
+      "perspectives": {
+        "note": "Diverse coverage from 1 other outlet",
+        "angles": [
+          {
+            "source": "The Hindu",
+            "region": "India",
+            "stance": "Primary report",
+            "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+            "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
+            "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+          },
+          {
+            "source": "TASS",
+            "region": "Russia · State Agency",
+            "stance": "Russia · State Agency",
+            "title": "Iraq-based militia says it attacked US base in Kuwait",
+            "summary": "Kataib Hezbollah said that the attack was performed \"in response to aggressive US moves against Iraq,\" namely \"an attack on a vehicle in the Al Batha area of Iraq's Dhi Qar province\"",
+            "url": "https://tass.com/world/2241423"
+          }
+        ],
+        "analysis": ""
+      },
+      "impact": null,
+      "bullets": [
+        "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+      "tags": [
+        "International",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T03:00:16+05:30",
+      "relevanceScore": 16.85,
       "tier": "top"
     },
     {
@@ -1614,7 +1559,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:52:34+05:30",
-      "relevanceScore": 16.58,
+      "relevanceScore": 16.46,
       "tier": "top"
     },
     {
@@ -1676,12 +1621,12 @@
       "tier": "top"
     },
     {
-      "id": "live-37caaf5f3b65",
+      "id": "live-746057b8e34a",
       "edition": "morning",
       "status": "new",
       "isLive": true,
       "arena": "west_asia",
-      "updatedSince": "New · 25 Dec, 22:30 IST",
+      "updatedSince": "New · 25 Dec, 18:56 IST",
       "topic": "international",
       "segments": [],
       "subtopic": "International",
@@ -1689,12 +1634,12 @@
       "sourceTag": "The Hindu",
       "image": "./assets/trade.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-      "dek": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt",
+      "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+      "dek": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
       "details": {
-        "whenWhere": "25 Dec, 22:30 IST",
+        "whenWhere": "25 Dec, 18:56 IST",
         "paragraphs": [
-          "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
+          "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
         ]
       },
       "perspectives": {
@@ -1704,34 +1649,34 @@
             "source": "The Hindu",
             "region": "India",
             "stance": "Primary report",
-            "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
-            "summary": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt",
-            "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece"
+            "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+            "summary": "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas",
+            "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece"
           },
           {
-            "source": "Middle East Eye",
-            "region": "West Asia · Regional",
-            "stance": "West Asia · Regional",
-            "title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-            "summary": "Eisenkot holds call with top US Democrats in bid to mend strained relations Israeli Prime Minister Gadi Eisenkot held phone calls on Thursday with the top two Democrats in the US: incoming House Speaker Hakeem Jeffries and incoming Senate Majority Leader Chuck Schumer. The Democratic Party is set to take over Congress on 3 January, after a walloping of Republicans in November's midterm elections - a move partly the result of President Donald Trump's administration's unwavering support for Israel, whose favourability has declined dramatically among US liberals, and Americans in general, over the past three years. In his call with Jeffries, Eisenkot \"expressed his appreciation for the longstanding support for Israel, and emphasized that he intends to work to ensure broad American support for Israel\", a statement from his office said on X. He added that he is \"committed to... the dismantling of Hamas's governing and military capabilities\" and \"advancing relations between the two countries\". Read more: Eisenkot holds call with top US Democrats in bid to mend strained relations House Democratic Leader Hakeem Jeffries walks with Senate Democratic Leader Chuck Schumer prior to an event with congressional Democrats on 21 May 2026 in Washington, DC (Win McNamee/Getty Images/AFP)",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations"
+            "source": "Al Jazeera",
+            "region": "Qatar · Global South",
+            "stance": "Qatar · Global South",
+            "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+            "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
           }
         ],
         "analysis": ""
       },
       "impact": null,
       "bullets": [
-        "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
+        "Ras ⁠Isa, on the Red Sea coast in Yemen's western Hodeidah province, is a key ​entry point ‌for fuel imports into Houthi-controlled areas"
       ],
       "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
+      "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
       "tags": [
         "International",
         "The Hindu"
       ],
-      "published": "2026-12-25T22:30:04+05:30",
-      "relevanceScore": 15.97,
-      "tier": "wire"
+      "published": "2026-12-25T18:56:38+05:30",
+      "relevanceScore": 15.2,
+      "tier": "top"
     },
     {
       "id": "live-b9d6a52a60bd",
@@ -1846,7 +1791,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:22:11+05:30",
-      "relevanceScore": 14.88,
+      "relevanceScore": 14.77,
       "tier": "wire"
     },
     {
@@ -1904,7 +1849,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:25:52+05:30",
-      "relevanceScore": 14.68,
+      "relevanceScore": 14.57,
       "tier": "wire"
     },
     {
@@ -1962,7 +1907,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:16:44+05:30",
-      "relevanceScore": 14.64,
+      "relevanceScore": 14.53,
       "tier": "wire"
     },
     {
@@ -2020,7 +1965,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T03:19:14+05:30",
-      "relevanceScore": 14.13,
+      "relevanceScore": 14.02,
       "tier": "wire"
     },
     {
@@ -2194,7 +2139,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:26:04+05:30",
-      "relevanceScore": 13.5,
+      "relevanceScore": 13.39,
       "tier": "wire"
     },
     {
@@ -2252,7 +2197,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:34:18+05:30",
-      "relevanceScore": 13.31,
+      "relevanceScore": 13.2,
       "tier": "wire"
     },
     {
@@ -2310,7 +2255,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:34:00+05:30",
-      "relevanceScore": 13.31,
+      "relevanceScore": 13.2,
       "tier": "wire"
     },
     {
@@ -2350,7 +2295,7 @@
         "Business Standard"
       ],
       "published": "2026-12-25T23:06:53+05:30",
-      "relevanceScore": 13.21,
+      "relevanceScore": 13.1,
       "tier": "wire"
     },
     {
@@ -2390,7 +2335,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:37:05+05:30",
-      "relevanceScore": 12.3,
+      "relevanceScore": 12.19,
       "tier": "wire"
     },
     {
@@ -2429,46 +2374,60 @@
         "Mint"
       ],
       "published": "2026-12-26T04:49:10+05:30",
-      "relevanceScore": 11.86,
+      "relevanceScore": 11.75,
       "tier": "wire"
     },
     {
-      "id": "live-35ea10141b44",
+      "id": "live-e4616fa10a81",
       "edition": "morning",
       "status": "new",
       "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 07:29 IST",
-      "topic": "tech",
-      "segments": [
-        "semiconductor"
-      ],
-      "subtopic": "Tech & Auto",
-      "source": "Mint",
-      "sourceTag": "Mint",
-      "image": "./assets/editorial/ai_chips.jpg",
+      "arena": "india_policy",
+      "updatedSince": "New · 25 Dec, 18:27 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Indian Express",
+      "sourceTag": "The Indian Express",
+      "image": "./assets/editorial/macro.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
-      "dek": "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. .",
+      "title": "Coimbatore woman’s beheading: Accused picked up while wandering through Goa market",
+      "dek": "",
       "details": {
-        "whenWhere": "26 Dec, 07:29 IST",
-        "paragraphs": [
-          "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. ."
-        ]
+        "whenWhere": "25 Dec, 18:27 IST"
       },
-      "perspectives": null,
+      "perspectives": {
+        "note": "Diverse coverage from 1 other outlet",
+        "angles": [
+          {
+            "source": "The Indian Express",
+            "region": "India",
+            "stance": "Primary report",
+            "title": "Coimbatore woman’s beheading: Accused picked up while wandering through Goa market",
+            "summary": "",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjJWLVZwWnk4ZjBXWkFoa1FKSl8zZkpIeG1HUWdpNGdPS2pzOGpMcVNPR0k3SUZUZVhtMFBsNFM1VTdnbjAwOWQxODMxVTVMaWszOG9mMDNkWkVXMHRHbWtVSnJ4cmZscGNYUE9DUjE4YUZGXzFDNFRpcWk3SjZzdzBMbGFDTm0yTHptei1Oa2dpM2JNR3h1ZE9nNDczTTBJMkhsSnRjdDVid9IBsAFBVV95cUxQN2pEV203YmZ6WWRWWklTSnFtbUVETk1Hdm96MXpmN3lXU3hyMlNtR0hqeWx4aDVwb05JOTBfeXlkWTVVazMwbTk1WDRnclVOdE1GQlpHSmVQNWxMX1dzdXZxNTczcy1SVE05TS1NWjBnUVFMbE92ZTJwclR4UDlKcXpxUF9HZjVFV3J4NUowek1qalpnbHo2eHEtQ3BMYWtJanNEeWZsUzJRT3lzT2ZqbQ?oc=5"
+          },
+          {
+            "source": "Times of India",
+            "region": "India · National",
+            "stance": "India · National",
+            "title": "Woman raped by conductor on moving Delhi-Hardoi bus; accused arrested",
+            "summary": "Lucknow police arrested a bus conductor after a woman alleged rape aboard a Delhi-to-Hardoi bus. She said the assault occurred aboard the bus while resting on a berth during travel. After Dial 112 alerted local police, she complained, prompting a case under BNS Section 64(1). Police arrested conductor Mohammad Qamar and said several passengers were present during the alleged incident.",
+            "url": "https://timesofindia.indiatimes.com/city/lucknow/woman-raped-by-conductor-on-moving-delhi-hardoi-bus-accused-arrested/articleshow/137052074.cms"
+          }
+        ],
+        "analysis": ""
+      },
       "impact": null,
-      "bullets": [
-        "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. ."
-      ],
+      "bullets": [],
       "whyItMatters": "",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjJWLVZwWnk4ZjBXWkFoa1FKSl8zZkpIeG1HUWdpNGdPS2pzOGpMcVNPR0k3SUZUZVhtMFBsNFM1VTdnbjAwOWQxODMxVTVMaWszOG9mMDNkWkVXMHRHbWtVSnJ4cmZscGNYUE9DUjE4YUZGXzFDNFRpcWk3SjZzdzBMbGFDTm0yTHptei1Oa2dpM2JNR3h1ZE9nNDczTTBJMkhsSnRjdDVid9IBsAFBVV95cUxQN2pEV203YmZ6WWRWWklTSnFtbUVETk1Hdm96MXpmN3lXU3hyMlNtR0hqeWx4aDVwb05JOTBfeXlkWTVVazMwbTk1WDRnclVOdE1GQlpHSmVQNWxMX1dzdXZxNTczcy1SVE05TS1NWjBnUVFMbE92ZTJwclR4UDlKcXpxUF9HZjVFV3J4NUowek1qalpnbHo2eHEtQ3BMYWtJanNEeWZsUzJRT3lzT2ZqbQ?oc=5",
       "tags": [
-        "Tech & Auto",
-        "Mint"
+        "India & Defence",
+        "The Indian Express"
       ],
-      "published": "2026-12-26T07:29:53+05:30",
-      "relevanceScore": 11.65,
+      "published": "2026-12-25T18:27:32+05:30",
+      "relevanceScore": 11.6,
       "tier": "wire"
     },
     {
@@ -2525,6 +2484,84 @@
       "tier": "wire"
     },
     {
+      "id": "live-35ea10141b44",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 07:29 IST",
+      "topic": "tech",
+      "segments": [
+        "semiconductor"
+      ],
+      "subtopic": "Tech & Auto",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/ai_chips.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+      "dek": "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. .",
+      "details": {
+        "whenWhere": "26 Dec, 07:29 IST",
+        "paragraphs": [
+          "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. ."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. ."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "tags": [
+        "Tech & Auto",
+        "Mint"
+      ],
+      "published": "2026-12-26T07:29:53+05:30",
+      "relevanceScore": 11.54,
+      "tier": "wire"
+    },
+    {
+      "id": "live-f4e629b027ab",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 06:30 IST",
+      "topic": "tech",
+      "segments": [
+        "semiconductor"
+      ],
+      "subtopic": "Tech & Auto",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/ai_chips.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+      "dek": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
+      "details": {
+        "whenWhere": "26 Dec, 06:30 IST",
+        "paragraphs": [
+          "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+      "tags": [
+        "Tech & Auto",
+        "Mint"
+      ],
+      "published": "2026-12-26T06:30:19+05:30",
+      "relevanceScore": 11.32,
+      "tier": "wire"
+    },
+    {
       "id": "live-b6a9a830cc9c",
       "edition": "morning",
       "status": "new",
@@ -2558,7 +2595,7 @@
         "Bloomberg"
       ],
       "published": "2026-12-26T03:43:06+05:30",
-      "relevanceScore": 10.62,
+      "relevanceScore": 10.51,
       "tier": "wire"
     },
     {
@@ -2597,7 +2634,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T21:21:21+05:30",
-      "relevanceScore": 10.62,
+      "relevanceScore": 10.51,
       "tier": "wire"
     },
     {
@@ -2634,7 +2671,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T08:02:54+05:30",
-      "relevanceScore": 10.37,
+      "relevanceScore": 10.26,
       "tier": "wire"
     },
     {
@@ -2673,7 +2710,7 @@
         "Mint"
       ],
       "published": "2026-12-25T20:04:06+05:30",
-      "relevanceScore": 10.34,
+      "relevanceScore": 10.23,
       "tier": "wire"
     },
     {
@@ -2710,7 +2747,7 @@
         "Financial Times"
       ],
       "published": "2026-12-26T07:30:09+05:30",
-      "relevanceScore": 10.25,
+      "relevanceScore": 10.14,
       "tier": "wire"
     },
     {
@@ -2747,7 +2784,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T07:05:39+05:30",
-      "relevanceScore": 10.16,
+      "relevanceScore": 10.05,
       "tier": "wire"
     },
     {
@@ -2784,7 +2821,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:39:43+05:30",
-      "relevanceScore": 10.07,
+      "relevanceScore": 9.96,
       "tier": "wire"
     },
     {
@@ -2842,7 +2879,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T07:31:31+05:30",
-      "relevanceScore": 10.06,
+      "relevanceScore": 9.95,
       "tier": "wire"
     },
     {
@@ -2879,7 +2916,83 @@
         "The Hindu"
       ],
       "published": "2026-12-26T05:41:02+05:30",
-      "relevanceScore": 9.85,
+      "relevanceScore": 9.74,
+      "tier": "wire"
+    },
+    {
+      "id": "live-7dc1105c6f3e",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 08:42 IST",
+      "topic": "india",
+      "segments": [
+        "power"
+      ],
+      "subtopic": "India & Defence",
+      "source": "NDTV",
+      "sourceTag": "NDTV",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "IIT Bombay Graduate Who Skipped Placements Now Powers 60% Of India's Solar Glass",
+      "dek": "Owais Chunawala's decision to pursue entrepreneurship rather than follow a conventional career path continued to attract scepticism.",
+      "details": {
+        "whenWhere": "26 Dec, 08:42 IST",
+        "paragraphs": [
+          "Owais Chunawala's decision to pursue entrepreneurship rather than follow a conventional career path continued to attract scepticism."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Owais Chunawala's decision to pursue entrepreneurship rather than follow a conventional career path continued to attract scepticism."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.ndtv.com/education/iit-bombay-graduate-who-skipped-placements-now-powers-60-of-indias-solar-glass-12513691#publisher=newsstand",
+      "tags": [
+        "India & Defence",
+        "NDTV"
+      ],
+      "published": "2026-12-26T08:42:00+05:30",
+      "relevanceScore": 9.7,
+      "tier": "wire"
+    },
+    {
+      "id": "live-3da9b5cd25c1",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 08:41 IST",
+      "topic": "tech",
+      "segments": [],
+      "subtopic": "Tech & Auto",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/ai_chips.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
+      "dek": "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027.",
+      "details": {
+        "whenWhere": "26 Dec, 08:41 IST",
+        "paragraphs": [
+          "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
+      "tags": [
+        "Tech & Auto",
+        "Mint"
+      ],
+      "published": "2026-12-26T08:41:16+05:30",
+      "relevanceScore": 9.6,
       "tier": "wire"
     },
     {
@@ -2916,7 +3029,7 @@
         "Mint"
       ],
       "published": "2026-12-26T06:00:19+05:30",
-      "relevanceScore": 9.52,
+      "relevanceScore": 9.41,
       "tier": "wire"
     },
     {
@@ -2955,7 +3068,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T06:59:49+05:30",
-      "relevanceScore": 9.44,
+      "relevanceScore": 9.33,
       "tier": "wire"
     },
     {
@@ -2994,7 +3107,44 @@
         "Mint"
       ],
       "published": "2026-12-25T21:03:47+05:30",
-      "relevanceScore": 9.36,
+      "relevanceScore": 9.24,
+      "tier": "wire"
+    },
+    {
+      "id": "live-9377956bd59e",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 08:50 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "BusinessLine",
+      "sourceTag": "BusinessLine",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Beyond tariffs: India‘s next seafood revolution starts at the pond",
+      "dek": "The India–US trade agreement reopens the world‘s largest seafood market. Whether India wins it will be decided not in Washington, but in two lakh shrimp ponds along our coast — and by the startups building the systems behind them",
+      "details": {
+        "whenWhere": "26 Dec, 08:50 IST",
+        "paragraphs": [
+          "The India–US trade agreement reopens the world‘s largest seafood market. Whether India wins it will be decided not in Washington, but in two lakh shrimp ponds along our coast — and by the startups building the systems behind them"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "The India–US trade agreement reopens the world‘s largest seafood market. Whether India wins it will be decided not in Washington, but in two lakh shrimp ponds along our coast — and by the startups building the systems behind them"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+      "tags": [
+        "India & Defence",
+        "BusinessLine"
+      ],
+      "published": "2026-12-26T08:50:55+05:30",
+      "relevanceScore": 9.04,
       "tier": "wire"
     },
     {
@@ -3031,81 +3181,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T08:26:29+05:30",
-      "relevanceScore": 9.06,
-      "tier": "wire"
-    },
-    {
-      "id": "live-ef65465a34cb",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 07:27 IST",
-      "topic": "aviation",
-      "segments": [],
-      "subtopic": "Aviation & Travel",
-      "source": "NDTV",
-      "sourceTag": "NDTV",
-      "image": "./assets/editorial/rail.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "On Camera, Man Dragged On Car For 3 Km After Dispute Over Spilled Tea In Bhopal",
-      "dek": "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits.",
-      "details": {
-        "whenWhere": "26 Dec, 07:27 IST",
-        "paragraphs": [
-          "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.ndtv.com/india-news/watch-car-drags-man-for-3-km-after-dispute-over-spilled-tea-in-bhopal-12513587#publisher=newsstand",
-      "tags": [
-        "Aviation & Travel",
-        "NDTV"
-      ],
-      "published": "2026-12-26T07:27:50+05:30",
-      "relevanceScore": 8.75,
-      "tier": "wire"
-    },
-    {
-      "id": "live-56b6399193d2",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 06:58 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "NRC should not be rushed, says BJP ally in Manipur",
-      "dek": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
-      "details": {
-        "whenWhere": "26 Dec, 06:58 IST",
-        "paragraphs": [
-          "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T06:58:56+05:30",
-      "relevanceScore": 8.74,
+      "relevanceScore": 8.95,
       "tier": "wire"
     },
     {
@@ -3146,6 +3222,80 @@
       "tier": "wire"
     },
     {
+      "id": "live-ef65465a34cb",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 07:27 IST",
+      "topic": "aviation",
+      "segments": [],
+      "subtopic": "Aviation & Travel",
+      "source": "NDTV",
+      "sourceTag": "NDTV",
+      "image": "./assets/editorial/rail.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "On Camera, Man Dragged On Car For 3 Km After Dispute Over Spilled Tea In Bhopal",
+      "dek": "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits.",
+      "details": {
+        "whenWhere": "26 Dec, 07:27 IST",
+        "paragraphs": [
+          "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "According to police, the incident occurred in the early hours near the Rani Kamlapati railway station under the Habibganj police station limits."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.ndtv.com/india-news/watch-car-drags-man-for-3-km-after-dispute-over-spilled-tea-in-bhopal-12513587#publisher=newsstand",
+      "tags": [
+        "Aviation & Travel",
+        "NDTV"
+      ],
+      "published": "2026-12-26T07:27:50+05:30",
+      "relevanceScore": 8.63,
+      "tier": "wire"
+    },
+    {
+      "id": "live-56b6399193d2",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 06:58 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "NRC should not be rushed, says BJP ally in Manipur",
+      "dek": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
+      "details": {
+        "whenWhere": "26 Dec, 06:58 IST",
+        "paragraphs": [
+          "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T06:58:56+05:30",
+      "relevanceScore": 8.63,
+      "tier": "wire"
+    },
+    {
       "id": "live-8a6b6c542406",
       "edition": "morning",
       "status": "new",
@@ -3179,7 +3329,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:59:01+05:30",
-      "relevanceScore": 8.6,
+      "relevanceScore": 8.49,
       "tier": "wire"
     },
     {
@@ -3216,7 +3366,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:14:27+05:30",
-      "relevanceScore": 8.58,
+      "relevanceScore": 8.46,
       "tier": "wire"
     },
     {
@@ -3253,7 +3403,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T06:10:44+05:30",
-      "relevanceScore": 8.56,
+      "relevanceScore": 8.45,
       "tier": "wire"
     },
     {
@@ -3290,7 +3440,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:34:17+05:30",
-      "relevanceScore": 8.51,
+      "relevanceScore": 8.4,
       "tier": "wire"
     },
     {
@@ -3327,7 +3477,7 @@
         "Mint"
       ],
       "published": "2026-12-26T05:50:19+05:30",
-      "relevanceScore": 8.49,
+      "relevanceScore": 8.37,
       "tier": "wire"
     },
     {
@@ -3364,7 +3514,44 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:37:29+05:30",
-      "relevanceScore": 8.3,
+      "relevanceScore": 8.19,
+      "tier": "wire"
+    },
+    {
+      "id": "live-37caaf5f3b65",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "west_asia",
+      "updatedSince": "New · 25 Dec, 22:30 IST",
+      "topic": "international",
+      "segments": [],
+      "subtopic": "International",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
+      "dek": "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt",
+      "details": {
+        "whenWhere": "25 Dec, 22:30 IST",
+        "paragraphs": [
+          "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Eisenkot's office said he expressed appreciation ‌for Schumer and Jeffries' \"longstanding support for Israel\" and told them he was committed to Republican President Donald Trump's Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece",
+      "tags": [
+        "International",
+        "The Hindu"
+      ],
+      "published": "2026-12-25T22:30:04+05:30",
+      "relevanceScore": 8.16,
       "tier": "wire"
     },
     {
@@ -3401,7 +3588,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:19:33+05:30",
-      "relevanceScore": 8.24,
+      "relevanceScore": 8.12,
       "tier": "wire"
     },
     {
@@ -3438,7 +3625,7 @@
         "Mint"
       ],
       "published": "2026-12-25T21:47:32+05:30",
-      "relevanceScore": 8.12,
+      "relevanceScore": 8.0,
       "tier": "wire"
     },
     {
@@ -3475,7 +3662,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T21:17:53+05:30",
-      "relevanceScore": 8.01,
+      "relevanceScore": 7.9,
       "tier": "wire"
     },
     {
@@ -3512,7 +3699,7 @@
         "Business Standard"
       ],
       "published": "2026-12-26T00:31:09+05:30",
-      "relevanceScore": 7.92,
+      "relevanceScore": 7.8,
       "tier": "wire"
     },
     {
@@ -3549,7 +3736,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:48:08+05:30",
-      "relevanceScore": 7.9,
+      "relevanceScore": 7.79,
       "tier": "wire"
     },
     {
@@ -3586,7 +3773,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:44:33+05:30",
-      "relevanceScore": 7.89,
+      "relevanceScore": 7.77,
       "tier": "wire"
     },
     {
@@ -3623,7 +3810,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T20:37:09+05:30",
-      "relevanceScore": 7.86,
+      "relevanceScore": 7.75,
       "tier": "wire"
     },
     {
@@ -3660,7 +3847,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T02:16:47+05:30",
-      "relevanceScore": 7.71,
+      "relevanceScore": 7.59,
       "tier": "wire"
     },
     {
@@ -3697,7 +3884,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:16:02+05:30",
-      "relevanceScore": 7.64,
+      "relevanceScore": 7.53,
       "tier": "wire"
     },
     {
@@ -3734,117 +3921,6 @@
         "Financial Times"
       ],
       "published": "2026-12-25T19:30:08+05:30",
-      "relevanceScore": 7.61,
-      "tier": "wire"
-    },
-    {
-      "id": "live-d52c7f9d3e68",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 25 Dec, 21:15 IST",
-      "topic": "markets",
-      "segments": [],
-      "subtopic": "Markets",
-      "source": "Mint",
-      "sourceTag": "Mint",
-      "image": "./assets/editorial/markets.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
-      "dek": "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027.",
-      "details": {
-        "whenWhere": "25 Dec, 21:15 IST",
-        "paragraphs": [
-          "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
-      "tags": [
-        "Markets",
-        "Mint"
-      ],
-      "published": "2026-12-25T21:15:13+05:30",
-      "relevanceScore": 7.6,
-      "tier": "wire"
-    },
-    {
-      "id": "live-18468939625a",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 25 Dec, 21:14 IST",
-      "topic": "markets",
-      "segments": [],
-      "subtopic": "Markets",
-      "source": "Mint",
-      "sourceTag": "Mint",
-      "image": "./assets/editorial/markets.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Tukaram Mundhe’s Maha FDA suspends 16 licences; ₹11L in banned products seized | Which food establishments faced action?",
-      "dek": "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized.",
-      "details": {
-        "whenWhere": "25 Dec, 21:14 IST",
-        "paragraphs": [
-          "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.livemint.com/news/india/tukaram-mundhe-s-maha-fda-suspends-16-licences-11l-in-banned-products-seized-which-food-establishments-faced-action-11798210303034.html",
-      "tags": [
-        "Markets",
-        "Mint"
-      ],
-      "published": "2026-12-25T21:14:04+05:30",
-      "relevanceScore": 7.6,
-      "tier": "wire"
-    },
-    {
-      "id": "live-dff59d6ac605",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 01:21 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
-      "dek": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
-      "details": {
-        "whenWhere": "26 Dec, 01:21 IST",
-        "paragraphs": [
-          "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T01:21:22+05:30",
       "relevanceScore": 7.5,
       "tier": "wire"
     },
@@ -3960,6 +4036,117 @@
       "tier": "wire"
     },
     {
+      "id": "live-d52c7f9d3e68",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 25 Dec, 21:15 IST",
+      "topic": "markets",
+      "segments": [],
+      "subtopic": "Markets",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/markets.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
+      "dek": "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027.",
+      "details": {
+        "whenWhere": "25 Dec, 21:15 IST",
+        "paragraphs": [
+          "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Indian Oil, IRCON International and RVNL have announced interim dividends, with record dates on December 30 or 31. IRCTC’s board will consider a FY27 dividend on December 28, and its record date is January 1. The dates fall during the final week of 2026 and start of 2027."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html",
+      "tags": [
+        "Markets",
+        "Mint"
+      ],
+      "published": "2026-12-25T21:15:13+05:30",
+      "relevanceScore": 7.49,
+      "tier": "wire"
+    },
+    {
+      "id": "live-18468939625a",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 25 Dec, 21:14 IST",
+      "topic": "markets",
+      "segments": [],
+      "subtopic": "Markets",
+      "source": "Mint",
+      "sourceTag": "Mint",
+      "image": "./assets/editorial/markets.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Tukaram Mundhe’s Maha FDA suspends 16 licences; ₹11L in banned products seized | Which food establishments faced action?",
+      "dek": "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized.",
+      "details": {
+        "whenWhere": "25 Dec, 21:14 IST",
+        "paragraphs": [
+          "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Maharashtra’s FDA inspected 42 food businesses across six divisions, suspending 16 licences and issuing 23 improvement notices. A separate campaign against prohibited food products led to eight arrests, seven FIRs, six premises sealed and stock worth ₹10.99 lakh seized."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.livemint.com/news/india/tukaram-mundhe-s-maha-fda-suspends-16-licences-11l-in-banned-products-seized-which-food-establishments-faced-action-11798210303034.html",
+      "tags": [
+        "Markets",
+        "Mint"
+      ],
+      "published": "2026-12-25T21:14:04+05:30",
+      "relevanceScore": 7.48,
+      "tier": "wire"
+    },
+    {
+      "id": "live-dff59d6ac605",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 01:21 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+      "dek": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+      "details": {
+        "whenWhere": "26 Dec, 01:21 IST",
+        "paragraphs": [
+          "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T01:21:22+05:30",
+      "relevanceScore": 7.39,
+      "tier": "wire"
+    },
+    {
       "id": "live-25df996804a8",
       "edition": "morning",
       "status": "new",
@@ -3993,7 +4180,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:34:38+05:30",
-      "relevanceScore": 7.45,
+      "relevanceScore": 7.34,
       "tier": "wire"
     },
     {
@@ -4030,7 +4217,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T01:02:15+05:30",
-      "relevanceScore": 7.43,
+      "relevanceScore": 7.32,
       "tier": "wire"
     },
     {
@@ -4067,7 +4254,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T00:52:16+05:30",
-      "relevanceScore": 7.4,
+      "relevanceScore": 7.28,
       "tier": "wire"
     },
     {
@@ -4104,7 +4291,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T00:50:12+05:30",
-      "relevanceScore": 7.39,
+      "relevanceScore": 7.27,
       "tier": "wire"
     },
     {
@@ -4141,44 +4328,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T00:50:04+05:30",
-      "relevanceScore": 7.39,
-      "tier": "wire"
-    },
-    {
-      "id": "live-bd0170746ea3",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 00:47 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-      "dek": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
-      "details": {
-        "whenWhere": "26 Dec, 00:47 IST",
-        "paragraphs": [
-          "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-      "tags": [
-        "India & Defence",
-        "The Hindu"
-      ],
-      "published": "2026-12-26T00:47:03+05:30",
-      "relevanceScore": 7.38,
+      "relevanceScore": 7.27,
       "tier": "wire"
     },
     {
@@ -4215,7 +4365,44 @@
         "Mint"
       ],
       "published": "2026-12-25T20:15:06+05:30",
-      "relevanceScore": 7.38,
+      "relevanceScore": 7.27,
+      "tier": "wire"
+    },
+    {
+      "id": "live-bd0170746ea3",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 00:47 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
+      "dek": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
+      "details": {
+        "whenWhere": "26 Dec, 00:47 IST",
+        "paragraphs": [
+          "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T00:47:03+05:30",
+      "relevanceScore": 7.26,
       "tier": "wire"
     },
     {
@@ -4252,7 +4439,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T00:42:20+05:30",
-      "relevanceScore": 7.36,
+      "relevanceScore": 7.25,
       "tier": "wire"
     },
     {
@@ -4289,81 +4476,7 @@
         "The Hindu"
       ],
       "published": "2026-12-26T00:39:04+05:30",
-      "relevanceScore": 7.35,
-      "tier": "wire"
-    },
-    {
-      "id": "live-192925090dee",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 23:53 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "Business Standard",
-      "sourceTag": "Business Standard",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit",
-      "dek": "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus",
-      "details": {
-        "whenWhere": "25 Dec, 23:53 IST",
-        "paragraphs": [
-          "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html",
-      "tags": [
-        "India & Defence",
-        "Business Standard"
-      ],
-      "published": "2026-12-25T23:53:18+05:30",
-      "relevanceScore": 7.18,
-      "tier": "wire"
-    },
-    {
-      "id": "live-c63fffbe37fa",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "global_general",
-      "updatedSince": "New · 26 Dec, 00:13 IST",
-      "topic": "international",
-      "segments": [],
-      "subtopic": "International",
-      "source": "NDTV",
-      "sourceTag": "NDTV",
-      "image": "./assets/trade.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "On Congress' First List Of Candidates, Old Guard And Dynasties Rule, Turncoats Cash In",
-      "dek": "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round.",
-      "details": {
-        "whenWhere": "26 Dec, 00:13 IST",
-        "paragraphs": [
-          "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
-      "tags": [
-        "International",
-        "NDTV"
-      ],
-      "published": "2026-12-26T00:13:53+05:30",
-      "relevanceScore": 7.15,
+      "relevanceScore": 7.23,
       "tier": "wire"
     },
     {
@@ -4552,6 +4665,80 @@
       "tier": "wire"
     },
     {
+      "id": "live-192925090dee",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 25 Dec, 23:53 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "Business Standard",
+      "sourceTag": "Business Standard",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit",
+      "dek": "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus",
+      "details": {
+        "whenWhere": "25 Dec, 23:53 IST",
+        "paragraphs": [
+          "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Sebi's scrutiny of the appointment and reinstatement of Sundaram-Clayton's company secretary, coupled with R Anandakrishnan's resignation, has brought a simmering promoter dispute into focus"
+      ],
+      "whyItMatters": "",
+      "url": "https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html",
+      "tags": [
+        "India & Defence",
+        "Business Standard"
+      ],
+      "published": "2026-12-25T23:53:18+05:30",
+      "relevanceScore": 7.07,
+      "tier": "wire"
+    },
+    {
+      "id": "live-c63fffbe37fa",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "global_general",
+      "updatedSince": "New · 26 Dec, 00:13 IST",
+      "topic": "international",
+      "segments": [],
+      "subtopic": "International",
+      "source": "NDTV",
+      "sourceTag": "NDTV",
+      "image": "./assets/trade.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "On Congress' First List Of Candidates, Old Guard And Dynasties Rule, Turncoats Cash In",
+      "dek": "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round.",
+      "details": {
+        "whenWhere": "26 Dec, 00:13 IST",
+        "paragraphs": [
+          "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "While several prominent leaders have been accommodated, the list also reveals that the party has chosen to keep some of its biggest political decisions for a later round."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
+      "tags": [
+        "International",
+        "NDTV"
+      ],
+      "published": "2026-12-26T00:13:53+05:30",
+      "relevanceScore": 7.04,
+      "tier": "wire"
+    },
+    {
       "id": "live-079f4088af43",
       "edition": "morning",
       "status": "new",
@@ -4585,7 +4772,7 @@
         "Mint"
       ],
       "published": "2026-12-25T23:15:54+05:30",
-      "relevanceScore": 7.04,
+      "relevanceScore": 6.93,
       "tier": "wire"
     },
     {
@@ -4622,7 +4809,7 @@
         "The Hindu"
       ],
       "published": "2026-12-25T22:46:05+05:30",
-      "relevanceScore": 6.93,
+      "relevanceScore": 6.82,
       "tier": "wire"
     },
     {
@@ -4659,7 +4846,7 @@
         "Mint"
       ],
       "published": "2026-12-25T22:14:43+05:30",
-      "relevanceScore": 6.82,
+      "relevanceScore": 6.7,
       "tier": "wire"
     },
     {
@@ -4696,43 +4883,6 @@
         "Business Standard"
       ],
       "published": "2026-12-25T22:12:58+05:30",
-      "relevanceScore": 6.81,
-      "tier": "wire"
-    },
-    {
-      "id": "live-d246b84707cc",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 04:32 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "NDTV",
-      "sourceTag": "NDTV",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Man Shot Dead In Patna, Probe Underway",
-      "dek": "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack.",
-      "details": {
-        "whenWhere": "26 Dec, 04:32 IST",
-        "paragraphs": [
-          "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack."
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack."
-      ],
-      "whyItMatters": "",
-      "url": "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
-      "tags": [
-        "India & Defence",
-        "NDTV"
-      ],
-      "published": "2026-12-26T04:32:56+05:30",
       "relevanceScore": 6.7,
       "tier": "wire"
     },
@@ -4774,6 +4924,43 @@
       "tier": "wire"
     },
     {
+      "id": "live-d246b84707cc",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 04:32 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "NDTV",
+      "sourceTag": "NDTV",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Man Shot Dead In Patna, Probe Underway",
+      "dek": "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack.",
+      "details": {
+        "whenWhere": "26 Dec, 04:32 IST",
+        "paragraphs": [
+          "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "SP Prakash added that preliminary information suggests a previous dispute and that the individuals involved in the dispute may have carried out the attack."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
+      "tags": [
+        "India & Defence",
+        "NDTV"
+      ],
+      "published": "2026-12-26T04:32:56+05:30",
+      "relevanceScore": 6.59,
+      "tier": "wire"
+    },
+    {
       "id": "live-6bd8f59c02b7",
       "edition": "morning",
       "status": "new",
@@ -4807,7 +4994,7 @@
         "Mint"
       ],
       "published": "2026-12-25T20:44:38+05:30",
-      "relevanceScore": 6.49,
+      "relevanceScore": 6.37,
       "tier": "wire"
     },
     {
@@ -4844,7 +5031,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:39:47+05:30",
-      "relevanceScore": 6.47,
+      "relevanceScore": 6.36,
       "tier": "wire"
     },
     {
@@ -4881,7 +5068,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:33:50+05:30",
-      "relevanceScore": 6.45,
+      "relevanceScore": 6.33,
       "tier": "wire"
     },
     {
@@ -4918,7 +5105,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:33:25+05:30",
-      "relevanceScore": 6.45,
+      "relevanceScore": 6.33,
       "tier": "wire"
     },
     {
@@ -4955,7 +5142,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:32:08+05:30",
-      "relevanceScore": 6.44,
+      "relevanceScore": 6.33,
       "tier": "wire"
     },
     {
@@ -4992,7 +5179,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:29:34+05:30",
-      "relevanceScore": 6.43,
+      "relevanceScore": 6.32,
       "tier": "wire"
     },
     {
@@ -5029,44 +5216,7 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T19:30:48+05:30",
-      "relevanceScore": 6.42,
-      "tier": "wire"
-    },
-    {
-      "id": "live-829d4b387373",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 20:04 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "BusinessLine",
-      "sourceTag": "BusinessLine",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Mustard area rises 70% in Rajasthan’s Alwar district as FPOs help create clusters",
-      "dek": "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage",
-      "details": {
-        "whenWhere": "25 Dec, 20:04 IST",
-        "paragraphs": [
-          "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage"
-        ]
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [
-        "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage"
-      ],
-      "whyItMatters": "",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/mustard-area-rises-70-in-rajasthans-alwar-district-as-fpos-help-create-clusters/article71856770.ece",
-      "tags": [
-        "India & Defence",
-        "BusinessLine"
-      ],
-      "published": "2026-12-25T20:04:19+05:30",
-      "relevanceScore": 6.34,
+      "relevanceScore": 6.3,
       "tier": "wire"
     },
     {
@@ -5107,40 +5257,40 @@
       "tier": "wire"
     },
     {
-      "id": "live-565e7d0be9b9",
+      "id": "live-829d4b387373",
       "edition": "morning",
       "status": "new",
       "isLive": true,
       "arena": "india_policy",
-      "updatedSince": "New · 26 Dec, 00:40 IST",
+      "updatedSince": "New · 25 Dec, 20:04 IST",
       "topic": "india",
       "segments": [],
       "subtopic": "India & Defence",
-      "source": "The Hindu",
-      "sourceTag": "The Hindu",
+      "source": "BusinessLine",
+      "sourceTag": "BusinessLine",
       "image": "./assets/editorial/macro.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
-      "dek": "The veteran leader had written several poems inside the prison, he noted.",
+      "title": "Mustard area rises 70% in Rajasthan’s Alwar district as FPOs help create clusters",
+      "dek": "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage",
       "details": {
-        "whenWhere": "26 Dec, 00:40 IST",
+        "whenWhere": "25 Dec, 20:04 IST",
         "paragraphs": [
-          "The veteran leader had written several poems inside the prison, he noted."
+          "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage"
         ]
       },
       "perspectives": null,
       "impact": null,
       "bullets": [
-        "The veteran leader had written several poems inside the prison, he noted."
+        "The pilot project comes in a year when the price soared to a record high encouraging farmers to expand the coverage"
       ],
       "whyItMatters": "",
-      "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/mustard-area-rises-70-in-rajasthans-alwar-district-as-fpos-help-create-clusters/article71856770.ece",
       "tags": [
         "India & Defence",
-        "The Hindu"
+        "BusinessLine"
       ],
-      "published": "2026-12-26T00:40:48+05:30",
-      "relevanceScore": 6.15,
+      "published": "2026-12-25T20:04:19+05:30",
+      "relevanceScore": 6.23,
       "tier": "wire"
     },
     {
@@ -5177,7 +5327,7 @@
         "Mint"
       ],
       "published": "2026-12-25T19:04:15+05:30",
-      "relevanceScore": 6.12,
+      "relevanceScore": 6.1,
       "tier": "wire"
     },
     {
@@ -5326,6 +5476,43 @@
       ],
       "published": "2026-12-25T16:16:01+05:30",
       "relevanceScore": 6.1,
+      "tier": "wire"
+    },
+    {
+      "id": "live-565e7d0be9b9",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 26 Dec, 00:40 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Hindu",
+      "sourceTag": "The Hindu",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
+      "dek": "The veteran leader had written several poems inside the prison, he noted.",
+      "details": {
+        "whenWhere": "26 Dec, 00:40 IST",
+        "paragraphs": [
+          "The veteran leader had written several poems inside the prison, he noted."
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "The veteran leader had written several poems inside the prison, he noted."
+      ],
+      "whyItMatters": "",
+      "url": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
+      "tags": [
+        "India & Defence",
+        "The Hindu"
+      ],
+      "published": "2026-12-26T00:40:48+05:30",
+      "relevanceScore": 6.04,
       "tier": "wire"
     },
     {
@@ -5547,7 +5734,7 @@
         "NDTV"
       ],
       "published": "2026-12-26T00:54:38+05:30",
-      "relevanceScore": 5.9,
+      "relevanceScore": 5.79,
       "tier": "wire"
     },
     {
@@ -5584,7 +5771,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:57:11+05:30",
-      "relevanceScore": 5.69,
+      "relevanceScore": 5.58,
       "tier": "wire"
     },
     {
@@ -5621,7 +5808,7 @@
         "NDTV"
       ],
       "published": "2026-12-25T23:55:58+05:30",
-      "relevanceScore": 5.69,
+      "relevanceScore": 5.58,
       "tier": "wire"
     },
     {
@@ -5658,44 +5845,39 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T21:13:37+05:30",
-      "relevanceScore": 5.59,
+      "relevanceScore": 5.48,
       "tier": "wire"
     },
     {
-      "id": "live-675ebcf94dbd",
+      "id": "live-e59b25bc7ee6",
       "edition": "morning",
       "status": "new",
       "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 23:07 IST",
-      "topic": "india",
+      "arena": "global_general",
+      "updatedSince": "New · 25 Dec, 15:32 IST",
+      "topic": "aviation",
       "segments": [],
-      "subtopic": "India & Defence",
-      "source": "NDTV",
-      "sourceTag": "NDTV",
-      "image": "./assets/editorial/macro.jpg",
+      "subtopic": "Aviation & Travel",
+      "source": "The Indian Express",
+      "sourceTag": "The Indian Express",
+      "image": "./assets/aerospace.jpg",
       "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Akal Takht Jathedar Condemns 'Hair-Cutting Contest' Organised At Jalandhar School",
-      "dek": "Gargajj asked how anyone could even conceive of organising a hair-cutting competition on Punjab's soil during such a solemn period.",
+      "title": "Ahead of Kumbh, Ujjain airport upgrade gets green nod with blackbuck safeguards",
+      "dek": "",
       "details": {
-        "whenWhere": "25 Dec, 23:07 IST",
-        "paragraphs": [
-          "Gargajj asked how anyone could even conceive of organising a hair-cutting competition on Punjab's soil during such a solemn period."
-        ]
+        "whenWhere": "25 Dec, 15:32 IST"
       },
       "perspectives": null,
       "impact": null,
-      "bullets": [
-        "Gargajj asked how anyone could even conceive of organising a hair-cutting competition on Punjab's soil during such a solemn period."
-      ],
+      "bullets": [],
       "whyItMatters": "",
-      "url": "https://www.ndtv.com/india-news/akal-takht-jathedar-condemns-hair-cutting-contest-at-jalandhar-school-12513277#publisher=newsstand",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNDRDVklDNGg2MlNYWnVvZWdZakRhQUczc3E1SDJNTTdpZk4tQnhYR05TNHk0TkZfOWh0ZFJvV1lLS2dsek9nOThoa3J6NHNyMm9zbllIMFRyQXVhZ3ZvaURwVFV3TC1GYkZjMkFBemd0SVRyaFBkcnRGUnVzVmR1bTloZ0NpTVE5U2NCbDZxc0hHcG5uMHIxZ3hfRnJRR2NsVWM4SjJpSE9ZSm9LRFNF0gG2AUFVX3lxTFBhN2JUMldHbFdHQ0tZaWdqVlB5OW1jRHFVOHUtTEt2S2lGYjBDeExRUGFLWTdMYWlGellhbEw3a2ZvWmFZYW5Kd1JXd1NkOWl1QVRfNlY2V1lVZjhHdS1pdmhySWRZOTNBc3FveGJnRVlyTFQ1TW9jLXBERzB2NXJ3anZDOXBFaUtFWlFNbThmc2VUT2t5czFwRHZ0WVhfZVZrU2RZQVF3YUlUcXFJX0VYUEdjYWl3?oc=5",
       "tags": [
-        "India & Defence",
-        "NDTV"
+        "Aviation & Travel",
+        "The Indian Express"
       ],
-      "published": "2026-12-25T23:07:44+05:30",
-      "relevanceScore": 5.51,
+      "published": "2026-12-25T15:32:35+05:30",
+      "relevanceScore": 5.3,
       "tier": "wire"
     },
     {
@@ -5732,7 +5914,44 @@
         "BusinessLine"
       ],
       "published": "2026-12-25T20:38:23+05:30",
-      "relevanceScore": 5.26,
+      "relevanceScore": 5.15,
+      "tier": "wire"
+    },
+    {
+      "id": "live-ea5093601207",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 25 Dec, 20:55 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "Frontline",
+      "sourceTag": "Frontline",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "The churning of the old order in Bihar",
+      "dek": "Lalu Prasad Yadav and Nitish Kumar, two of Bihar’s most prominent champions of social justice, are fading from the political scene even as their parties flounder in a changed polity the BJP seeks to dominate. What does it mean for Bihar’s future?",
+      "details": {
+        "whenWhere": "25 Dec, 20:55 IST",
+        "paragraphs": [
+          "Lalu Prasad Yadav and Nitish Kumar, two of Bihar’s most prominent champions of social justice, are fading from the political scene even as their parties flounder in a changed polity the BJP seeks to dominate. What does it mean for Bihar’s future?"
+        ]
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [
+        "Lalu Prasad Yadav and Nitish Kumar, two of Bihar’s most prominent champions of social justice, are fading from the political scene even as their parties flounder in a changed polity the BJP seeks to dominate. What does it mean for Bihar’s future?"
+      ],
+      "whyItMatters": "",
+      "url": "https://frontline.thehindu.com/politics/bihar-politics-rjd-jdu-leadership-crisis/article71844525.ece",
+      "tags": [
+        "India & Defence",
+        "Frontline"
+      ],
+      "published": "2026-12-25T20:55:23+05:30",
+      "relevanceScore": 4.91,
       "tier": "wire"
     },
     {
@@ -5847,38 +6066,6 @@
       "tier": "wire"
     },
     {
-      "id": "live-e4616fa10a81",
-      "edition": "morning",
-      "status": "new",
-      "isLive": true,
-      "arena": "india_policy",
-      "updatedSince": "New · 25 Dec, 18:27 IST",
-      "topic": "india",
-      "segments": [],
-      "subtopic": "India & Defence",
-      "source": "The Indian Express",
-      "sourceTag": "The Indian Express",
-      "image": "./assets/editorial/macro.jpg",
-      "imageCredit": "Illustration: Meridian Studio (Original)",
-      "title": "Coimbatore woman’s beheading: Accused picked up while wandering through Goa market",
-      "dek": "",
-      "details": {
-        "whenWhere": "25 Dec, 18:27 IST"
-      },
-      "perspectives": null,
-      "impact": null,
-      "bullets": [],
-      "whyItMatters": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjJWLVZwWnk4ZjBXWkFoa1FKSl8zZkpIeG1HUWdpNGdPS2pzOGpMcVNPR0k3SUZUZVhtMFBsNFM1VTdnbjAwOWQxODMxVTVMaWszOG9mMDNkWkVXMHRHbWtVSnJ4cmZscGNYUE9DUjE4YUZGXzFDNFRpcWk3SjZzdzBMbGFDTm0yTHptei1Oa2dpM2JNR3h1ZE9nNDczTTBJMkhsSnRjdDVid9IBsAFBVV95cUxQN2pEV203YmZ6WWRWWklTSnFtbUVETk1Hdm96MXpmN3lXU3hyMlNtR0hqeWx4aDVwb05JOTBfeXlkWTVVazMwbTk1WDRnclVOdE1GQlpHSmVQNWxMX1dzdXZxNTczcy1SVE05TS1NWjBnUVFMbE92ZTJwclR4UDlKcXpxUF9HZjVFV3J4NUowek1qalpnbHo2eHEtQ3BMYWtJanNEeWZsUzJRT3lzT2ZqbQ?oc=5",
-      "tags": [
-        "India & Defence",
-        "The Indian Express"
-      ],
-      "published": "2026-12-25T18:27:32+05:30",
-      "relevanceScore": 3.9,
-      "tier": "wire"
-    },
-    {
       "id": "live-71b51a3ffadd",
       "edition": "morning",
       "status": "new",
@@ -5907,6 +6094,38 @@
         "The Indian Express"
       ],
       "published": "2026-12-25T17:54:00+05:30",
+      "relevanceScore": 3.9,
+      "tier": "wire"
+    },
+    {
+      "id": "live-8a995bdde212",
+      "edition": "morning",
+      "status": "new",
+      "isLive": true,
+      "arena": "india_policy",
+      "updatedSince": "New · 25 Dec, 17:46 IST",
+      "topic": "india",
+      "segments": [],
+      "subtopic": "India & Defence",
+      "source": "The Indian Express",
+      "sourceTag": "The Indian Express",
+      "image": "./assets/editorial/macro.jpg",
+      "imageCredit": "Illustration: Meridian Studio (Original)",
+      "title": "In Punjab, 6 AAP candidates face ED heat on poll eve: CM’s OSD to Minister, MLAs",
+      "dek": "",
+      "details": {
+        "whenWhere": "25 Dec, 17:46 IST"
+      },
+      "perspectives": null,
+      "impact": null,
+      "bullets": [],
+      "whyItMatters": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWdXd25Ha2NJZGJUeTV3S0pBeVg2SUtRTWRWRS1OWG5Ocm05b1l0Wk9QaU9xdUhmdlRvZU9DYktZaEhRVUQ4Z05idmtmWWI0TUJSQTZoSUlYcUF5Vm5SdkNLUDB6RElJQW45M1JSMTNpRm94TUVhWWZCTk1laHhjMU1ZNUZIdktkMVgwWmRPQjFHODNlS3hzMnZ0VE1Oa2VWa0ROMXZxY3JXWWJlakNIWkZRZEtwd0tIa1FwdWpJWFgtd9IByAFBVV95cUxQRXJoSERveDc2bWNaUkNra0p3T2Vid3ZKRnhXMllOOGZ6THQxblJObWJPME5iUnNJSklFczdwVDJkbmZGSXVyYTd4WDE4Q0RITzlBQTNjZ0UwRmR3dHAxRlE5RG5xU0YxQnJyUWpjcWRKUXdKd1VLRzdSOHdSTjFCQmUzZWF1NmpwQjlMNE51TEhIaWxGMjJkbEJQbExfNTFYQ1FnSV9FRzEzN0lVd3B1eFA1NTFZWXFyUEVaMU1hNmJKQldmcnhyQQ?oc=5",
+      "tags": [
+        "India & Defence",
+        "The Indian Express"
+      ],
+      "published": "2026-12-25T17:46:53+05:30",
       "relevanceScore": 3.9,
       "tier": "wire"
     },
@@ -6205,7 +6424,7 @@
         "Frontline"
       ],
       "published": "2026-12-25T19:27:10+05:30",
-      "relevanceScore": 2.5,
+      "relevanceScore": 2.4,
       "tier": "wire"
     }
   ]
