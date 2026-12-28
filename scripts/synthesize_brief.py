@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
-"""Optional Gemini API editorial synthesis for Meridian's top ranked stories.
+"""Hardened Gemini API editorial synthesis for Meridian's Top 24 stories.
 
 - Reads GEMINI_API_KEY from environment (never hardcoded).
-- Synthesizes ONLY the top high-signal stories (default: 20) in small batches
-  for fast, low-cost execution on Gemini 2.5 Flash.
-- Produces strictly news-grounded:
-    * 60–90 word essence (dek)
-    * 5Ws (whoWhat, whenWhere, howWhy — empty if unsupported by sources)
-    * Geopolitical vantage-point analysis (only when >= 2 distinct outlets exist)
-    * Why it matters & impact (whyItMatters, 2–3 points, watchNext)
-- Caches results in data/synthesis_cache.json keyed by story id + source signature.
+- Passes full ISO published date (with YEAR) so Gemini never hallucinates 2023.
+- Instructs Gemini to drop unrelated 'other_sources' instead of rationalizing them.
+- Requests happening / why_happening / investment_lens for 'markets' stories.
+- Uses 4-story batches with retry + automatic per-story fallback to hit 24/24.
+- Tracks exact model used and failed count; caches by story + source signature.
 - Zero third-party Python dependencies (stdlib only).
 """
 from __future__ import annotations
@@ -43,11 +40,10 @@ def _resolve_models(api_key: str) -> list[str]:
         ]
         skip = ("tts", "image", "audio", "live", "embedding", "imagen", "veo", "aqa", "learnlm")
         flash = [m for m in available if "flash" in m and not any(s in m for s in skip)]
-        print(f"[synthesize_brief] available flash models: {flash[:10]}", flush=True)
         ordered = []
         for pref in (
-            "gemini-3.5-flash",
             "gemini-3.5-flash-lite",
+            "gemini-3.5-flash",
             "gemini-flash-latest",
             "gemini-3.1-flash-lite",
             "gemini-flash-lite-latest",
@@ -62,12 +58,9 @@ def _resolve_models(api_key: str) -> list[str]:
             return ordered
         if available:
             return available[:3]
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="ignore")[:300]
-        print(f"[synthesize_brief] ListModels HTTP {exc.code}: {body}", flush=True)
     except Exception as exc:
         print(f"[synthesize_brief] ListModels failed: {exc}", flush=True)
-    return ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]
+    return ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-flash-latest"]
 
 
 def _load_cache() -> dict:
@@ -81,9 +74,8 @@ def _load_cache() -> dict:
 
 def _save_cache(cache: dict) -> None:
     CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    # Trim cache to 250 most recent entries
-    if len(cache) > 250:
-        keys = list(cache.keys())[-250:]
+    if len(cache) > 300:
+        keys = list(cache.keys())[-300:]
         cache = {k: cache[k] for k in keys}
     CACHE_PATH.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -92,8 +84,10 @@ def _signature(story: dict) -> str:
     angles = (story.get("perspectives") or {}).get("angles") or []
     blob = json.dumps(
         {
+            "v": 2,
             "t": story.get("title", ""),
             "d": story.get("dek", ""),
+            "p": (story.get("published") or "")[:10],
             "a": [(x.get("source"), x.get("title")) for x in angles],
         },
         sort_keys=True,
@@ -102,10 +96,11 @@ def _signature(story: dict) -> str:
     return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
 
 
-def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]:
+def _call_gemini(api_key: str, model_name: str, batch: list[dict], timeout: int = 45) -> list[dict]:
     compact_inputs = []
     for s in batch:
         angles = (s.get("perspectives") or {}).get("angles") or []
+        pub_iso = str(s.get("published") or "")[:10]
         compact_inputs.append(
             {
                 "id": s["id"],
@@ -113,7 +108,8 @@ def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]
                 "primary_source": s.get("source", ""),
                 "headline": s.get("title", ""),
                 "snippet": s.get("dek", ""),
-                "published": s.get("updatedSince", ""),
+                "published_date_iso": pub_iso,
+                "published_label": s.get("updatedSince", ""),
                 "other_sources": [
                     {
                         "source": a.get("source", ""),
@@ -127,20 +123,27 @@ def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]
         )
 
     prompt = (
-        "You are an executive news editor writing crisp, sober, deeply analytical briefs "
-        "for an informed reader in India interested in geopolitics, defence, Indian policy, "
-        "global economy, heavy industry (semiconductor, pharma, data centres, steel, nuclear, "
-        "oil & gas, power), aviation/aerospace, markets, and tech.\n\n"
-        "STRICT RULES:\n"
-        "1. Rely ONLY on facts present in the input headlines/snippets. Never fabricate figures, quotes, or events.\n"
-        "2. Write strictly about the NEWS — NEVER mention RSS, feeds, apps, Meridian, or 'check the source'.\n"
-        "3. If a detail (e.g., how/why or impact) is not reasonably grounded in the facts, return an empty string.\n"
-        "4. For 'perspectives_analysis': ONLY populate when 'other_sources' is non-empty. Explain HOW and WHY "
-        "the framing differs across geographical vantage points & national/economic interests, and note key convergence/divergence.\n"
-        "5. Keep 'essence' sharp and readable: 55–85 words summarizing the core story without repeating the headline verbatim.\n"
-        "6. Return ONLY a JSON array matching the exact input 'id's, with keys:\n"
-        "   id, essence, who_what, when_where, how_why, details_extra (array of 0-2 short factual paragraphs), "
-        "perspectives_analysis, why_it_matters, impact_points (array of 0-3 {area, detail}), watch_next.\n\n"
+        "You are an executive news editor writing crisp, factually strict, analytical briefs "
+        "for an informed reader in India interested in geopolitics, defence/military aviation, "
+        "Indian Parliament & policy, global economy, heavy industry (semiconductor, pharma, "
+        "data centres, steel, nuclear, oil & gas, power), aviation/aerospace, markets, and tech.\n\n"
+        "STRICT FACTUAL & EDITORIAL RULES:\n"
+        "1. DATE ACCURACY: Use the EXACT year from 'published_date_iso' (never invent 2023/2024 or any other year!).\n"
+        "2. GROUNDING: Rely ONLY on facts explicitly present in the input headline, snippet, and VERIFIED matching "
+        "other_sources. NEVER blend statistics, tail numbers, countries, or companies across unrelated stories!\n"
+        "3. DROP UNRELATED SOURCES: Review every item in 'other_sources'. If an item is NOT clearly about the exact "
+        "same event/country/entity as the primary headline, list its exact 'source' name in 'dropped_sources' and DO NOT "
+        "cite or rationalize it anywhere in your text.\n"
+        "4. NO META-COMMENTARY: Write strictly about the news. Never mention RSS, feeds, apps, Meridian, or 'check the source'.\n"
+        "5. ONLY CITE PRESENT REGIONS: In 'perspectives_analysis', only mention countries/outlets actually present in "
+        "the retained 'other_sources' (not dropped ones). Explain HOW and WHY framing differs by strategic/economic vantage.\n"
+        "6. ESSENCE: Write a crisp 55–80 word 'essence' covering core facts without echoing the headline verbatim.\n"
+        "7. MARKETS STORIES (topic == 'markets'): Populate 'happening', 'why_happening', and 'investment_lens' "
+        "(objective, non-advisory lens on sector/investor exposure). For non-market topics, leave those three as empty strings.\n"
+        "8. Return ONLY a JSON array matching exact input 'id's, with keys:\n"
+        "   id, essence, who_what, when_where, how_why, details_extra (0-2 short factual paragraphs), "
+        "dropped_sources (array of source name strings), perspectives_analysis, why_it_matters, "
+        "impact_points (0-3 {area, detail}), watch_next, happening, why_happening, investment_lens.\n\n"
         "INPUT STORIES:\n"
         + json.dumps(compact_inputs, ensure_ascii=False)
     )
@@ -149,7 +152,7 @@ def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]
         {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 0.25,
+                "temperature": 0.2,
                 "responseMimeType": "application/json",
             },
         }
@@ -159,13 +162,10 @@ def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]
     req = urllib.request.Request(
         api_url,
         data=body,
-        headers={
-            "Content-Type": "application/json",
-            "x-goog-api-key": api_key,
-        },
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
         data = json.loads(resp.read().decode("utf-8"))
 
     candidates = data.get("candidates") or []
@@ -176,7 +176,21 @@ def _call_gemini(api_key: str, model_name: str, batch: list[dict]) -> list[dict]
     return parsed if isinstance(parsed, list) else []
 
 
-def _apply_synthesis(story: dict, syn: dict) -> None:
+def _apply_synthesis(story: dict, syn: dict, model_used: str) -> None:
+    # Prune any unrelated alternate sources flagged by the model
+    dropped = {str(x).strip().lower() for x in (syn.get("dropped_sources") or []) if str(x).strip()}
+    if dropped and story.get("perspectives") and isinstance(story["perspectives"].get("angles"), list):
+        kept = [story["perspectives"]["angles"][0]] + [
+            ang for ang in story["perspectives"]["angles"][1:]
+            if str(ang.get("source") or "").strip().lower() not in dropped
+        ]
+        if len(kept) >= 2:
+            story["perspectives"]["angles"] = kept
+            n = len(kept) - 1
+            story["perspectives"]["note"] = f"Diverse coverage from {n} other outlet{'s' if n != 1 else ''}"
+        else:
+            story["perspectives"] = None
+
     essence = (syn.get("essence") or "").strip()
     if essence:
         story["dek"] = essence
@@ -208,8 +222,7 @@ def _apply_synthesis(story: dict, syn: dict) -> None:
 
     p_analysis = (syn.get("perspectives_analysis") or "").strip()
     if story.get("perspectives") and len(story["perspectives"].get("angles") or []) >= 2:
-        if p_analysis:
-            story["perspectives"]["analysis"] = p_analysis
+        story["perspectives"]["analysis"] = p_analysis
 
     why = (syn.get("why_it_matters") or "").strip()
     pts = [
@@ -226,69 +239,95 @@ def _apply_synthesis(story: dict, syn: dict) -> None:
         }
         story["whyItMatters"] = why
 
+    happening = (syn.get("happening") or "").strip()
+    why_hap = (syn.get("why_happening") or "").strip()
+    inv_lens = (syn.get("investment_lens") or "").strip()
+    if story.get("topic") == "markets" and (happening or why_hap or inv_lens):
+        if happening:
+            story["happening"] = happening
+        if why_hap:
+            story["whyHappening"] = why_hap
+        if inv_lens:
+            story["investmentLens"] = inv_lens
+
     story["aiSynthesized"] = True
+    story["synthesisModel"] = model_used
 
 
-def synthesize_stories(articles: list[dict], max_stories: int = 20) -> int:
-    """Enrich top-ranked stories in-place using Gemini API if GEMINI_API_KEY is configured."""
+def _attempt_batch(api_key: str, models: list[str], batch: list[dict], timeout: int = 45) -> tuple[list[dict], str]:
+    last_err = ""
+    for attempt, m_name in enumerate(models[:3]):
+        try:
+            res = _call_gemini(api_key, m_name, batch, timeout=timeout)
+            if res:
+                return res, m_name
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", errors="ignore")[:180]
+            last_err = f"HTTP {exc.code} ({m_name}): {body}"
+            if exc.code in (429, 500, 502, 503, 504):
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            break
+        except Exception as exc:
+            last_err = f"{m_name}: {exc}"
+            time.sleep(1.5)
+    print(f"[synthesize_brief] batch fallback triggered: {last_err}", flush=True)
+    return [], ""
+
+
+def synthesize_stories(articles: list[dict], max_stories: int = 24) -> dict:
+    """Enrich top-ranked stories via Gemini API with batch + per-story fallback."""
     api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or "").strip()
     if not api_key:
-        return 0
+        return {"synthesized": 0, "failed": 0, "model": ""}
 
     cache = _load_cache()
     targets = articles[:max_stories]
     to_call: list[dict] = []
     applied = 0
+    failed = 0
+    models_used: set[str] = set()
 
     for s in targets:
         sig = _signature(s)
         cached = cache.get(sig)
         if cached:
-            _apply_synthesis(s, cached)
+            _apply_synthesis(s, cached, cached.get("_model", "cache"))
             applied += 1
         else:
             s["_syn_sig"] = sig
             to_call.append(s)
 
     models = _resolve_models(api_key)
-    print(f"[synthesize_brief] model order: {models[:3]}", flush=True)
+    print(f"[synthesize_brief] model order: {models[:3]} | uncached: {len(to_call)}", flush=True)
 
-    # Batch 4 stories per Gemini call with retry + fallback model on 503/429
     for i in range(0, len(to_call), 4):
         batch = to_call[i : i + 4]
-        results = None
-        last_err = ""
-        for attempt, m_name in enumerate([models[0], models[0], *(models[1:3])]):
-            try:
-                results = _call_gemini(api_key, m_name, batch)
-                if results:
-                    break
-            except urllib.error.HTTPError as exc:
-                body = exc.read().decode("utf-8", errors="ignore")[:220]
-                last_err = f"HTTP {exc.code} ({m_name}): {body}"
-                if exc.code in (429, 500, 502, 503, 504):
-                    time.sleep(2.5 * (attempt + 1))
-                    continue
-                break
-            except Exception as exc:
-                last_err = f"{m_name}: {exc}"
-                time.sleep(2.0)
-                continue
-        if results:
-            by_id = {str(r.get("id")): r for r in results if isinstance(r, dict)}
-            for s in batch:
-                sig = s.pop("_syn_sig", "")
-                syn = by_id.get(str(s["id"]))
-                if syn:
-                    _apply_synthesis(s, syn)
-                    if sig:
-                        cache[sig] = syn
-                    applied += 1
-        else:
-            print(f"[synthesize_brief] batch failed after retries: {last_err}", flush=True)
-            for s in batch:
-                s.pop("_syn_sig", None)
+        results, m_used = _attempt_batch(api_key, models, batch, timeout=45)
+        by_id = {str(r.get("id")): r for r in results if isinstance(r, dict)}
+
+        for s in batch:
+            sig = s.pop("_syn_sig", "")
+            syn = by_id.get(str(s["id"]))
+            used = m_used
+            if not syn:
+                # Per-story fallback so one bad batch never wipes out lead stories (#1–#4)!
+                single_res, single_m = _attempt_batch(api_key, models, [s], timeout=35)
+                if single_res and isinstance(single_res[0], dict):
+                    syn = single_res[0]
+                    used = single_m
+            if syn:
+                syn["_model"] = used
+                _apply_synthesis(s, syn, used)
+                if sig:
+                    cache[sig] = syn
+                applied += 1
+                if used:
+                    models_used.add(used)
+            else:
+                failed += 1
 
     _save_cache(cache)
-    print(f"[synthesize_brief] synthesized {applied}/{len(targets)} top stories ({models[0]})", flush=True)
-    return applied
+    model_label = ", ".join(sorted(models_used)) if models_used else models[0]
+    print(f"[synthesize_brief] synthesized {applied}/{len(targets)} (failed={failed}) [{model_label}]", flush=True)
+    return {"synthesized": applied, "failed": failed, "model": model_label}

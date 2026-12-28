@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meridian-pwa-v22';
+const CACHE_NAME = 'meridian-pwa-v23';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -38,7 +38,8 @@ self.addEventListener('fetch', (event) => {
     request.mode === 'navigate' ||
     url.pathname === '/' ||
     url.pathname.endsWith('/index.html') ||
-    url.pathname.endsWith('/data/latest.json');
+    url.pathname.endsWith('/data/latest.json') ||
+    url.pathname.endsWith('/data/markets.json');
 
   if (isFreshResource) {
     event.respondWith(

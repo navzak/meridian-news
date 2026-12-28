@@ -49,13 +49,13 @@ SUBTOPIC_LABELS = {
 }
 
 SEGMENT_RULES = {
-    "semiconductor": ("semiconductor", "wafer", "fab", "foundry", "osat", "chip", "chips", "lithography"),
+    "semiconductor": ("semiconductor", "semicon", "wafer", "fab", "foundry", "osat", "chip", "chips", "lithography"),
     "pharma": ("pharmaceutical", "pharma", "biotech", "drugmaker", "api", "vaccine", "clinical trial"),
     "datacentre": ("data centre", "data center", "hyperscale", "colocation", "server rack", "ai campus"),
     "steel": ("steel", "blast furnace", "iron ore", "aluminium", "aluminum", "smelter", "alloy"),
     "nuclear": ("nuclear", "smr", "reactor", "uranium", "thorium", "npcil", "bsmr"),
-    "oilgas": ("oil & gas", "oil and gas", "refinery", "lng", "pipeline", "petroleum", "crude", "upstream"),
-    "power": ("power plant", "power grid", "transmission", "turbine", "thermal", "substation", "electricity", "solar", "renewable"),
+    "oilgas": ("oil & gas", "oil and gas", "refinery", "lng", "gas pipeline", "oil pipeline", "petroleum", "crude", "upstream"),
+    "power": ("power plant", "power grid", "transmission", "turbine", "thermal power", "substation", "electricity", "solar power", "renewable"),
     "manufacturing": ("manufacturing", "industrial", "factory", "plant", "pli", "capex", "engineering"),
 }
 
@@ -101,20 +101,40 @@ NOISE_PATTERNS = [
     r"\bcrowd crush at .*concert\b",
     r"\btoday'?s? gold rate\b",
     r"\bgold rate today\b",
+    r"\bends life\b",
+    r"\bshot dead\b(?!.*(bangladesh|border|soldier|terrorist|militant|police encounter))",
+    r"\banswer key\b",
+    r"\bpariksha pe charcha\b",
+    r"\bmba interview\b",
+    r"\bcat 20\d{2}\b",
+    r"\bctet 20\d{2}\b",
+    r"\bugc net\b",
+    r"\bmrs\.? india\b",
+    r"\bforced marriage\b",
+    r"\brapido driver\b",
+    r"\bextortion\b",
+    r"\bselling baby\b",
+    r"\blorry crash\b",
+    r"\bblood pressure medicine\b",
+    r"\bparrots? mimic\b",
+    r"\bmost anticipated movies\b",
+    r"\bbest works of fiction\b",
+    r"\bbroker'?s call\b",
+    r"\btaking stock of\b",
 ]
 NOISE_RE = re.compile("|".join(NOISE_PATTERNS), re.IGNORECASE)
 
 GLOBAL_GEO_TERMS = (
     "russia", "russian", "ukraine", "ukrainian", "kyiv", "moscow", "kremlin", "putin",
-    "finland", "nato", "europe", "european", "germany", "france", "macron", "uk ", "britain",
+    "finland", "nato", "europe", "european", "germany", "france", "macron", "uk", "britain",
     "britons", "london", "china", "chinese", "beijing", "xi jinping", "taiwan", "taipei",
     "japan", "tokyo", "korea", "seoul", "pyongyang", "usa", "u.s.", "united states", "trump",
-    "white house", "pentagon", "congress", "fed ", "wall street", "canada", "mexico", "brazil",
+    "white house", "pentagon", "us congress", "u.s. congress", "fed", "wall street", "canada", "mexico", "brazil",
     "israel", "israeli", "gaza", "hamas", "hezbollah", "iran", "iranian", "tehran", "irgc",
     "hormuz", "yemen", "houthi", "syria", "lebanon", "iraq", "saudi", "uae", "qatar", "turkey",
     "nigeria", "cameroon", "ecuador", "serbia", "belgrade", "somalia", "sudan", "ethiopia", "cuba", "cuban", "havana", "congo", "kinshasa", "kuwait", "africa", "kenya", "egypt", "venezuela", "haiti", "peru", "colombia", "mexico", "brazil", "chile", "argentina", "sweden", "norway", "poland", "spain", "italy", "australia", "sydney", "singapore",
     "indonesia", "myanmar", "thailand", "philippines", "vietnam", "bangladesh", "hasina",
-    "dhaka", "sri lanka", "nepal", "afghanistan", "taliban", "pakistan", "islamabad", "un ",
+    "dhaka", "sri lanka", "nepal", "afghanistan", "taliban", "pakistan", "islamabad", "united nations",
     "united nations", "wto", "imf", "g7", "g20", "brics", "global", "world",
 )
 
@@ -155,10 +175,52 @@ def _has_kw(blob: str, kw: str) -> bool:
     return bool(re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", blob))
 
 
+DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+BEAT_NAMES = {"Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire", "Research & White Papers"}
+PREFERRED_NAMES = {
+    "The Hindu", "The Indian Express", "Business Standard", "Mint", "BusinessLine",
+    "NDTV", "Malayala Manorama", "Frontline", "Bloomberg", "Financial Times",
+    "WSJ", "CNN", "TIME",
+}
+SOURCE_ALIASES = {
+    "livemint": "Mint",
+    "mint": "Mint",
+    "the economic times": "Economic Times",
+    "economic times": "Economic Times",
+    "the hindu businessline": "BusinessLine",
+    "businessline": "BusinessLine",
+    "the times of india": "Times of India",
+    "times of india": "Times of India",
+    "indian express": "The Indian Express",
+    "the indian express": "The Indian Express",
+    "business standard": "Business Standard",
+    "hindustan times": "Hindustan Times",
+    "the telegraph": "Telegraph India",
+    "telegraph india": "Telegraph India",
+    "bbc": "BBC News",
+    "financial times": "Financial Times",
+}
+
+
+def _canon_source(raw_name: str, fallback: str) -> str:
+    s = (raw_name or "").strip()
+    if not s:
+        return fallback
+    low = s.lower()
+    if low.startswith(("http://", "https://", "www.")) or re.search(r"\.[a-z]{2,4}(/|$)", low):
+        return fallback
+    return SOURCE_ALIASES.get(low, s)
+
+
 def _is_noise(title: str, dek: str) -> bool:
-    blob = f"{title} {dek}"
-    # Keep high-importance security/policy stories even if they mention a sensitive word
-    if any(_has_kw(blob.lower(), k) for k in ("parliament", "supreme court", "minister", "cabinet", "policy", "bill", "military", "army", "iaf", "navy", "terror", "ceasefire", "missile", "sanction", "tariff", "rbi", "gdp")):
+    # Drop Devanagari/non-English releases in the English digest
+    if DEVANAGARI_RE.search(title):
+        return True
+    blob = f"{title} {dek}".replace("\u2019", "'").replace("\u2018", "'")
+    low = blob.lower()
+    if re.search(r"\b(answer key|today's gold rate|gold rate today|mba interview|cat 20\d\d|ctet 20\d\d|ugc net|mrs\.? india|pariksha pe charcha)\b", low):
+        return True
+    if any(_has_kw(low, k) for k in ("parliament", "lok sabha", "rajya sabha", "supreme court", "cabinet", "bill", "military", "army", "iaf", "navy", "ceasefire", "missile", "sanction", "tariff", "rbi", "gdp")):
         return False
     return bool(NOISE_RE.search(blob))
 
@@ -184,19 +246,25 @@ def detect_segments(title: str, dek: str) -> list[str]:
 
 def pick_safe_visual(topic: str, title: str, dek: str) -> str:
     blob = f"{title} {dek}".lower()
-    if any(_has_kw(blob, k) for k in ("nuclear", "smr", "reactor", "uranium", "power plant", "power grid", "transmission", "thermal", "refinery", "lng", "pipeline")):
+    if topic == "india" and any(_has_kw(blob, k) for k in ("parliament", "lok sabha", "rajya sabha", "winter session", "cabinet", "supreme court", "bill")):
+        return "./assets/editorial/macro.jpg"
+    if topic == "markets":
+        return "./assets/editorial/markets.jpg"
+    if topic == "economy" and not any(_has_kw(blob, k) for k in ("nuclear", "power plant", "refinery", "lng")):
+        return "./assets/editorial/macro.jpg"
+    if any(_has_kw(blob, k) for k in ("nuclear", "smr", "reactor", "uranium", "power plant", "power grid", "transmission", "thermal power", "refinery", "lng", "gas pipeline", "oil pipeline")):
         return "./assets/editorial/industrial_energy.jpg"
-    if any(_has_kw(blob, k) for k in ("steel", "blast furnace", "aluminium", "smelter", "data centre", "data center", "hyperscale", "foundry", "wafer", "osat")):
+    if any(_has_kw(blob, k) for k in ("steel", "blast furnace", "aluminium", "smelter", "data centre", "data center", "hyperscale", "foundry", "wafer", "osat", "semicon", "semiconductor")):
         return "./assets/editorial/industrial_steel_dc.jpg"
-    if any(_has_kw(blob, k) for k in ("hormuz", "tanker", "naval", "strait", "maritime", "crude", "oil ship")):
+    if any(_has_kw(blob, k) for k in ("hormuz", "oil tanker", "naval", "strait", "maritime", "crude oil", "oil ship")):
         return "./assets/editorial/maritime.jpg"
-    if any(_has_kw(blob, k) for k in ("tejas", "iaf", "fighter", "rafale", "air force", "amca", "military aviation", "missile", "airspace", "jet")):
+    if any(_has_kw(blob, k) for k in ("tejas", "iaf", "fighter", "rafale", "air force", "amca", "military aviation", "missile", "airspace", "airstrike", "drone", "strikes on ukraine")):
         return "./assets/tejas.jpg"
-    if any(_has_kw(blob, k) for k in ("airbus", "boeing", "embraer", "comac", "c919", "aircraft", "airline", "airport", "flight", "flights")):
+    if any(_has_kw(blob, k) for k in ("airbus", "boeing", "embraer", "comac", "c919", "aircraft", "airline", "airport", "flight", "flights", "digiyatra", "spicejet", "indigo", "akasa")):
         return "./assets/aerospace.jpg"
-    if any(_has_kw(blob, k) for k in ("railway", "railways", "rail line", "train", "metro", "expressway", "vande bharat", "highway")):
+    if any(_has_kw(blob, k) for k in ("railway", "railways", "rail line", "train", "metro rail", "metro line", "expressway", "vande bharat", "highway")):
         return "./assets/editorial/rail.jpg"
-    if any(_has_kw(blob, k) for k in ("isro", "navic", "satellite", "rocket", "space", "launch", "nasa", "moon")):
+    if any(_has_kw(blob, k) for k in ("isro", "navic", "satellite", "rocket", "nasa", "moon mission", "spacecraft", "space mission")):
         return "./assets/editorial/space.jpg"
     if any(_has_kw(blob, k) for k in ("movie", "film", "cinema", "box office", "actor", "bollywood")):
         return "./assets/editorial/cinema.jpg"
@@ -226,7 +294,7 @@ def pick_safe_visual(topic: str, title: str, dek: str) -> str:
 def latest_edition_boundary(now_ist: dt.datetime) -> tuple[dt.datetime, str, str]:
     """Return (boundary_dt_ist, edition_name, edition_id) for 06:15 & 20:40 IST (ready before 6:45 AM & 9 PM)."""
     t_am = now_ist.replace(hour=5, minute=45, second=0, microsecond=0)
-    t_pm = now_ist.replace(hour=20, minute=10, second=0, microsecond=0)
+    t_pm = now_ist.replace(hour=19, minute=40, second=0, microsecond=0)
     if now_ist >= t_pm:
         return t_pm, "evening", f"{now_ist.strftime('%Y-%m-%d')}-pm"
     if now_ist >= t_am:
@@ -294,9 +362,17 @@ def classify(title: str, dek: str, region: str, topic_rules: dict[str, list[str]
         if s > 0:
             scores[topic] = s
 
-    # Explicit global-geography correction when an Indian paper covers foreign news
-    mentions_global = any(g in blob for g in GLOBAL_GEO_TERMS)
-    mentions_india = any(_has_kw(blob, k) for k in ("india", "indian", "modi", "delhi", "mumbai", "bengaluru", "chennai", "kolkata", "kerala", "punjab", "gujarat", "odisha", "assam", "kashmir", "meghalaya", "rbi", "sebi", "isro", "iaf", "hal", "parliament", "supreme court", "nifty", "sensex"))
+    # Strip trailing "from india"/"in india" when judging whether a foreign leader story is really global
+    india_blob = re.sub(r"\bfrom india\b", "", blob)
+    mentions_global = any(_has_kw(blob, g) for g in GLOBAL_GEO_TERMS)
+    mentions_india = any(_has_kw(india_blob, k) for k in ("india", "indian", "modi", "delhi", "mumbai", "bengaluru", "chennai", "kolkata", "kerala", "punjab", "gujarat", "odisha", "assam", "kashmir", "meghalaya", "telangana", "tamil nadu", "rbi", "sebi", "isro", "iaf", "hal", "parliament", "lok sabha", "rajya sabha", "supreme court", "nifty", "sensex", "rupee", "indian national congress", "tpcc"))
+    # Avoid classifying "taking stock of..." as Markets or "gold outlook" as Economy
+    if "taking stock" in blob and "markets" in scores:
+        scores["markets"] = max(0, scores["markets"] - 2)
+    if any(_has_kw(blob, k) for k in ("ipo", "share buyback", "buyback", "gold price", "gold may", "gold, silver")):
+        scores["markets"] = scores.get("markets", 0) + 3
+        if "industrial" in scores:
+            scores["industrial"] = max(0, scores["industrial"] - 2)
 
     if scores:
         # Boost specific high-value beats slightly over generic 'india'
@@ -352,12 +428,16 @@ def parse_feed(xml_bytes: bytes, source_name: str, region: str, vantage: str = "
         # Clean Google News RSS suffix ("Headline - The Hindu") & keep real publisher name on beat feeds
         if "news.google.com" in link and " - " in title:
             head, tail = title.rsplit(" - ", 1)
-            if 2 <= len(tail.strip()) <= 36:
+            if 2 <= len(tail.strip()) <= 40:
                 title = head.strip()
-                if source_name in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"):
-                    eff_source = tail.strip()
+                if source_name in BEAT_NAMES:
+                    eff_source = _canon_source(tail.strip(), source_name)
+                else:
+                    eff_source = _canon_source(source_name, source_name)
         elif " - " in title and title.endswith(source_name):
             title = title[: -(len(source_name) + 3)].strip()
+        else:
+            eff_source = _canon_source(eff_source, source_name)
         if "news.google.com" in link and (len(desc) < 15 or desc.lower().startswith(title[:20].lower())):
             desc = ""
 
@@ -443,10 +523,20 @@ def _build_alt_matches(
         title_idf = sum(idf.get(w, 1.0) for w in shared_title)
         union_len = len(p_toks | alt["_tokens"])
         jaccard = len(shared) / union_len if union_len else 0.0
+        # Country/entity compatibility guard: never fuse two DIFFERENT named countries!
+        key_countries = ("japan", "india", "china", "russia", "ukraine", "finland", "bangladesh", "cuba", "israel", "iran", "yemen", "sudan", "ethiopia", "korea", "taiwan", "pakistan", "somalia", "hong kong", "telangana", "kerala", "delhi", "mumbai", "seoul")
+        p_low = f"{primary_title} {primary_dek[:120]}".lower()
+        a_low = f"{alt['title']} {alt['dek'][:120]}".lower()
+        p_c = {c for c in key_countries if _has_kw(p_low, c)}
+        a_c = {c for c in key_countries if _has_kw(a_low, c)}
+        if p_c and a_c and not (p_c & a_c):
+            continue
+        if len(shared_title) < 3 and jaccard < 0.20:
+            continue
         if not (
-            (title_idf >= 8.5 and len(shared_title) >= 2)
-            or (idf_sum >= 12.5 and jaccard >= 0.16)
-            or (len(shared_title) >= 3 and jaccard >= 0.20)
+            (title_idf >= 9.5 and len(shared_title) >= 2 and jaccard >= 0.19)
+            or (idf_sum >= 13.5 and jaccard >= 0.20)
+            or (len(shared_title) >= 3 and jaccard >= 0.22)
         ):
             continue
 
@@ -500,7 +590,9 @@ def _storyline_key(title: str, dek: str = "") -> str:
         ("israel-hezbollah", ("israel", "israeli"), ("hezbollah", "lebanon")),
         ("saudi-yemen-houthi", ("yemen", "houthi")),
         ("sudan-ethiopia", ("sudan", "ethiopia")),
-        ("hormuz-iran-tanker", ("hormuz", "tanker")),
+        ("hormuz-iran-tanker", ("hormuz", "irgc"), ("tanker", "ship", "mine", "strait")),
+        ("smfg-yes-bank", ("smfg", "smbc"), ("yes bank",)),
+        ("bank-cyber-india", ("cyber security", "cyber risk", "cybersecurity", "cyber incident"), ("bank", "banks", "rbi", "axis")),
         ("us-somalia-remittance", ("somalia", "remittance")),
         ("japan-minister-takaichi", ("takaichi", "japan"), ("minister", "quit", "resign")),
         ("meghalaya-coal-mine", ("meghalaya",), ("coal mine", "mine", "blast")),
@@ -533,7 +625,7 @@ def _match_ongoing_thread(title: str, dek: str, prior_threads: dict[str, list[di
         s_idf = sum(idf.get(w, 1.0) for w in shared)
         union_n = len(t_toks | e_toks)
         jacc = len(shared) / union_n if union_n else 0.0
-        if s_idf >= 10.5 and jacc >= 0.24 and s_idf > best_score:
+        if s_idf >= 11.5 and jacc >= 0.28 and s_idf > best_score:
             best_score = s_idf
             best_tid = tid
     return best_tid
@@ -568,7 +660,9 @@ def _importance_score(story: dict, now_ist: dt.datetime, pub_dt: dt.datetime | N
     # Industrial focus segment bonus
     score += len(story.get("segments") or []) * 2.2
     # Rich description & preferred-source quality
-    if len(story.get("dek") or "") >= 80:
+    if story.get("isBeatFeed"):
+        score += 3.0  # Do not penalize Google News beat feeds for empty RSS descriptions
+    elif len(story.get("dek") or "") >= 80:
         score += 2.2
     elif len(story.get("dek") or "") >= 35:
         score += 1.0
@@ -611,6 +705,7 @@ def run_fetch(lookback_hours: int = 18) -> dict:
         if anorm in seen_alt_norm:
             continue
         seen_alt_norm.add(anorm)
+        a["source"] = _canon_source(a.get("source", ""), "Wire")
         a["_norm"] = anorm
         a["_title_tokens"] = _topic_tokens(a["title"])
         a["_tokens"] = _topic_tokens(a["title"], a["dek"][:180])
@@ -653,6 +748,8 @@ def run_fetch(lookback_hours: int = 18) -> dict:
             topic = "industrial"
         elif beat == "Aerospace Wire":
             topic = "aviation"
+        elif beat == "Research & White Papers":
+            topic = "economy"
         arena = _detect_arena(item["title"], item["dek"], topic)
         pub_label = pub_dt.strftime("%d %b, %H:%M IST") if pub_dt else now_ist.strftime("%d %b IST")
         img_path = pick_safe_visual(topic, item["title"], item["dek"])
@@ -710,8 +807,8 @@ def run_fetch(lookback_hours: int = 18) -> dict:
             "segments": segments,
             "subtopic": SUBTOPIC_LABELS.get(topic, topic.title()),
             "source": item["source"],
-            "sourceTag": f"{item['source']} · {beat}" if beat in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire") and item["source"] != beat else item["source"],
-            "isBeatFeed": beat in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"),
+            "sourceTag": f"{item['source']} · {beat}" if beat in BEAT_NAMES and item["source"] != beat else item["source"],
+            "isBeatFeed": beat in BEAT_NAMES,
             "image": img_path,
             "imageCredit": "Illustration: Meridian Studio (Original)",
             "title": item["title"],
@@ -732,7 +829,7 @@ def run_fetch(lookback_hours: int = 18) -> dict:
         entry = {"date": pub_label, "edition_id": edition_id, "text": f"{item['title']} ({item['source']})"}
         if tid and prior_entries:
             # Show timeline only when previous entry isn't the exact same headline
-            prev_distinct = [p for p in prior_entries if p.get("edition_id") != edition_id and p.get("text") != entry["text"]][:5]
+            prev_distinct = [p for p in prior_entries if p.get("edition_id") != edition_id and p.get("text") != entry["text"] and p.get("text", "")[:28].lower() != entry["text"][:28].lower()][:5]
             if prev_distinct:
                 enriched["timeline"] = [{**entry, "latest": True}, *[{**p, "latest": False} for p in prev_distinct]]
         if enriched["relevanceScore"] >= 6.0 or tid:
@@ -787,7 +884,7 @@ def run_fetch(lookback_hours: int = 18) -> dict:
             if art["source"] not in existing_srcs and len(merged_into["perspectives"]["angles"]) < 6:
                 merged_into["perspectives"]["angles"].append({
                     "source": art["source"],
-                    "region": "Preferred",
+                    "region": "Preferred" if art["source"] in PREFERRED_NAMES else (art.get("sourceTag", "").split(" · ")[-1] if " · " in art.get("sourceTag", "") else "India"),
                     "stance": "Also reported by",
                     "title": art["title"],
                     "summary": art["dek"],
@@ -833,6 +930,25 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     selected_ids: set[str] = set()
     used_skeys: set[str] = set()
     topic_counts: collections.Counter[str] = collections.Counter()
+
+    # Pass 0: guarantee 1 Defence/Mil-Aviation story + 1 Research/White Paper when available
+    for must_check in (
+        lambda a: a.get("topic") == "india" and any(_has_kw(a["title"].lower(), k) for k in ("iaf", "tejas", "rafale", "amca", "drdo", "fighter", "defence ministry", "defense ministry", "hal")),
+        lambda a: "Research & White Papers" in (a.get("sourceTag") or ""),
+    ):
+        for art in fresh:
+            if art["id"] in selected_ids:
+                continue
+            if must_check(art):
+                sk = art.get("storylineKey") or ""
+                if sk and sk in used_skeys:
+                    continue
+                selected.append(art)
+                selected_ids.add(art["id"])
+                if sk:
+                    used_skeys.add(sk)
+                topic_counts[art["topic"]] += 1
+                break
 
     # Pass 1: fill each topic quota with its highest-ranked distinct storylines
     for topic_name, quota in TOPIC_QUOTAS.items():
@@ -883,9 +999,22 @@ def run_fetch(lookback_hours: int = 18) -> dict:
         updated_threads = {k: updated_threads[k] for k in keep_keys}
 
     # Optional Gemini AI synthesis on Top Brief stories (runs automatically when GEMINI_API_KEY is set)
-    ai_synthesized = synthesize_brief.synthesize_stories(fresh, max_stories=TOP_COUNT)
+    syn_res = synthesize_brief.synthesize_stories(fresh, max_stories=TOP_COUNT)
+    if isinstance(syn_res, dict):
+        ai_synthesized = int(syn_res.get("synthesized") or 0)
+        ai_failed = int(syn_res.get("failed") or 0)
+        ai_model = str(syn_res.get("model") or "")
+    else:
+        ai_synthesized = int(syn_res or 0)
+        ai_failed = 0
+        ai_model = ""
+    try:
+        import fetch_markets  # noqa: E402
+        fetch_markets.fetch_markets()
+    except Exception as m_exc:
+        print(f"[fetch_brief] markets skipped: {m_exc}", flush=True)
 
-    beat_names = {"Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"}
+    beat_names = BEAT_NAMES
     preferred_only = [s for s in active_sources if s not in beat_names]
     beat_only = [s for s in active_sources if s in beat_names]
     payload = {
@@ -903,6 +1032,8 @@ def run_fetch(lookback_hours: int = 18) -> dict:
         "alternate_sources": active_alt_sources,
         "multi_view_count": multi_view_count,
         "ai_synthesized_count": ai_synthesized,
+        "synthesis_failed_count": ai_failed,
+        "synthesis_model": ai_model,
         "new_count": sum(1 for a in fresh if a["status"] == "new"),
         "ongoing_count": sum(1 for a in fresh if a["status"] == "ongoing"),
         "articles": fresh,

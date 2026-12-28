@@ -100,6 +100,15 @@ def _pull_remote_latest(local: dict, force: bool = False) -> dict | None:
                 f"(ai={remote.get('ai_synthesized_count', 0)}, count={remote.get('story_count', 0)})",
                 flush=True,
             )
+            try:
+                m_url = REMOTE_LATEST_URL.replace("data/latest.json", "data/markets.json")
+                m_sep = "&" if "?" in m_url else "?"
+                m_req = urllib.request.Request(f"{m_url}{m_sep}t={int(now_ts)}", headers={"User-Agent": "MeridianServer/2.0"})
+                with urllib.request.urlopen(m_req, timeout=6) as m_resp:
+                    m_raw = m_resp.read(200_000)
+                (ROOT / "data" / "markets.json").write_bytes(m_raw)
+            except Exception:
+                pass
             return remote
     except Exception as exc:
         print(f"[meridian] remote sync skipped: {exc}", flush=True)

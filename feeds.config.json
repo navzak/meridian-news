@@ -6,15 +6,15 @@
       "id": "morning",
       "label": "Morning Edition",
       "reading_time_ist": "06:45",
-      "time_ist": "06:15",
-      "cron_utc": "45 0 * * *"
+      "time_ist": "05:45",
+      "cron_utc": "15 0 * * *"
     },
     {
       "id": "evening",
       "label": "Evening Wrap",
       "reading_time_ist": "21:00",
-      "time_ist": "20:40",
-      "cron_utc": "10 15 * * *"
+      "time_ist": "19:40",
+      "cron_utc": "10 14 * * *"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "region": "India",
       "feeds": [
         "https://news.google.com/rss/search?q=(parliament+OR+%22lok+sabha%22+OR+%22rajya+sabha%22+OR+%22winter+session%22+OR+bill+debate)+india+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-        "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+        "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3"
       ]
     },
     {
@@ -87,7 +87,14 @@
       "name": "Aerospace Wire",
       "region": "Global",
       "feeds": [
-        "https://news.google.com/rss/search?q=(Boeing+OR+Airbus+OR+Embraer+OR+COMAC+OR+IndiGo+OR+%22Air+India%22)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+        "https://news.google.com/rss/search?q=(Boeing+OR+Airbus+OR+Embraer+OR+COMAC+OR+C919+OR+IndiGo+OR+%22Air+India%22)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+      ]
+    },
+    {
+      "name": "Research & White Papers",
+      "region": "Global",
+      "feeds": [
+        "https://news.google.com/rss/search?q=(site:mckinsey.com+OR+site:bcg.com+OR+site:imf.org+OR+site:worldbank.org+OR+site:unctad.org+OR+site:oecd.org)+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
       ]
     },
     {
@@ -150,31 +157,208 @@
     }
   ],
   "alternate_sources": [
-    { "name": "Kyiv Post", "vantage": "ukraine", "region": "Ukraine · Frontline Lens", "feeds": ["https://www.kyivpost.com/feed"] },
-    { "name": "Meduza", "vantage": "russia_ind", "region": "Russia · Independent Exile", "feeds": ["https://meduza.io/rss/en/all"] },
-    { "name": "TASS", "vantage": "russia_state", "region": "Russia · State Agency", "feeds": ["https://tass.com/rss/v2.xml"] },
-    { "name": "DW", "vantage": "europe", "region": "Germany · Europe", "feeds": ["https://rss.dw.com/xml/rss-en-all"] },
-    { "name": "France 24", "vantage": "europe", "region": "France · Europe", "feeds": ["https://www.france24.com/en/rss"] },
-    { "name": "The Guardian", "vantage": "uk", "region": "UK · Global", "feeds": ["https://www.theguardian.com/world/rss"] },
-    { "name": "BBC News", "vantage": "uk", "region": "UK · Public", "feeds": ["https://feeds.bbci.co.uk/news/world/rss.xml", "https://feeds.bbci.co.uk/news/business/rss.xml"] },
-    { "name": "Euronews", "vantage": "europe", "region": "Europe", "feeds": ["https://www.euronews.com/rss?format=mrss&level=theme&name=news"] },
-    { "name": "Global Times", "vantage": "china_state", "region": "China · Beijing State Lens", "feeds": ["https://www.globaltimes.cn/rss/outbrain.xml"] },
-    { "name": "SCMP", "vantage": "hongkong", "region": "Hong Kong · East Asia", "feeds": ["https://www.scmp.com/rss/91/feed", "https://www.scmp.com/rss/3/feed"] },
-    { "name": "Taipei Times", "vantage": "taiwan", "region": "Taiwan · Strait Lens", "feeds": ["https://www.taipeitimes.com/xml/index.rss"] },
-    { "name": "Japan Times", "vantage": "japan", "region": "Japan · East Asia", "feeds": ["https://www.japantimes.co.jp/feed/"] },
-    { "name": "Yonhap News", "vantage": "korea", "region": "South Korea · East Asia", "feeds": ["https://en.yna.co.kr/RSS/news.xml"] },
-    { "name": "CNA", "vantage": "seasia", "region": "Singapore · SE Asia", "feeds": ["https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"] },
-    { "name": "The Diplomat", "vantage": "indopacific", "region": "Indo-Pacific · Strategic", "feeds": ["https://thediplomat.com/feed/"] },
-    { "name": "ABC News Australia", "vantage": "indopacific", "region": "Australia · Indo-Pacific", "feeds": ["https://www.abc.net.au/news/feed/51120/rss.xml"] },
-    { "name": "Al Jazeera", "vantage": "westasia_gulf", "region": "Qatar · Global South", "feeds": ["https://www.aljazeera.com/xml/rss/all.xml"] },
-    { "name": "Jerusalem Post", "vantage": "israel", "region": "Israel · Levant Lens", "feeds": ["https://www.jpost.com/rss/rssfeedsfrontpage.aspx"] },
-    { "name": "Middle East Eye", "vantage": "westasia_regional", "region": "West Asia · Regional", "feeds": ["https://www.middleeasteye.net/rss"] },
-    { "name": "NPR", "vantage": "us", "region": "US · Public Radio", "feeds": ["https://feeds.npr.org/1004/rss.xml"] },
-    { "name": "CNBC", "vantage": "us", "region": "US · Markets", "feeds": ["https://www.cnbc.com/id/100727362/device/rss/rss.html"] },
-    { "name": "Economic Times", "vantage": "india_biz", "region": "India · Business", "feeds": ["https://economictimes.indiatimes.com/rssfeedstopstories.cms"] },
-    { "name": "Hindustan Times", "vantage": "india", "region": "India · National", "feeds": ["https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"] },
-    { "name": "Times of India", "vantage": "india", "region": "India · National", "feeds": ["https://timesofindia.indiatimes.com/rssfeedstopstories.cms"] },
-    { "name": "India Today", "vantage": "india", "region": "India · National", "feeds": ["https://www.indiatoday.in/rss/home"] }
+    {
+      "name": "Kyiv Post",
+      "vantage": "ukraine",
+      "region": "Ukraine · Frontline Lens",
+      "feeds": [
+        "https://www.kyivpost.com/feed"
+      ]
+    },
+    {
+      "name": "Meduza",
+      "vantage": "russia_ind",
+      "region": "Russia · Independent Exile",
+      "feeds": [
+        "https://meduza.io/rss/en/all"
+      ]
+    },
+    {
+      "name": "TASS",
+      "vantage": "russia_state",
+      "region": "Russia · State Agency",
+      "feeds": [
+        "https://tass.com/rss/v2.xml"
+      ]
+    },
+    {
+      "name": "DW",
+      "vantage": "europe",
+      "region": "Germany · Europe",
+      "feeds": [
+        "https://rss.dw.com/xml/rss-en-all"
+      ]
+    },
+    {
+      "name": "France 24",
+      "vantage": "europe",
+      "region": "France · Europe",
+      "feeds": [
+        "https://www.france24.com/en/rss"
+      ]
+    },
+    {
+      "name": "The Guardian",
+      "vantage": "uk",
+      "region": "UK · Global",
+      "feeds": [
+        "https://www.theguardian.com/world/rss"
+      ]
+    },
+    {
+      "name": "BBC News",
+      "vantage": "uk",
+      "region": "UK · Public",
+      "feeds": [
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://feeds.bbci.co.uk/news/business/rss.xml"
+      ]
+    },
+    {
+      "name": "Euronews",
+      "vantage": "europe",
+      "region": "Europe",
+      "feeds": [
+        "https://www.euronews.com/rss?format=mrss&level=theme&name=news"
+      ]
+    },
+    {
+      "name": "Global Times",
+      "vantage": "china_state",
+      "region": "China · Beijing State Lens",
+      "feeds": [
+        "https://www.globaltimes.cn/rss/outbrain.xml"
+      ]
+    },
+    {
+      "name": "SCMP",
+      "vantage": "hongkong",
+      "region": "Hong Kong · East Asia",
+      "feeds": [
+        "https://www.scmp.com/rss/91/feed",
+        "https://www.scmp.com/rss/3/feed"
+      ]
+    },
+    {
+      "name": "Taipei Times",
+      "vantage": "taiwan",
+      "region": "Taiwan · Strait Lens",
+      "feeds": [
+        "https://www.taipeitimes.com/xml/index.rss"
+      ]
+    },
+    {
+      "name": "Japan Times",
+      "vantage": "japan",
+      "region": "Japan · East Asia",
+      "feeds": [
+        "https://www.japantimes.co.jp/feed/"
+      ]
+    },
+    {
+      "name": "Yonhap News",
+      "vantage": "korea",
+      "region": "South Korea · East Asia",
+      "feeds": [
+        "https://en.yna.co.kr/RSS/news.xml"
+      ]
+    },
+    {
+      "name": "CNA",
+      "vantage": "seasia",
+      "region": "Singapore · SE Asia",
+      "feeds": [
+        "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+      ]
+    },
+    {
+      "name": "The Diplomat",
+      "vantage": "indopacific",
+      "region": "Indo-Pacific · Strategic",
+      "feeds": [
+        "https://thediplomat.com/feed/"
+      ]
+    },
+    {
+      "name": "ABC News Australia",
+      "vantage": "indopacific",
+      "region": "Australia · Indo-Pacific",
+      "feeds": [
+        "https://www.abc.net.au/news/feed/51120/rss.xml"
+      ]
+    },
+    {
+      "name": "Al Jazeera",
+      "vantage": "westasia_gulf",
+      "region": "Qatar · Global South",
+      "feeds": [
+        "https://www.aljazeera.com/xml/rss/all.xml"
+      ]
+    },
+    {
+      "name": "Jerusalem Post",
+      "vantage": "israel",
+      "region": "Israel · Levant Lens",
+      "feeds": [
+        "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
+      ]
+    },
+    {
+      "name": "Middle East Eye",
+      "vantage": "westasia_regional",
+      "region": "West Asia · Regional",
+      "feeds": [
+        "https://www.middleeasteye.net/rss"
+      ]
+    },
+    {
+      "name": "NPR",
+      "vantage": "us",
+      "region": "US · Public Radio",
+      "feeds": [
+        "https://feeds.npr.org/1004/rss.xml"
+      ]
+    },
+    {
+      "name": "CNBC",
+      "vantage": "us",
+      "region": "US · Markets",
+      "feeds": [
+        "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+      ]
+    },
+    {
+      "name": "Economic Times",
+      "vantage": "india_biz",
+      "region": "India · Business",
+      "feeds": [
+        "https://economictimes.indiatimes.com/rssfeedstopstories.cms"
+      ]
+    },
+    {
+      "name": "Hindustan Times",
+      "vantage": "india",
+      "region": "India · National",
+      "feeds": [
+        "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+      ]
+    },
+    {
+      "name": "Times of India",
+      "vantage": "india",
+      "region": "India · National",
+      "feeds": [
+        "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+      ]
+    },
+    {
+      "name": "India Today",
+      "vantage": "india",
+      "region": "India · National",
+      "feeds": [
+        "https://www.indiatoday.in/rss/home"
+      ]
+    }
   ],
   "topics": {
     "india": [
@@ -209,13 +393,11 @@
       "fta",
       "trade deal",
       "g20",
-      "un",
       "wto",
       "nato",
       "eu",
       "china",
       "beijing",
-      "us",
       "russia",
       "moscow",
       "ukraine",
@@ -275,6 +457,7 @@
     ],
     "industrial": [
       "semiconductor",
+      "semicon",
       "wafer",
       "fab",
       "foundry",
@@ -297,7 +480,6 @@
       "uranium",
       "refinery",
       "lng",
-      "pipeline",
       "oil and gas",
       "oil & gas",
       "petroleum",
@@ -309,7 +491,9 @@
       "manufacturing",
       "industrial",
       "pli",
-      "capex"
+      "capex",
+      "gas pipeline",
+      "oil pipeline"
     ],
     "aviation": [
       "airbus",
@@ -352,7 +536,6 @@
       "fii",
       "equity",
       "equities",
-      "stock",
       "stocks",
       "rally",
       "selloff",
@@ -363,7 +546,13 @@
       "shares",
       "investors",
       "gold",
-      "bond"
+      "bond",
+      "stock market",
+      "share price",
+      "buyback",
+      "ipo",
+      "stock rally",
+      "stock drop"
     ],
     "tech": [
       "ai",

@@ -976,7 +976,7 @@
           </button>
           <button data-nav="briefs" class="nav-tab flex flex-col items-center gap-0.5 py-1 cursor-pointer" type="button">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-            <span class="text-[11px] font-medium">1-Min</span>
+            <span class="text-[11px] font-medium">Scan</span>
           </button>
           <button data-nav="markets" class="nav-tab flex flex-col items-center gap-0.5 py-1 cursor-pointer" type="button">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
@@ -1069,14 +1069,15 @@
         { name: 'BusinessLine', region: 'India', status: 'rss' }
       ];
 
-      const MARKET_STRIP = [
-        { label: 'Nifty 50', value: '25,922', delta: '-1.9% Dec', dir: 'down', note: 'Post-Nov pullback after +13.4% surge' },
-        { label: 'Sensex', value: '84,605', delta: '+0.9%', dir: 'up', note: 'Late-week close led by banks & auto' },
-        { label: 'S&P 500', value: '7,318', delta: '+6.4% 1Y', dir: 'up', note: 'As of Dec 22 close · S&P Global' },
-        { label: 'RBI Repo', value: '6.00%', delta: '+50 bps', dir: 'down', note: 'Hiked from 5.50% on Dec 4' },
-        { label: 'India CPI', value: '6.17%', delta: 'Nov YoY', dir: 'down', note: 'Above 6% upper band; food 9.04%' },
-        { label: 'India GDP', value: '7.9%', delta: 'Q2 FY27', dir: 'up', note: 'RBI FY27 projection raised to 7.5%' }
+      let MARKET_STRIP = [
+        { label: 'Nifty 50', value: '—', delta: 'Syncing', dir: 'up', note: 'Live benchmark loading' },
+        { label: 'Sensex', value: '—', delta: 'Syncing', dir: 'up', note: 'Live benchmark loading' },
+        { label: 'S&P 500', value: '—', delta: 'Syncing', dir: 'up', note: 'Live benchmark loading' },
+        { label: 'USD / INR', value: '—', delta: 'Syncing', dir: 'up', note: 'Spot rate loading' },
+        { label: 'Brent Crude', value: '—', delta: 'Syncing', dir: 'up', note: 'Crude benchmark loading' },
+        { label: 'Gold', value: '—', delta: 'Syncing', dir: 'up', note: 'COMEX benchmark loading' }
       ];
+      let marketsUpdatedLabel = '';
 
       const ARTICLES = [
               {
@@ -1089,7 +1090,6 @@
                       "subtopic": "Geopolitics & Energy",
                       "source": "The Indian Express",
                       "sourceTag": "Indian Express · Anadolu · ANI · Dec 25",
-                      "readMin": 2,
                       "image": "./assets/editorial/maritime.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Two more tankers hit naval mines near Strait of Hormuz; 2-day tally rises to 12",
@@ -1181,7 +1181,6 @@
                       "subtopic": "Central Bank & Macro",
                       "source": "Business Standard",
                       "sourceTag": "RBI · Sahi · Dec 18–24",
-                      "readMin": 2,
                       "image": "./assets/editorial/macro.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "RBI warns inflation is broadening after Nov CPI hits 6.17%; FY27 GDP seen at 7.5%",
@@ -1273,7 +1272,6 @@
                       "subtopic": "Policy & Parliament",
                       "source": "The Hindu",
                       "sourceTag": "The Hindu · Dec 24",
-                      "readMin": 1,
                       "image": "./assets/editorial/macro.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "imagePos": "object-top",
@@ -1350,7 +1348,6 @@
                       "subtopic": "India Transport",
                       "source": "The Hindu",
                       "sourceTag": "Cabinet / PIB · The Hindu · Dec 24–25",
-                      "readMin": 1,
                       "image": "./assets/editorial/rail.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Cabinet clears ₹11,220 Cr Odisha rail lines; Delhi fog red alert extends into Dec 25",
@@ -1422,7 +1419,6 @@
                       "subtopic": "Cinema & Culture",
                       "source": "The Indian Express",
                       "sourceTag": "Indian Express · Business Standard · Dec 25",
-                      "readMin": 1,
                       "image": "./assets/editorial/cinema.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "imagePos": "object-top",
@@ -1495,7 +1491,6 @@
                       "subtopic": "Global Equities & Credit",
                       "source": "Bloomberg",
                       "sourceTag": "The Edge · Bloomberg · JPMorgan · Dec 25",
-                      "readMin": 2,
                       "image": "./assets/editorial/markets.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Wall Street enters 2027 sharply split as AI debt tops $1 trillion",
@@ -1575,7 +1570,6 @@
                       "subtopic": "Military Aviation",
                       "source": "Business Standard",
                       "sourceTag": "Business Standard · ThePrint · Dec 20–23",
-                      "readMin": 2,
                       "image": "./assets/tejas.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Tejas Mk2 tracker: IAF clears key programme link ahead of 180–200 jet AoN push",
@@ -1667,7 +1661,6 @@
                       "subtopic": "Civil Aerospace",
                       "source": "Mint",
                       "sourceTag": "Aerospace Global News · ET Infra · Airbus",
-                      "readMin": 2,
                       "image": "./assets/aerospace.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "India’s $3.6B regional jet plan: can Adani–Embraer dent the Airbus–Boeing duopoly?",
@@ -1759,7 +1752,6 @@
                       "subtopic": "Trade Deals",
                       "source": "The Hindu",
                       "sourceTag": "The Hindu · ECFR · EY · Dec 16–23",
-                      "readMin": 2,
                       "image": "./assets/trade.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "imagePos": "object-top",
@@ -1855,7 +1847,6 @@
                       "subtopic": "India Equities",
                       "source": "Mint",
                       "sourceTag": "NSE · RBI · Rayacademy · Livelong · Dec 24",
-                      "readMin": 2,
                       "image": "./assets/editorial/markets.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Nifty 50 holds near 26,000 as Dec pullback digests record November FPI surge",
@@ -1945,7 +1936,6 @@
                       "subtopic": "Boeing · Airbus · COMAC",
                       "source": "Bloomberg",
                       "sourceTag": "AirDataNews · Forecast Intl · AeroMorning",
-                      "readMin": 2,
                       "image": "./assets/aerospace.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Global jet race: Boeing 777-9 nears final 10% of tests as COMAC scales C919 backlog",
@@ -2032,7 +2022,6 @@
                       "subtopic": "AI & Semiconductors",
                       "source": "Mint",
                       "sourceTag": "Mint · Bloomberg · Dec 21–25",
-                      "readMin": 1,
                       "image": "./assets/editorial/ai_chips.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Asian equities slip on US–China AI chip curbs as hyperscaler debt scrutiny grows",
@@ -2120,7 +2109,6 @@
                       "subtopic": "Automotive & EVs",
                       "source": "Bloomberg",
                       "sourceTag": "Research & Markets · BloombergNEF · Mint",
-                      "readMin": 2,
                       "image": "./assets/editorial/auto_robotics.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "Automakers pivot driving AI into humanoid robots as Tesla cools merger talk",
@@ -2192,7 +2180,6 @@
                       "subtopic": "Research & White Papers",
                       "source": "Mint",
                       "sourceTag": "McKinsey Global Institute · UNCTAD · WTO",
-                      "readMin": 2,
                       "image": "./assets/trade.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "McKinsey, WTO & UNCTAD: Global trade hits new record as geopolitics redraws routes",
@@ -2269,7 +2256,6 @@
                       "subtopic": "Space & Science",
                       "source": "The Hindu",
                       "sourceTag": "ISRO · PIB · DD News · Dec 17–22",
-                      "readMin": 2,
                       "image": "./assets/editorial/space.jpg",
                       "imageCredit": "Illustration: Meridian Studio (Original)",
                       "title": "ISRO closes 2026 with NVS-03 live, restoring four-satellite NavIC navigation",
@@ -2621,6 +2607,9 @@
           bullets: Array.isArray(raw.bullets) ? raw.bullets.map(escapeText).filter(Boolean) : (dekText ? [dekText] : []),
           whyItMatters: cleanWhy,
           url: safeHttpUrl(raw.url),
+          happening: escapeText(raw.happening || ''),
+          whyHappening: escapeText(raw.whyHappening || ''),
+          investmentLens: escapeText(raw.investmentLens || ''),
           tier: raw.tier === 'top' ? 'top' : (raw.tier === 'wire' ? 'wire' : ''),
           arena: escapeText(raw.arena || ''),
           aiSynthesized: Boolean(raw.aiSynthesized),
@@ -2646,7 +2635,7 @@
         const mm = parseInt(map.minute || '0', 10);
         const mins = hh * 60 + mm;
         // Morning edition window: 06:30–20:29 IST; Evening wrap: 20:30–06:29 IST
-        const activeEdition = (mins >= 375 && mins < 1240) ? 'morning' : 'evening';
+        const activeEdition = (mins >= 345 && mins < 1180) ? 'morning' : 'evening';
         return {
           dateLabel: `${map.weekday || ''}, ${map.day || ''} ${map.month || ''}`.trim(),
           clock: `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`,
@@ -2749,6 +2738,26 @@
           applyEditionHeader();
           renderMain();
         }
+      }
+
+      async function loadLiveMarkets() {
+        if (!location.protocol.startsWith('http')) return;
+        try {
+          const res = await fetch('./data/markets.json', { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          if (Array.isArray(data.items) && data.items.length) {
+            MARKET_STRIP = data.items.map(m => ({
+              label: escapeText(m.label || ''),
+              value: escapeText(m.value || ''),
+              delta: escapeText(m.delta || ''),
+              dir: m.dir === 'down' ? 'down' : 'up',
+              note: escapeText(m.note || '')
+            }));
+            marketsUpdatedLabel = escapeText(data.updated_label_ist || '');
+            if (prefs.nav === 'today' || prefs.nav === 'markets') renderMain();
+          }
+        } catch (e) {}
       }
 
       const rootEl = document.getElementById('root');
@@ -3072,7 +3081,7 @@
               <summary class="px-4 py-3 flex items-center justify-between gap-2 cursor-pointer" style="list-style: none;">
                 <div>
                   <div class="text-xs font-bold uppercase tracking-widest" style="color: var(--m-ink);">Also in the news</div>
-                  <div class="text-[11px] mt-0.5" style="color: var(--m-ink-muted);">Additional headlines from your 13 preferred sources</div>
+                  <div class="text-[11px] mt-0.5" style="color: var(--m-ink-muted);">Additional headlines from preferred &amp; beat feeds</div>
                 </div>
                 <span class="tabnums text-[11px] font-bold px-2.5 py-0.5 rounded-full shrink-0" style="background: var(--m-surface); color: var(--m-accent); border: 1px solid var(--m-rule);">${wirePool.length} more &#9662;</span>
               </summary>
@@ -3113,14 +3122,10 @@
       }
 
       function renderBriefsView() {
-        const items = filteredArticles({ ignoreEdition: true });
-        return `
-          <div class="fade-up">
-            <h2 class="font-editorial text-xl font-bold" style="color: var(--m-ink);">1-Minute Scan</h2>
-            <p class="text-xs mt-0.5" style="color: var(--m-ink-muted);">Every top development across India, aerospace, macro &amp; markets—with report thumbnails.</p>
-          </div>
-          <div class="story-card overflow-hidden divide-y" style="border-color: var(--m-rule);">
-            ${items.map((a, i) => `
+        const items = filteredArticles({ ignoreEdition: true }).filter(a => !a.isArchive);
+        const topItems = items.some(a => a.tier === 'top') ? items.filter(a => a.tier === 'top') : items.slice(0, 24);
+        const wireItems = items.filter(a => !topItems.includes(a));
+        const rowHTML = (a, i) => `
               <button type="button" data-open="${a.id}" class="brief-row-btn w-full text-left px-3.5 py-3 flex items-start gap-3 cursor-pointer transition-colors" style="border-color: var(--m-rule); background: transparent;">
                 ${a.image ? `<img src="${a.image}" alt="${a.subtopic}" class="report-img-thumb w-16 h-16 rounded-xl object-cover ${a.imagePos || 'object-center'} shrink-0 mt-0.5" style="border: 1px solid var(--m-rule);" />` : `<span class="tabnums font-editorial text-lg font-bold leading-none pt-0.5 shrink-0 w-6" style="color: var(--m-accent);">${String(i + 1).padStart(2, '0')}</span>`}
                 <div class="min-w-0 flex-1">
@@ -3131,9 +3136,25 @@
                   <div class="font-editorial text-[14.5px] font-bold leading-snug mt-0.5" style="color: var(--m-ink);">${a.title}</div>
                   ${a.bullets && a.bullets[0] ? `<div class="text-xs mt-1 leading-snug line-clamp-2" style="color: var(--m-ink-soft);">${a.bullets[0]}</div>` : ''}
                 </div>
-              </button>
-            `).join('')}
-          </div>`;
+              </button>`;
+        return `
+          <div class="fade-up">
+            <h2 class="font-editorial text-xl font-bold" style="color: var(--m-ink);">Quick Scan</h2>
+            <p class="text-xs mt-0.5" style="color: var(--m-ink-muted);">Top ${topItems.length} developments across India, Parliament, defence, industry, aerospace &amp; markets.</p>
+          </div>
+          <div class="story-card overflow-hidden divide-y" style="border-color: var(--m-rule);">
+            ${topItems.map(rowHTML).join('')}
+          </div>
+          ${wireItems.length ? `
+            <details class="story-card overflow-hidden" style="background: var(--m-surface-alt);">
+              <summary class="px-4 py-3 flex items-center justify-between gap-2 cursor-pointer" style="list-style: none;">
+                <span class="text-xs font-bold uppercase tracking-widest" style="color: var(--m-ink);">More headlines</span>
+                <span class="tabnums text-[11px] font-bold px-2.5 py-0.5 rounded-full" style="background: var(--m-surface); color: var(--m-accent); border: 1px solid var(--m-rule);">${wireItems.length} more &#9662;</span>
+              </summary>
+              <div class="divide-y" style="border-top: 1px solid var(--m-rule); border-color: var(--m-rule); background: var(--m-surface);">
+                ${wireItems.map(rowHTML).join('')}
+              </div>
+            </details>` : ''}`;
       }
 
       function renderNiftyChartSVG() {
@@ -3178,7 +3199,7 @@
           <div class="fade-up space-y-3">
             <div>
               <h2 class="font-editorial text-xl font-bold" style="color: var(--m-ink);">Markets &amp; Investment Lens</h2>
-              <p class="text-xs mt-0.5" style="color: var(--m-ink-muted);">What’s happening &middot; Why it’s happening &middot; What it means for investments</p>
+              <p class="text-xs mt-0.5" style="color: var(--m-ink-muted);">What’s happening &middot; Why it’s happening &middot; Investment lens ${marketsUpdatedLabel ? `&middot; ${marketsUpdatedLabel}` : ``}</p>
             </div>
             <div class="grid grid-cols-2 gap-2">
               ${MARKET_STRIP.map(m => {
@@ -3193,14 +3214,6 @@
                     <div class="text-[11px] mt-1 leading-snug" style="color: var(--m-ink-muted);">${m.note}</div>
                   </div>`;
               }).join('')}
-            </div>
-
-            <div class="story-card p-3.5">
-              <div class="flex items-center justify-between mb-1">
-                <span class="text-xs font-bold uppercase tracking-wider" style="color: var(--m-ink-muted);">Nifty 50 &middot; 2026 Arc</span>
-                <span class="text-[11px]" style="color: var(--m-ink-muted);">Key milestones (illustrative curve)</span>
-              </div>
-              ${renderNiftyChartSVG()}
             </div>
 
             <div class="space-y-3">
@@ -3263,7 +3276,7 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
               </div>
               <h2 class="font-editorial text-lg font-bold">Your reading shelf is empty</h2>
-              <p class="text-xs leading-relaxed" style="color: var(--m-ink-muted);">Tap the bookmark icon on any story—like a McKinsey report or aerospace deep-dive—to keep it handy for offline reading on your iPhone.</p>
+              <p class="text-xs leading-relaxed" style="color: var(--m-ink-muted);">Tap the bookmark icon on any story—like an industry report or aerospace deep-dive—to keep it handy for offline reading on your iPhone.</p>
             </div>`;
         }
         return `
@@ -3316,13 +3329,13 @@
               </div>
             </div>
             <p class="text-[13px] leading-relaxed" style="margin: 0; color: var(--m-ink-soft);">
-              Get the <strong>6:45 AM Morning Edition</strong> and <strong>9:00 PM Evening Wrap</strong> covering India, international trade, economy, aviation &amp; aerospace, markets, and tech&mdash;with 50+ word essences, source perspectives, and impact.
+              Get the <strong>6:45 AM Morning Edition</strong> and <strong>9:00 PM Evening Wrap</strong> covering India, international trade, economy, aviation &amp; aerospace, markets, and tech&mdash;with clear essences, diverse perspectives, and impact.
             </p>
             ${subEmail ? `
               <div class="lens-box space-y-2" style="background: var(--m-accent-soft); border-color: transparent;">
                 <div class="text-xs font-bold" style="color: var(--m-accent);">&#10003; You’re on the list</div>
                 <div class="text-[13px]" style="color: var(--m-ink);">Subscribed: <strong>${subEmail}</strong></div>
-                <div class="text-[11px]" style="color: var(--m-ink-soft);">Saved locally on this device. Cloud email dispatch is ready to connect when launched.</div>
+                <div class="text-[11px]" style="color: var(--m-ink-soft);">Saved locally on this device.</div>
                 <button type="button" id="newsletter-reset-btn" class="text-xs font-semibold cursor-pointer" style="color: var(--m-accent); text-decoration: underline;">Change or unsubscribe</button>
               </div>` : `
               <form id="newsletter-form" class="space-y-2.5">
@@ -3417,7 +3430,7 @@
                                 <span>${s.name}</span>
                                 <span class="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded" style="background: var(--m-surface-alt); color: var(--m-ink-muted);">${s.region}</span>
                               </div>
-                              <div class="text-[11px]" style="color: var(--m-ink-muted);">${s.status === 'live' ? 'Curated snapshot + automated 6:45 AM / 9:00 PM IST RSS' : 'Automated 6:45 AM / 9:00 PM IST RSS feed'}</div>
+                              <div class="text-[11px]" style="color: var(--m-ink-muted);">${s.status === 'live' ? 'Included in 6:45 AM &amp; 9:00 PM IST editions' : 'Included in 6:45 AM &amp; 9:00 PM IST editions'}</div>
                             </div>
                             <input type="checkbox" data-toggle-source="${s.name}" ${on ? 'checked' : ''} class="w-4 h-4 accent-[var(--m-accent)] cursor-pointer shrink-0" />
                           </label>`;
@@ -3901,6 +3914,7 @@
       applyNavBar();
       renderTopicStrip();
       renderMain();
+      loadLiveMarkets();
       loadLiveBrief(false);
     })();
   </script>
