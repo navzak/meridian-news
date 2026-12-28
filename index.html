@@ -2603,6 +2603,7 @@
           subtopic: escapeText(raw.subtopic || 'Brief'),
           source: escapeText(raw.source || ''),
           sourceTag: escapeText(raw.sourceTag || raw.source || ''),
+          isBeatFeed: Boolean(raw.isBeatFeed),
           image: safeAssetPath(raw.image),
           imageCredit: 'Illustration: Meridian Studio (Original)',
           title: escapeText(raw.title || ''),
@@ -2822,7 +2823,7 @@
           if (Array.isArray(a.segments) && a.segments.length && Array.isArray(prefs.enabledSegments)) {
             if (!a.segments.some(seg => prefs.enabledSegments.includes(seg))) return false;
           }
-          if (!prefs.enabledSources.includes(a.source)) return false;
+          if (!a.isBeatFeed && !prefs.enabledSources.includes(a.source)) return false;
           if (!ignoreEdition && a.edition !== 'both' && a.edition !== prefs.edition) {
             // In single-topic browsing, still show all matching items so tabs aren't sparse
             if (prefs.topic === 'all') return false;
@@ -3043,7 +3044,7 @@
         const activeNonLive = items.filter(a => !a.isLive && !a.isArchive);
         const hasTiers = freshItems.some(a => a.tier === 'top');
         const primaryPool = (prefs.topic === 'all' && freshItems.length)
-          ? (hasTiers ? freshItems.filter(a => a.tier === 'top') : freshItems.slice(0, 22))
+          ? (hasTiers ? freshItems.filter(a => a.tier === 'top') : freshItems.slice(0, 24))
           : (freshItems.length ? freshItems : activeNonLive);
         const wirePool = (prefs.topic === 'all' && freshItems.length)
           ? freshItems.filter(a => !primaryPool.includes(a))

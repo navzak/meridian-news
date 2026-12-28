@@ -146,9 +146,9 @@ def refresh_if_needed(force: bool = False) -> dict:
 def _seconds_until_next_edition() -> float:
     now = dt.datetime.now(IST)
     candidates = [
-        now.replace(hour=6, minute=15, second=15, microsecond=0),
-        now.replace(hour=20, minute=40, second=15, microsecond=0),
-        (now + dt.timedelta(days=1)).replace(hour=6, minute=15, second=15, microsecond=0),
+        now.replace(hour=5, minute=45, second=15, microsecond=0),
+        now.replace(hour=20, minute=10, second=15, microsecond=0),
+        (now + dt.timedelta(days=1)).replace(hour=5, minute=45, second=15, microsecond=0),
     ]
     future = [c for c in candidates if c > now]
     return max(30.0, (min(future) - now).total_seconds())

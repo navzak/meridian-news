@@ -97,6 +97,10 @@ NOISE_PATTERNS = [
     r"\btechie'?s? murder\b",
     r"\bdrug trafficker\b",
     r"\bsex racket\b",
+    r"\brapper'?s? concert\b",
+    r"\bcrowd crush at .*concert\b",
+    r"\btoday'?s? gold rate\b",
+    r"\bgold rate today\b",
 ]
 NOISE_RE = re.compile("|".join(NOISE_PATTERNS), re.IGNORECASE)
 
@@ -108,7 +112,7 @@ GLOBAL_GEO_TERMS = (
     "white house", "pentagon", "congress", "fed ", "wall street", "canada", "mexico", "brazil",
     "israel", "israeli", "gaza", "hamas", "hezbollah", "iran", "iranian", "tehran", "irgc",
     "hormuz", "yemen", "houthi", "syria", "lebanon", "iraq", "saudi", "uae", "qatar", "turkey",
-    "nigeria", "congo", "kinshasa", "kuwait", "africa", "sudan", "kenya", "egypt", "venezuela", "haiti", "australia", "sydney", "singapore",
+    "nigeria", "cameroon", "ecuador", "serbia", "belgrade", "somalia", "sudan", "ethiopia", "cuba", "cuban", "havana", "congo", "kinshasa", "kuwait", "africa", "kenya", "egypt", "venezuela", "haiti", "peru", "colombia", "mexico", "brazil", "chile", "argentina", "sweden", "norway", "poland", "spain", "italy", "australia", "sydney", "singapore",
     "indonesia", "myanmar", "thailand", "philippines", "vietnam", "bangladesh", "hasina",
     "dhaka", "sri lanka", "nepal", "afghanistan", "taliban", "pakistan", "islamabad", "un ",
     "united nations", "wto", "imf", "g7", "g20", "brics", "global", "world",
@@ -221,8 +225,8 @@ def pick_safe_visual(topic: str, title: str, dek: str) -> str:
 
 def latest_edition_boundary(now_ist: dt.datetime) -> tuple[dt.datetime, str, str]:
     """Return (boundary_dt_ist, edition_name, edition_id) for 06:15 & 20:40 IST (ready before 6:45 AM & 9 PM)."""
-    t_am = now_ist.replace(hour=6, minute=15, second=0, microsecond=0)
-    t_pm = now_ist.replace(hour=20, minute=40, second=0, microsecond=0)
+    t_am = now_ist.replace(hour=5, minute=45, second=0, microsecond=0)
+    t_pm = now_ist.replace(hour=20, minute=10, second=0, microsecond=0)
     if now_ist >= t_pm:
         return t_pm, "evening", f"{now_ist.strftime('%Y-%m-%d')}-pm"
     if now_ist >= t_am:
@@ -344,8 +348,15 @@ def parse_feed(xml_bytes: bytes, source_name: str, region: str, vantage: str = "
         if not title or not link:
             continue
 
-        # Clean Google News RSS suffix ("Headline - The Indian Express") & noisy HTML snippet echoes
-        if " - " in title and title.endswith(source_name):
+        eff_source = source_name
+        # Clean Google News RSS suffix ("Headline - The Hindu") & keep real publisher name on beat feeds
+        if "news.google.com" in link and " - " in title:
+            head, tail = title.rsplit(" - ", 1)
+            if 2 <= len(tail.strip()) <= 36:
+                title = head.strip()
+                if source_name in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"):
+                    eff_source = tail.strip()
+        elif " - " in title and title.endswith(source_name):
             title = title[: -(len(source_name) + 3)].strip()
         if "news.google.com" in link and (len(desc) < 15 or desc.lower().startswith(title[:20].lower())):
             desc = ""
@@ -362,7 +373,8 @@ def parse_feed(xml_bytes: bytes, source_name: str, region: str, vantage: str = "
         items.append(
             {
                 "id": f"live-{uid}",
-                "source": source_name,
+                "source": eff_source,
+                "beat_feed": source_name,
                 "region": region,
                 "vantage": vantage,
                 "title": title,
@@ -476,6 +488,30 @@ def _build_alt_matches(
     return picked
 
 
+def _storyline_key(title: str, dek: str = "") -> str:
+    """Canonical storyline key so two differently worded pieces on the same event never hog Top Brief."""
+    blob = f"{title} {dek}".lower()
+    rules = [
+        ("cuba-us", ("cuba", "cuban")),
+        ("trump-chip-bill", ("chip", "export control", "chips act"), ("trump", "china", "bill")),
+        ("hasina-bangladesh", ("hasina", "bangladesh")),
+        ("finland-russia-airspace", ("finland", "finnish"), ("russia", "russian", "missile", "airspace")),
+        ("kyiv-ukraine-strikes", ("kyiv", "ukraine"), ("missile", "drone", "attack", "strike")),
+        ("israel-hezbollah", ("israel", "israeli"), ("hezbollah", "lebanon")),
+        ("saudi-yemen-houthi", ("yemen", "houthi")),
+        ("sudan-ethiopia", ("sudan", "ethiopia")),
+        ("hormuz-iran-tanker", ("hormuz", "tanker")),
+        ("us-somalia-remittance", ("somalia", "remittance")),
+        ("japan-minister-takaichi", ("takaichi", "japan"), ("minister", "quit", "resign")),
+        ("meghalaya-coal-mine", ("meghalaya",), ("coal mine", "mine", "blast")),
+        ("bandipora-avalanche", ("bandipora", "gurez"), ("avalanche",)),
+    ]
+    for rule in rules:
+        key = rule[0]
+        if all(any(_has_kw(blob, kw) for kw in group) for group in rule[1:]):
+            return key
+    return ""
+
 def _match_ongoing_thread(title: str, dek: str, prior_threads: dict[str, list[dict]], idf: dict[str, float], current_edition_id: str) -> str | None:
     """Match unfolding storylines automatically against prior editions via token similarity."""
     t_toks = _topic_tokens(title)
@@ -512,18 +548,23 @@ def _importance_score(story: dict, now_ist: dt.datetime, pub_dt: dt.datetime | N
     # Ongoing storyline continuity
     if story.get("status") == "ongoing":
         score += 6.0
-    # User's core subject priority
+    # User's core subject priority (boost Parliament, Defence/Mil-Aviation, Industrial & Aerospace)
     topic_weights = {
-        "international": 3.8,
-        "industrial": 4.2,
-        "aviation": 3.8,
-        "economy": 3.8,
-        "markets": 3.4,
-        "tech": 3.0,
-        "india": 2.4,
-        "culture": 1.4,
+        "international": 3.0,
+        "industrial": 5.0,
+        "aviation": 4.6,
+        "economy": 4.5,
+        "markets": 4.0,
+        "tech": 3.5,
+        "india": 3.2,
+        "culture": 1.8,
     }
     score += topic_weights.get(story.get("topic", ""), 1.5)
+    blob_l = (story.get("title", "") + " " + story.get("dek", "")).lower()
+    if any(_has_kw(blob_l, k) for k in ("parliament", "lok sabha", "rajya sabha", "debate", "winter session", "cabinet", "supreme court", "bill", "tejas", "iaf", "rafale", "drdo", "amca", "rbi", "mpc", "gdp", "cpi", "boeing", "airbus", "embraer", "comac", "indigo", "air india")):
+        score += 4.5
+    if any(_has_kw(blob_l, k) for k in ("chilli", "hot sauce", "mann ki baat", "concert", "boat capsizes", "crowd crush")):
+        score -= 4.0
     # Industrial focus segment bonus
     score += len(story.get("segments") or []) * 2.2
     # Rich description & preferred-source quality
@@ -602,7 +643,16 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     multi_view_count = 0
     for item in primary_items:
         pub_dt = item.pop("_dt")
+        beat = item.get("beat_feed", "")
         topic = classify(item["title"], item["dek"], item["region"], cfg["topics"])
+        if beat == "Parliament & Policy":
+            topic = "india"
+        elif beat == "Defence & Mil-Aviation":
+            topic = "india"
+        elif beat == "Industry & Capex":
+            topic = "industrial"
+        elif beat == "Aerospace Wire":
+            topic = "aviation"
         arena = _detect_arena(item["title"], item["dek"], topic)
         pub_label = pub_dt.strftime("%d %b, %H:%M IST") if pub_dt else now_ist.strftime("%d %b IST")
         img_path = pick_safe_visual(topic, item["title"], item["dek"])
@@ -660,7 +710,8 @@ def run_fetch(lookback_hours: int = 18) -> dict:
             "segments": segments,
             "subtopic": SUBTOPIC_LABELS.get(topic, topic.title()),
             "source": item["source"],
-            "sourceTag": item["source"],
+            "sourceTag": f"{item['source']} · {beat}" if beat in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire") and item["source"] != beat else item["source"],
+            "isBeatFeed": beat in ("Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"),
             "image": img_path,
             "imageCredit": "Illustration: Meridian Studio (Original)",
             "title": item["title"],
@@ -698,14 +749,19 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     cluster_tokens: list[set[str]] = []
     for art in fresh:
         toks = _topic_tokens(art["title"])
+        skey = _storyline_key(art["title"], art.get("dek", ""))
+        art["storylineKey"] = skey
         merged_into = None
         for idx_c, c_toks in enumerate(cluster_tokens):
+            if skey and clustered[idx_c].get("storylineKey") == skey:
+                merged_into = clustered[idx_c]
+                break
             shared = toks & c_toks
-            if len(shared) < 3:
+            if len(shared) < 2:
                 continue
             s_idf = sum(idf.get(w, 1.0) for w in shared)
             jacc = len(shared) / max(1, len(toks | c_toks))
-            if (s_idf >= 10.5 and jacc >= 0.17) or (len(shared) >= 3 and jacc >= 0.24):
+            if (s_idf >= 10.0 and jacc >= 0.15) or (len(shared) >= 3 and jacc >= 0.22):
                 merged_into = clustered[idx_c]
                 break
         if merged_into is None:
@@ -759,10 +815,67 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     fresh.sort(key=lambda x: (x.get("relevanceScore", 0.0), x.get("published", "")), reverse=True)
     multi_view_count = sum(1 for a in fresh if a.get("perspectives") and len(a["perspectives"].get("angles") or []) >= 2)
 
-    # Mark Top 22 high-signal stories as primary "top" brief; rest go cleanly to "wire"
-    TOP_COUNT = 22
-    for idx, art in enumerate(fresh):
-        art["tier"] = "top" if idx < TOP_COUNT else "wire"
+    # Balanced Editorial Slate: guarantee every pillar gets represented in Top 24
+    # while capping any single topic/storyline so breaking news never swamps the brief.
+    TOP_COUNT = 24
+    TOPIC_QUOTAS = {
+        "india": 4,          # Parliament, policy, defence & military aviation
+        "international": 5,  # Geo-strategy, diplomacy & global conflicts (strictly capped!)
+        "economy": 3,        # RBI, CPI, GDP, central banks & trade reports
+        "industrial": 3,     # Semiconductor, pharma, data centre, steel, nuclear, oil & gas, power
+        "aviation": 3,       # Boeing, Airbus, Embraer, COMAC, airlines & Indian rail
+        "markets": 3,        # India & global equities, rates & commodities
+        "tech": 2,           # AI, automotive & new tech
+        "culture": 1,        # Sci, film & sport
+    }
+    TOPIC_HARD_CAPS = {"international": 5, "india": 6}
+    selected: list[dict] = []
+    selected_ids: set[str] = set()
+    used_skeys: set[str] = set()
+    topic_counts: collections.Counter[str] = collections.Counter()
+
+    # Pass 1: fill each topic quota with its highest-ranked distinct storylines
+    for topic_name, quota in TOPIC_QUOTAS.items():
+        for art in fresh:
+            if topic_counts[topic_name] >= quota or len(selected) >= TOP_COUNT:
+                break
+            if art["topic"] != topic_name or art["id"] in selected_ids:
+                continue
+            sk = art.get("storylineKey") or ""
+            if sk and sk in used_skeys:
+                continue
+            selected.append(art)
+            selected_ids.add(art["id"])
+            if sk:
+                used_skeys.add(sk)
+            topic_counts[topic_name] += 1
+
+    # Pass 2: fill any remaining slots up to TOP_COUNT respecting hard caps & distinct storylines
+    for art in fresh:
+        if len(selected) >= TOP_COUNT:
+            break
+        if art["id"] in selected_ids:
+            continue
+        tname = art["topic"]
+        if tname in TOPIC_HARD_CAPS and topic_counts[tname] >= TOPIC_HARD_CAPS[tname]:
+            continue
+        sk = art.get("storylineKey") or ""
+        if sk and sk in used_skeys:
+            continue
+        selected.append(art)
+        selected_ids.add(art["id"])
+        if sk:
+            used_skeys.add(sk)
+        topic_counts[tname] += 1
+
+    # Keep Top 24 ordered by importance score, followed by remaining wire items
+    selected.sort(key=lambda x: (x.get("relevanceScore", 0.0), x.get("published", "")), reverse=True)
+    wire_rest = [a for a in fresh if a["id"] not in selected_ids]
+    for art in selected:
+        art["tier"] = "top"
+    for art in wire_rest:
+        art["tier"] = "wire"
+    fresh = selected + wire_rest
 
     # Trim ongoing thread memory to 180 most recent tracked threads
     if len(updated_threads) > 180:
@@ -772,6 +885,9 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     # Optional Gemini AI synthesis on Top Brief stories (runs automatically when GEMINI_API_KEY is set)
     ai_synthesized = synthesize_brief.synthesize_stories(fresh, max_stories=TOP_COUNT)
 
+    beat_names = {"Parliament & Policy", "Defence & Mil-Aviation", "Industry & Capex", "Aerospace Wire"}
+    preferred_only = [s for s in active_sources if s not in beat_names]
+    beat_only = [s for s in active_sources if s in beat_names]
     payload = {
         "generated_at_ist": now_ist.isoformat(),
         "generated_label_ist": now_ist.strftime("%d %b %Y, %H:%M IST"),
@@ -782,7 +898,8 @@ def run_fetch(lookback_hours: int = 18) -> dict:
         "story_count": len(fresh),
         "top_count": min(TOP_COUNT, len(fresh)),
         "noise_dropped": noise_dropped,
-        "live_sources": active_sources,
+        "live_sources": preferred_only,
+        "beat_feeds": beat_only,
         "alternate_sources": active_alt_sources,
         "multi_view_count": multi_view_count,
         "ai_synthesized_count": ai_synthesized,
@@ -800,7 +917,7 @@ def run_fetch(lookback_hours: int = 18) -> dict:
     )
     print(
         f"[fetch_brief] wrote {len(fresh)} ranked items (dropped {noise_dropped} noise) "
-        f"from {len(active_sources)}/13 preferred + {len(active_alt_sources)} alt sources "
+        f"from {len(preferred_only)}/13 preferred + {len(beat_only)} beat + {len(active_alt_sources)} alt sources "
         f"| {multi_view_count} multi-view | {ai_synthesized} AI-synthesized ({edition_id})",
         flush=True,
     )

@@ -24,6 +24,7 @@
       "feeds": [
         "https://www.thehindu.com/news/national/feeder/default.rss",
         "https://www.thehindu.com/news/international/feeder/default.rss",
+        "https://www.thehindu.com/business/feeder/default.rss",
         "https://www.thehindu.com/business/Economy/feeder/default.rss"
       ]
     },
@@ -56,7 +57,37 @@
       "region": "India",
       "feeds": [
         "https://www.thehindubusinessline.com/economy/feeder/default.rss",
-        "https://www.thehindubusinessline.com/markets/feeder/default.rss"
+        "https://www.thehindubusinessline.com/markets/feeder/default.rss",
+        "https://www.thehindubusinessline.com/companies/feeder/default.rss"
+      ]
+    },
+    {
+      "name": "Parliament & Policy",
+      "region": "India",
+      "feeds": [
+        "https://news.google.com/rss/search?q=(parliament+OR+%22lok+sabha%22+OR+%22rajya+sabha%22+OR+%22winter+session%22+OR+bill+debate)+india+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+        "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+      ]
+    },
+    {
+      "name": "Defence & Mil-Aviation",
+      "region": "India",
+      "feeds": [
+        "https://news.google.com/rss/search?q=(IAF+OR+Tejas+OR+Rafale+OR+DRDO+OR+AMCA+OR+%22defence+ministry%22)+india+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+      ]
+    },
+    {
+      "name": "Industry & Capex",
+      "region": "India",
+      "feeds": [
+        "https://news.google.com/rss/search?q=(semiconductor+OR+nuclear+OR+%22data+centre%22+OR+%22data+center%22+OR+steel+OR+pharma)+india+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+      ]
+    },
+    {
+      "name": "Aerospace Wire",
+      "region": "Global",
+      "feeds": [
+        "https://news.google.com/rss/search?q=(Boeing+OR+Airbus+OR+Embraer+OR+COMAC+OR+IndiGo+OR+%22Air+India%22)+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
       ]
     },
     {
@@ -302,7 +333,9 @@
       "flights",
       "railway",
       "railways",
-      "metro",
+      "metro rail",
+      "metro line",
+      "metro station",
       "expressway",
       "vande bharat",
       "seaport"
