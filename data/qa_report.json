@@ -1,51 +1,67 @@
 {
-  "edition_id": "2026-12-30-am",
-  "generated_label_ist": "30 Dec 2026, 06:45 IST",
-  "delay_from_build_window_min": 60.5,
-  "total_stories": 212,
+  "edition_id": "2026-12-30-pm",
+  "generated_label_ist": "30 Dec 2026, 20:27 IST",
+  "delay_from_build_window_min": 47.1,
+  "total_stories": 250,
   "top_count": 24,
-  "ai_synthesized_count": 24,
-  "synthesis_failed_count": 0,
-  "synthesis_model": "gemini-3.5-flash-lite",
+  "ai_synthesized_count": 23,
+  "synthesis_failed_count": 1,
+  "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
   "topic_distribution_top": {
     "india": 4,
-    "aviation": 3,
     "international": 5,
-    "tech": 2,
+    "aviation": 3,
     "industrial": 3,
+    "culture": 1,
     "markets": 3,
     "economy": 3,
-    "culture": 1
+    "tech": 2
   },
-  "defence_mil_aviation_top": 1,
-  "research_white_papers_top": 0,
-  "multi_view_count": 35,
-  "noise_dropped": 24,
-  "issue_count": 2,
+  "defence_mil_aviation_top": 2,
+  "research_white_papers_top": 1,
+  "multi_view_count": 41,
+  "noise_dropped": 21,
+  "issue_count": 4,
   "issues": [
     {
-      "sev": "moderate",
-      "check": "markets_missing_investment_lens",
+      "sev": "critical",
+      "check": "synthesis_missing",
       "count": 1,
       "items": [
-        "#23 India’s food security is strong, but 2027 brings c"
+        "#5 PM Modi targets Opposition over ‘lies’ during tribal we"
+      ]
+    },
+    {
+      "sev": "critical",
+      "check": "year_hallucination",
+      "count": 1,
+      "items": [
+        "#12 mentions '2025' (Charity Commissioner seeks records of Neville)"
+      ]
+    },
+    {
+      "sev": "moderate",
+      "check": "duplicate_alt_urls_top24",
+      "count": 1,
+      "items": [
+        "#5 shares Economic Times URL with #1"
       ]
     },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 18,
+      "count": 12,
       "items": [
-        "#5 (46w) Sheikh Hasina came into India legally at request o",
-        "#7 (46w) Indian Parliament Winter Session Debates Anti-Dopi",
-        "#8 (46w) Russia fires missiles on Kyiv, hours before New Ye",
-        "#9 (40w) Air India Delhi-Halwara flight delayed for hours; ",
-        "#10 (44w) India's data centre capacity to double by FY29, at",
-        "#11 (25w) Two military jets catch fire after colliding on gr",
-        "#12 (31w) Six industrial parks in A.P. under BHAVYA scheme, ",
-        "#13 (49w) Tech CEOs to testify in Democrats’ first big heari",
-        "#14 (38w) Court Halts Single-Stock Perp Trading on Kalshi, C",
-        "#15 (24w) Latest Oil Market News and Analysis for Dec. 30"
+        "#5 (0w) PM Modi targets Opposition over ‘lies’ during trib",
+        "#10 (38w) Air India introduces specialised pharma cargo serv",
+        "#13 (35w) How Etihad’s code-share deal could boost global ex",
+        "#14 (34w) 2 Taiwanese military jets catch fire after collidi",
+        "#16 (32w) Indian economy shows resilience; remains exposed t",
+        "#17 (27w) India's data centre race: The hidden materials cha",
+        "#18 (27w) Former Israeli PM Netanyahu refuses to vacate offi",
+        "#19 (27w) Ashwini Vaishnaw defends Railways Amendment Bill, ",
+        "#20 (32w) 27 debt mutual fund schemes with ₹4.18 lakh crore ",
+        "#22 (45w) Scaler commits ₹3,000 crore over 30 years to build"
       ]
     }
   ]
