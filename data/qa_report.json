@@ -1,43 +1,51 @@
 {
-  "edition_id": "2026-12-28-pm",
-  "generated_label_ist": "28 Dec 2026, 22:25 IST",
-  "delay_from_build_window_min": 165.8,
-  "total_stories": 206,
+  "edition_id": "2026-12-30-am",
+  "generated_label_ist": "30 Dec 2026, 06:45 IST",
+  "delay_from_build_window_min": 60.5,
+  "total_stories": 212,
   "top_count": 24,
   "ai_synthesized_count": 24,
   "synthesis_failed_count": 0,
-  "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
+  "synthesis_model": "gemini-3.5-flash-lite",
   "topic_distribution_top": {
-    "international": 5,
     "india": 4,
     "aviation": 3,
+    "international": 5,
+    "tech": 2,
+    "industrial": 3,
     "markets": 3,
     "economy": 3,
-    "industrial": 3,
-    "tech": 2,
     "culture": 1
   },
   "defence_mil_aviation_top": 1,
-  "research_white_papers_top": 1,
-  "multi_view_count": 36,
-  "noise_dropped": 35,
-  "issue_count": 1,
+  "research_white_papers_top": 0,
+  "multi_view_count": 35,
+  "noise_dropped": 24,
+  "issue_count": 2,
   "issues": [
+    {
+      "sev": "moderate",
+      "check": "markets_missing_investment_lens",
+      "count": 1,
+      "items": [
+        "#23 India’s food security is strong, but 2027 brings c"
+      ]
+    },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 10,
+      "count": 18,
       "items": [
-        "#9 (47w) Russian strikes on Ukraine kill 4 and bring new bl",
-        "#10 (31w) Japan’s Factory Output Ekes Out Gains as AI Concer",
-        "#11 (31w) Tenneco Clean Air India share price jumps 14%: Wha",
-        "#12 (29w) Chai wins in the sky: Air India passengers drank 1",
-        "#13 (31w) India’s Next Fighter Is Taking Shape! Tejas Mk2 Po",
-        "#14 (45w) Air India flight arrives in New Delhi with 149 pas",
-        "#16 (49w) RBI’s proactive warnings put banks on alert as AI-",
-        "#22 (23w) Center for Government - McKinsey",
-        "#23 (47w) From boardrooms to remote villages, giving tech a ",
-        "#24 (44w) Velu Viswanadhan (1940-2026): Master of the illumi"
+        "#5 (46w) Sheikh Hasina came into India legally at request o",
+        "#7 (46w) Indian Parliament Winter Session Debates Anti-Dopi",
+        "#8 (46w) Russia fires missiles on Kyiv, hours before New Ye",
+        "#9 (40w) Air India Delhi-Halwara flight delayed for hours; ",
+        "#10 (44w) India's data centre capacity to double by FY29, at",
+        "#11 (25w) Two military jets catch fire after colliding on gr",
+        "#12 (31w) Six industrial parks in A.P. under BHAVYA scheme, ",
+        "#13 (49w) Tech CEOs to testify in Democrats’ first big heari",
+        "#14 (38w) Court Halts Single-Stock Perp Trading on Kalshi, C",
+        "#15 (24w) Latest Oil Market News and Analysis for Dec. 30"
       ]
     }
   ]
