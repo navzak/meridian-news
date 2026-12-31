@@ -1,43 +1,59 @@
 {
-  "edition_id": "2026-12-31-am",
-  "generated_label_ist": "31 Dec 2026, 06:42 IST",
-  "delay_from_build_window_min": 57.6,
-  "total_stories": 235,
+  "edition_id": "2026-12-31-pm",
+  "generated_label_ist": "31 Dec 2026, 20:26 IST",
+  "delay_from_build_window_min": 46.7,
+  "total_stories": 249,
   "top_count": 24,
   "ai_synthesized_count": 24,
   "synthesis_failed_count": 0,
-  "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
+  "synthesis_model": "gemini-3.5-flash-lite",
   "topic_distribution_top": {
     "india": 4,
-    "economy": 3,
     "international": 5,
-    "industrial": 3,
     "aviation": 3,
+    "industrial": 3,
     "markets": 3,
+    "economy": 3,
     "tech": 2,
     "culture": 1
   },
-  "defence_mil_aviation_top": 2,
+  "defence_mil_aviation_top": 1,
   "research_white_papers_top": 1,
   "multi_view_count": 36,
-  "noise_dropped": 3,
-  "issue_count": 1,
+  "noise_dropped": 26,
+  "issue_count": 3,
   "issues": [
+    {
+      "sev": "critical",
+      "check": "year_hallucination",
+      "count": 1,
+      "items": [
+        "#16 mentions '2025' (Iron ore production rises 56.5% since FY 2017)"
+      ]
+    },
+    {
+      "sev": "moderate",
+      "check": "duplicate_alt_urls_top24",
+      "count": 1,
+      "items": [
+        "#8 shares Al Jazeera URL with #3"
+      ]
+    },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 11,
+      "count": 10,
       "items": [
-        "#5 (49w) Russia Touts New Peace Talks With Ukraine After Tr",
-        "#6 (43w) Yes Bank-SMBC deal: What investors need to know",
-        "#8 (35w) Air India Launches Dedicated Domestic Pharma Cargo",
-        "#10 (42w) Gold Wavers as Traders Look to Fed Minutes for Clu",
-        "#11 (47w) IAF choppers rescue 195 in Kashmir-Ladakh avalanch",
-        "#12 (35w) How Etihad’s code-share deal could boost global ex",
-        "#14 (36w) Chinese share in India's 4.9-MT finished steel imp",
-        "#16 (39w) IndiGo Directed to Refund Airfare for Unjustified ",
-        "#22 (39w) Why working professionals across Kerala and the Gu",
-        "#23 (25w) Center for Government - McKinsey"
+        "#2 (46w) Russia, Ukraine enter 2-day New Year ceasefire, se",
+        "#11 (37w) Weather Disruptions: IndiGo Adds Six Flights Betwe",
+        "#14 (46w) As Adani faces foreign resistance, IndiGo plans UA",
+        "#18 (27w) Plain Facts: The data, charts and stories that exp",
+        "#19 (45w) India notifies second phase of UK trade pact conce",
+        "#20 (25w) India’s Data Centre Capacity To Double By 2030: IC",
+        "#21 (28w) US urges companies to accelerate efforts to upgrad",
+        "#22 (36w) US stock market: AMD vs Nvidia - which AI chip sto",
+        "#23 (25w) Center for Government - McKinsey",
+        "#24 (24w) Newsmakers of 2026"
       ]
     }
   ]

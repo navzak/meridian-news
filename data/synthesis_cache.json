@@ -4179,5 +4179,610 @@
     "why_happening": "",
     "investment_lens": "",
     "_model": "gemini-3.5-flash-lite"
+  },
+  "79fc6f35ab7fff20": {
+    "id": "live-d4f4580b4448",
+    "essence": "Severe avalanches across Jammu, Kashmir, and Ladakh have driven the death toll to 32, prompting intensive rescue and evacuation operations. The Indian Air Force has successfully airlifted 195 stranded civilians and delivered 580 kg of essential relief supplies. Meanwhile, National Disaster Response Force teams have intensified search and rescue efforts in affected areas like Gurez.",
+    "who_what": "The Indian Air Force (IAF) and disaster response teams evacuated 195 civilians and scaled up rescue efforts as the avalanche death toll in Jammu, Kashmir, and Ladakh rose to 32.",
+    "when_where": "On December 31, 2026, across high-altitude regions of Jammu, Kashmir, and Ladakh, including Gurez.",
+    "how_why": "Heavy winter snowfalls and adverse weather triggered massive avalanches, burying homes and trapping residents, requiring immediate military and civil disaster response deployment.",
+    "details_extra": "In addition to civilian evacuations, the IAF airlifted essential supplies to cut-off areas. Local administrations are working in coordination with central disaster response units to locate missing persons.",
+    "dropped_sources": [
+      "Taipei Times"
+    ],
+    "perspectives_analysis": "Russian state media (TASS) reported on the escalating death toll and missing personnel figures from a broader regional disaster monitoring angle. Indian defence and regional media outlets (DD India, The Tribune, The Hindu-aligned sources) emphasized the tactical deployment, operational sorties, and humanitarian logistics executed by the IAF and NDRF.",
+    "why_it_matters": "Demonstrates rapid military-civil coordination and airlift capabilities during high-altitude natural disasters in sensitive northern border regions.",
+    "impact_points": [
+      {
+        "area": "Defence Aviation",
+        "detail": "IAF transport and rotary-wing assets utilized extensively for high-altitude humanitarian relief."
+      },
+      {
+        "area": "Disaster Management",
+        "detail": "Urgent deployment of NDRF and coordination between local administration and central authorities."
+      }
+    ],
+    "watch_next": "Weather updates in high-altitude passes and progress of rescue operations for missing persons.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "e4e92ba67c9fc6e7": {
+    "id": "live-f2fe96acd9ae",
+    "essence": "Russia and Ukraine have entered a two-day New Year ceasefire, running alongside substantial prisoner-of-war exchanges involving hundreds of personnel. Despite the short-term holiday truce intended to mark the festive period, ongoing military friction persists, marked by localized drone strikes and mutual violations reported by frontline authorities.",
+    "who_what": "Russian and Ukrainian forces implemented a two-day New Year ceasefire accompanied by prisoner-of-war exchanges, though localized combat and strikes continued.",
+    "when_where": "On December 31, 2026, along the Russia-Ukraine conflict zones.",
+    "how_why": "Diplomatic arrangements for holiday truces and prisoner swaps led to a temporary pause in heavy fighting, though underlying hostilities and mutual accusations of violations remained.",
+    "details_extra": "The two-day truce follows previous holiday pauses, with additional ceasefires contemplated for Orthodox Christian celebrations in January. Prisoner exchanges have proceeded concurrently.",
+    "dropped_sources": [],
+    "perspectives_analysis": "US public radio (NPR) framed the event within the sequence of holiday truces. UK public media (BBC) and German international broadcaster (DW) highlighted the large-scale prisoner swaps and ongoing frontline casualties. The Ukrainian outlet (Kyiv Post) emphasized immediate ceasefire violations and civilian casualties on the ground.",
+    "why_it_matters": "Highlights the fragile nature of short-term humanitarian truces and the ongoing diplomatic-military dynamics shaping the protracted conflict.",
+    "impact_points": [
+      {
+        "area": "Geopolitics",
+        "detail": "Continued diplomatic engagement via temporary holiday ceasefires and prisoner exchanges."
+      },
+      {
+        "area": "Security",
+        "detail": "Persistent frontline vulnerabilities despite declared truces."
+      }
+    ],
+    "watch_next": "Implementation of subsequent planned holiday ceasefires in January 2027 and prisoner exchange totals.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "9baf178121e7310f": {
+    "id": "live-5dc66a4906dc",
+    "essence": "A massive avalanche striking the Gurez Valley in Jammu and Kashmir has resulted in dozens of fatalities and extensive damage to local settlements. Prime Minister Narendra Modi announced ex-gratia financial relief for affected families, while J&K Chief Minister Omar Abdullah met with Union Home Minister Amit Shah to secure additional NDRF teams and helicopter deployments for urgent rescue operations.",
+    "who_what": "A devastating avalanche struck Gurez, claiming numerous lives, prompting central ex-gratia announcements and high-level administrative coordination for rescue operations.",
+    "when_where": "On December 31, 2026, in the Gurez Valley of Jammu and Kashmir.",
+    "how_why": "Heavy winter weather triggered a catastrophic avalanche that buried village structures in GG Sheikh village, trapping residents beneath debris.",
+    "details_extra": "Chief Minister Omar Abdullah sought immediate deployment of extra NDRF personnel and aerial assets from Home Minister Amit Shah. Central authorities announced ₹2 lakh compensation for next of kin and ₹50,000 for the injured.",
+    "dropped_sources": [],
+    "perspectives_analysis": "National Indian dailies (Business Standard, Hindustan Times, Economic Times, The Hindu) and regional defence sources focused heavily on the mounting casualty figures, administrative pleas for central assistance, and financial compensation packages announced by New Delhi. Global South media (Al Jazeera) framed the disaster around the vulnerability of remote mountain settlements in Kashmir.",
+    "why_it_matters": "Underscores the acute human cost of extreme winter weather in remote Himalayan valleys and tests disaster response infrastructure.",
+    "impact_points": [
+      {
+        "area": "Public Policy",
+        "detail": "Immediate central financial relief and rapid mobilization of disaster response units."
+      },
+      {
+        "area": "Infrastructure & Safety",
+        "detail": "Need for enhanced early warning systems and winter preparedness in remote high-altitude habitations."
+      }
+    ],
+    "watch_next": "Updates on missing persons and weather conditions affecting rescue chopper operations in Gurez.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "a37e62ac79f56ce4": {
+    "id": "live-3ffc2dc2d83e",
+    "essence": "Polycab shares rallied 8% following a US presidential proclamation imposing a 15% tariff on refined copper imports effective January 1, 2027, with rates scheduled to double to 30% in 2028. The tariff announcement triggered a sharp surge in global copper prices, driving domestic market interest across metal and electrical manufacturing equities.",
+    "who_what": "Polycab shares surged 8% following a US tariff announcement on refined copper imports that drove global metal prices higher.",
+    "when_where": "On December 31, 2026, impacting global commodities markets and Indian equity exchanges.",
+    "how_why": "US President Donald Trump signed a proclamation levying a 15% tariff on refined copper imports starting January 1, 2027, tightening anticipated supplies and boosting copper-linked equities.",
+    "details_extra": "Copper is a critical input for electronics, power infrastructure, and artificial intelligence data centres. The tariff is structured to escalate to 30% in January 2028.",
+    "dropped_sources": [
+      "TASS"
+    ],
+    "perspectives_analysis": "Hong Kong (SCMP) and Singapore (CNA) outlets analyzed the measure through the lens of global supply tightness and its critical role in tech and data centre infrastructure. US and financial media (CNBC, Financial Times, BusinessLine) focused on futures market rallies, pricing shifts, and equity movements for industrial and metal stocks.",
+    "why_it_matters": "Demonstrates how US trade protectionist policies directly induce volatility in global metal commodities and influence Indian industrial equities.",
+    "impact_points": [
+      {
+        "area": "Markets",
+        "detail": "Sharp rally in copper-exposed stocks like Polycab and surge in global copper futures."
+      },
+      {
+        "area": "Heavy Industry",
+        "detail": "Escalating input costs for electrical equipment manufacturers and data centre supply chains."
+      }
+    ],
+    "watch_next": "Global copper price trajectories upon tariff implementation and secondary impacts on manufacturing margins.",
+    "happening": "Polycab stock closed 8% higher alongside a broader rally in copper-linked stocks following US trade announcements.",
+    "why_happening": "Global copper prices surged after a US presidential proclamation introduced a 15% tariff on refined copper imports effective January 1, 2027, escalating cost pressures and boosting metal asset valuations.",
+    "investment_lens": "Investors should monitor electrical and copper-heavy manufacturing firms for margin compression or pricing power adjustments as US tariffs take effect and scale toward 2028.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "792a271dea25f93b": {
+    "id": "live-8b2349c8a52d",
+    "essence": "On December 31, 2026, the Delhi Metro Rail Corporation extended its train services until 1 AM for New Year's celebrations across all corridors, excluding the Airport Express line and the Magenta Line extension. Trains operated at a 20-minute frequency. Concurrently, the Delhi Traffic Police enforced strict traffic restrictions, road closures, and parking rules around high-footfall zones like Connaught Place starting from 7 PM to manage large crowds.",
+    "who_what": "Delhi Metro Rail Corporation (DMRC) and Delhi Traffic Police extended train timings and implemented traffic restrictions for New Year's Eve.",
+    "when_where": "December 31, 2026, in New Delhi, India.",
+    "how_why": "Services were extended to accommodate heavy crowds celebrating New Year's Eve, while police restrictions were deployed to curb drunk driving, obstructive parking, and congestion around major commercial hubs like Connaught Place.",
+    "details_extra": "The extended metro departures at 1 AM aimed to facilitate safe transit for commuters navigating late-night celebrations. Meanwhile, traffic diversions were established near critical religious and commercial landmarks.\n\nCommuters were advised by authorities to utilize alternative routes and adhere to designated traffic advisories to prevent severe bottlenecks.",
+    "dropped_sources": [],
+    "perspectives_analysis": "National and regional outlets uniformly reported the operational changes and safety advisories without exhibiting significant geopolitical divergence, focusing strictly on commuter utility and public safety logistics.",
+    "why_it_matters": "Demonstrates municipal preparedness and inter-agency coordination between mass transit providers and law enforcement during high-density public events in the national capital.",
+    "impact_points": [
+      {
+        "area": "Urban Mobility",
+        "detail": "Extended metro hours provided reliable public transit options, reducing reliance on private vehicles during peak celebration hours."
+      },
+      {
+        "area": "Public Safety",
+        "detail": "Traffic restrictions around Connaught Place minimized congestion and mitigated security risks associated with massive crowds."
+      }
+    ],
+    "watch_next": "Future high-density public holidays to assess whether similar synchronized transit extensions and traffic frameworks become standard operating procedure.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "65ec4065e2b59fb2": {
+    "id": "live-7592ac936c30",
+    "essence": "In 2026, U.S. President Donald Trump signed the Connected Vehicle Security Act, enacting a 15--year ban prohibiting the manufacture, sale, and import of Chinese automobiles, along with specific automotive parts and software linked to China, Russia, Iran, or North Korea. Billed under national security grounds, the legislation seeks to protect the American automotive sector from subsidized foreign electric vehicles.",
+    "who_what": "U.S. President Donald Trump signed legislation enforcing a 15-year ban on Chinese cars and associated automotive tech.",
+    "when_where": "December 31, 2026, in Washington, United States.",
+    "how_why": "The measure was enacted via the Connected Vehicle Security Act to address mounting national security risks, protect domestic manufacturing jobs, and stem the influx of inexpensive foreign electric vehicles.",
+    "details_extra": "The law extends prohibitions through at least 2042, covering complex supply chain elements including automotive software and components from adversarial nations.\n\nThis executive action follows prior legislative alarms raised by U.S. lawmakers regarding semiconductor security and connected vehicle vulnerabilities.",
+    "dropped_sources": [],
+    "perspectives_analysis": "U.S. and Western outlets (Bloomberg, The Guardian, BBC) framed the act through national security, industrial protectionism, and supply chain decoupling lenses. Japanese and Australian media viewed the legislation as a major protectionist milestone with broad implications for global automotive trade flows.",
+    "why_it_matters": "Represents one of the most aggressive structural interventions in the motor industry in decades, fundamentally altering global EV supply chains and setting a precedent for techno-economic decoupling.",
+    "impact_points": [
+      {
+        "area": "Automotive Trade",
+        "detail": "Completely shuts out Chinese EV manufacturers from entering or scaling within the lucrative U.S. consumer market for over a decade."
+      },
+      {
+        "area": "Supply Chain Security",
+        "detail": "Forces global automotive firms to aggressively audit and decouple software and hardware components tied to China, Russia, Iran, and North Korea."
+      }
+    ],
+    "watch_next": "Retaliatory trade measures from Beijing and compliance adjustments by global automotive supply chain partners.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "d294e9ef9ff245e2": {
+    "id": "live-4c1df092d8d3",
+    "essence": "On December 31, 2026, the Indian government appointed retired Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission, with CEC Gyanesh Kumar also assuming a formal role. Justice Sharma's appointment places a seasoned jurist at the helm of the crucial panel tasked with redrawing electoral constituencies.",
+    "who_what": "The Centre appointed retired Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission.",
+    "when_where": "December 31, 2026, in New Delhi, India.",
+    "how_why": "The appointment was executed by the central government to establish leadership for the Delimitation Commission, leveraging Justice Sharma's judicial background following his tenure on the Supreme Court bench.",
+    "details_extra": "Justice Sharma's career features key judicial rulings and administrative oversight prior to taking charge of the high-profile delimitation panel.\n\nThe commission's reconstitution marks a critical step forward in India's institutional electoral roadmap.",
+    "dropped_sources": [],
+    "perspectives_analysis": "Indian financial and national dailies highlighted the institutional weight of the appointment, noting the scrutiny surrounding Justice Sharma's prior judicial record and the strategic implications of the delimitation process.",
+    "why_it_matters": "The Delimitation Commission dictates the geographical boundaries and voter representation of parliamentary constituencies, directly shaping the future political architecture of the nation.",
+    "impact_points": [
+      {
+        "area": "Electoral Policy",
+        "detail": "Lays the institutional groundwork for future constituency restructuring across Indian states."
+      },
+      {
+        "area": "Governance",
+        "detail": "Places senior judicial leadership at the center of sensitive federal electoral administrative updates."
+      }
+    ],
+    "watch_next": "Further appointments to the commission and the formal rollout of its territorial redrawing methodology.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "b81fc0dca98532d1": {
+    "id": "live-6569cebfe454",
+    "essence": "On December 31, 2026, a massive avalanche struck the remote village of Gund Gul Sheikh in the Gurez Valley of Jammu and Kashmir, killing at least 28 people, with dozens more feared trapped. Rescue operations led by local authorities and military teams faced severe impediments due to relentless heavy snowfall, extreme terrain, and week-long accessibility disruptions caused by severe winter storms.",
+    "who_what": "An avalanche buried the village of Gund Gul Sheikh in Gurez Valley, Jammu and Kashmir, resulting in multiple fatalities and triggering extensive military and NDRF rescue efforts.",
+    "when_where": "December 31, 2026, in Gurez Valley, Jammu and Kashmir, India.",
+    "how_why": "Unprecedented heavy winter snowfall over several weeks destabilized the Himalayan terrain, causing a catastrophic avalanche that overwhelmed the isolated settlement.",
+    "details_extra": "Chief Minister Omar Abdullah noted that early estimates place potential total casualties significantly higher as teams struggle to clear blocked access routes.\n\nNational Disaster Response Force (NDRF) teams were mobilized alongside local military personnel to accelerate search and excavation efforts under hazardous freezing conditions.",
+    "dropped_sources": [],
+    "perspectives_analysis": "International outlets (The Guardian, DW, Al Jazeera) emphasized the severity of the Himalayan winter storm and the extreme operational isolation of the valley, while Indian national media focused on the mobilization of NDRF units and updates from local administration heads like Chief Minister Omar Abdullah.",
+    "why_it_matters": "Highlights the acute vulnerability of high-altitude Himalayan settlements to extreme weather events driven by shifting climate patterns, testing disaster response infrastructure in remote border regions.",
+    "impact_points": [
+      {
+        "area": "Disaster Response",
+        "detail": "Tested the rapid deployment capabilities of NDRF and military units under severe logistical and weather constraints."
+      },
+      {
+        "area": "Regional Infrastructure",
+        "detail": "Exposed vulnerabilities in remote connectivity and winter snow clearance infrastructure across Himalayan valleys."
+      }
+    ],
+    "watch_next": "Progress of NDRF rescue operations and updates on casualty figures as blocked mountain routes are cleared.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "cbe5edb22101b6a8": {
+    "id": "live-779559d1b61b",
+    "essence": "Iranian Foreign Minister Abbas Araghchi stated that Iran is fully prepared for war and \"locked and loaded\" following media reports that U.S. President Donald Trump weighed restarting major combat operations and fresh strikes. The reported military discussions come amid escalating Iranian attacks on shipping near the Strait of Hormuz, prompting international concerns and a jump in global oil prices.",
+    "who_what": "Iranian Foreign Minister Abbas Araghchi warned the U.S. against threats and renewed strikes, responding to reports that U.S. President Donald Trump held meetings to discuss resuming large-scale military operations.",
+    "when_where": "The developments unfolded in late December 2026, centering on Tehran, Washington, and the strategic Strait of Hormuz.",
+    "how_why": "The U.S. is reportedly considering fresh strikes following an increase in Iranian attacks on vessels near the Strait of Hormuz. In response, Tehran declared its armed forces are more prepared for war than at any point since the conflict began in February.",
+    "details_extra": "Oil prices jumped more than 6% following reports of the high-level U.S. discussions regarding a potential offensive aimed at forcing Tehran back to negotiations on Washington's terms.\n\nIranian officials emphasized that Tehran would firmly respond to any renewed military action by U.S. forces or its regional allies.",
+    "dropped_sources": [],
+    "perspectives_analysis": "British coverage via the BBC and The Guardian emphasized the spike in global oil prices and the strategic objective of forcing Tehran back to negotiations. German broadcaster DW and French outlet France 24 focused on Foreign Minister Abbas Araghchi's explicit warning that Iranian forces are \"loaded and locked\" and prepared to retaliate against any new U.S. offensive.",
+    "why_it_matters": "A renewal of major U.S.-Iran military hostilities threatens critical global energy transit routes through the Strait of Hormuz, triggering immediate volatility in international crude markets and severe geopolitical instability across the Middle East.",
+    "impact_points": [
+      {
+        "area": "Global Energy Markets",
+        "detail": "Brent and international oil prices spiked over 6% amid renewed fears of supply disruptions in the Persian Gulf."
+      },
+      {
+        "area": "Middle East Security",
+        "detail": "Escalation risks drawing in regional actors and threatening maritime shipping lanes near the Strait of Hormuz."
+      }
+    ],
+    "watch_next": "Monitor official announcements from Washington regarding military posture and any subsequent security incidents involving commercial shipping in the Strait of Hormuz.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "66c7bdb055fdd393": {
+    "id": "live-e41aa9024afd",
+    "essence": "Petronet LNG has declared a fresh force majeure notice to QatarEnergy after failing to receive communication regarding the resumption of liquefied natural gas supplies. Amid ongoing hostilities near the Strait of Hormuz, Indian importers including IOCL, BPCL, and GAIL face growing supply shortfalls as Qatar cuts upcoming volumes by a third, leaving Qatar's status as India's leading LNG supplier severely constrained.",
+    "who_what": "Petronet LNG issued a force majeure notice to QatarEnergy, affecting domestic suppliers IOCL, BPCL, and GAIL amid severe shipment delays.",
+    "when_where": "The notice was issued in December 2026, impacting energy supply chains connecting Qatar to India.",
+    "how_why": "Ongoing disruptions and hostilities near the Strait of Hormuz have halted normal LNG shipments, leading to a shortfall of nearly 75 cargoes as Qatar reduces its volume commitments by a third.",
+    "details_extra": "Before the outbreak of conflict, Qatar served as India's largest and most reliable source of liquefied natural gas.\n\nThe prolonged supply disruption forces Indian state-run energy companies to navigate volatile spot markets to secure alternative fuel requirements.",
+    "dropped_sources": [],
+    "perspectives_analysis": "Indian business and financial media, including Economic Times, BusinessLine, and Bloomberg, uniformly highlighted the operational strain on Petronet LNG and state retailers IOCL, BPCL, and GAIL, focusing on the nearly 75-cargo shortfall and broader risks to India's energy security.",
+    "why_it_matters": "The disruption of long-term Qatari LNG contracts directly threatens India's heavy industry, power generation, and city gas distribution networks, forcing heavy reliance on expensive spot LNG imports.",
+    "impact_points": [
+      {
+        "area": "Indian Energy Sector",
+        "detail": "State energy firms IOCL, BPCL, and GAIL face feedstock uncertainty and potential output adjustments."
+      },
+      {
+        "area": "Industrial Supply Chain",
+        "detail": "A shortfall of nearly 75 LNG cargoes increases input costs for domestic gas-dependent industries."
+      }
+    ],
+    "watch_next": "Track updates from QatarEnergy on shipping resumption timelines and Petronet's procurement adjustments in spot LNG markets.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "2a7976bd4aa4a923": {
+    "id": "live-d222d975bb69",
+    "essence": "IndiGo has introduced six additional flights connecting Delhi, Srinagar, and Leh to mitigate ongoing weather-related travel disruptions in the region. The capacity addition aims to ease passenger congestion on northern high-altitude routes affected by adverse meteorological conditions.",
+    "who_what": "Carrier IndiGo deployed six extra flights connecting Delhi, Srinagar, and Leh.",
+    "when_where": "Announced and implemented in late December 2026 across northern India.",
+    "how_why": "The carrier expanded operations to address severe weather disruptions that impacted normal flight schedules across high-altitude airports in Jammu, Kashmir, and Ladakh.",
+    "details_extra": "The localized flight additions operate alongside the airline's broader network expansion, which included adding 58 aircraft and carrying 122 million passengers over the course of 2026.",
+    "dropped_sources": [
+      "CNBC TV18"
+    ],
+    "perspectives_analysis": "Regional and business publications focused strictly on the operational response to adverse winter weather in the Himalayan sector, detailing the deployment of additional capacity on vital tourist and commuter routes.",
+    "why_why_it_matters": "Maintaining aerial connectivity to landlocked high-altitude destinations like Leh and Srinagar is vital for local commerce, tourism, and emergency medical logistics during harsh winter weather.",
+    "impact_points": [
+      {
+        "area": "Regional Aviation",
+        "detail": "Alleviated passenger backlogs caused by low visibility and adverse weather over northern sectors."
+      }
+    ],
+    "watch_next": "Monitor winter weather advisories across northern India and further schedule adjustments by domestic carriers.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "ea40aeefec0b666d": {
+    "id": "live-ab71b0ead64a",
+    "essence": "Indian benchmark indices Sensex and Nifty closed out the year lower by 3% to 4%, snapping an unprecedented 10-year winning streak despite a late year-end rebound. The market correction was driven by geopolitical tensions, elevated crude oil prices, foreign institutional investor outflows exceeding eleven billion dollars, inflation pressures, and artificial intelligence sector concerns, even as domestic retail demand and banking sectors provided underlying support.",
+    "who_what": "BSE Sensex and Nifty 50 snapped their multi-year winning streak, declining 3% to 4% for 2026.",
+    "when_where": "The close of the trading year occurred on December 31, 2026, on Dalal Street in Mumbai, India.",
+    "how_why": "Equities declined due to sustained foreign investor capital outflows, geopolitical conflicts, surging crude oil prices, inflation, and shifting tech sentiment, offset partially by domestic institutional inflows.",
+    "details_extra": "During the final trading session, the 30-share BSE Sensex advanced 702.77 points, or 0.86%, to settle at 82,249.19, while the Nifty 50 closed at 25,259.50.\n\nSectoral performance was highly divergent: pharmaceuticals and healthcare registered gains, whereas information technology and consumer goods shares faced notable declines over the course of the year.",
+    "dropped_sources": [],
+    "perspectives_analysis": "National dailies and financial wires including Times of India, Mint, The Hindu, and BusinessLine analyzed the macroeconomic headwinds—spanning foreign outflows of approximately $11 billion, crude volatility, and inflation—that terminated the market's long-standing bull run, while noting defensive strength in pharma and healthcare.",
+    "why_it_matters": "The end of a decade-long winning streak signals a regime shift for Indian capital markets, highlighting vulnerability to global macroeconomic tightening, foreign capital flight, and geopolitical energy shocks.",
+    "impact_points": [
+      {
+        "area": "Foreign Portfolio Flows",
+        "detail": "FII outflows of roughly $11 billion weighed heavily on large-cap benchmark indices throughout the year."
+      },
+      {
+        "area": "Sectoral Divergence",
+        "detail": "Defensive sectors like pharma and healthcare outperformed, while IT and consumer goods lagged."
+      }
+    ],
+    "watch_next": "Monitor early 2027 macroeconomic prints, foreign institutional flow reversals, and Q3 corporate earnings guidance.",
+    "happening": "Indian benchmark indices BSE Sensex and Nifty 50 declined 3.3% to 3.6% over the year, closing at 82,249.19 and 25,259.50 respectively, while Nifty SmallCap gained over 9% and Midcap ended marginally higher.",
+    "why_happening": "Persistent foreign portfolio outflows totaling about $11 billion, higher crude oil prices driven by Middle Eastern conflict, inflation concerns, and tech sector headwinds broke the 10-year winning run.",
+    "investment_lens": "Investors face heightened volatility requiring selective stock picking; defensive sectors such as pharma and healthcare demonstrated resilience, while large-cap IT and consumer goods faced headwinds. Domestic institutional buying and retail flows continue to provide a cushion against foreign capital withdrawal.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "52778c1bc1c222ff": {
+    "id": "live-aa5da01ab38b",
+    "essence": "Cuban President Miguel Díaz-Canel has vowed that his country will never surrender or kneel before the United States following a U.S. airstrike on a Havana naval shipyard. Dismissing Washington's rationale, Díaz-Canel asserted that Cuba posed no security threat, while the U.S. embassy in Havana issued a fresh advisory urging American citizens to consider leaving the island amid escalating geopolitical tensions in December 2026.",
+    "who_what": "Cuban President Miguel Díaz-Canel rejected U.S. pressure and vowed defiance after a U.S. airstrike targeted a naval shipyard in Havana.",
+    "when_where": "In December 2026, in Havana, Cuba, and Washington, D.C.",
+    "how_why": "The U.S. launched airstrikes and pressed for regime change citing covert missile and drone programs, though reports indicate intelligence has not found Cuba developing the cited missiles.",
+    "details_extra": "The U.S. embassy issued advisories recommending that Americans consider departing the island nation as political and security risks escalated.\n\nIncoming congressional leaders in Washington have indicated plans to review the administration's justification for the military action against Cuba.",
+    "dropped_sources": [
+      "The Hindu",
+      "Frontline"
+    ],
+    "perspectives_analysis": "UK and French perspectives highlight the direct defiance of the Cuban leadership against the Trump administration's airstrikes, emphasizing Havana's rejection of foreign pressure. Japanese coverage focuses on the intelligence gap regarding the alleged missile and drone programs cited by Washington to justify the military operation.",
+    "why_it_matters": "The military strike on Cuba marks a severe escalation in U.S. foreign policy within Latin America, raising questions about regional stability, presidential war powers, and the geopolitical fallout for Caribbean and Latin American diplomatic relations.",
+    "impact_points": [
+      {
+        "area": "Regional Diplomacy",
+        "detail": "Escalates tensions between the United States and Latin American nations, drawing parliamentary scrutiny in Washington."
+      },
+      {
+        "area": "Security & Travel",
+        "detail": "Prompts active departure advisories for U.S. nationals residing in or visiting Cuba."
+      }
+    ],
+    "watch_next": "Congressional reviews in January regarding the intelligence rationale for the airstrike, and potential further diplomatic or security actions involving Havana.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "1641f3205b81bd8b": {
+    "id": "live-af5e262405f8",
+    "essence": "IndiGo is set to launch international flight operations from Navi Mumbai Airport on February 15, 2026, starting with a service to Kathmandu, Nepal, alongside planned routes to the UAE. This expansion proceeds despite reported foreign resistance faced by the Adani group in developing the aviation infrastructure.",
+    "who_what": "Carrier IndiGo announced upcoming international flight connections out of Navi Mumbai Airport.",
+    "when_where": "Scheduled for February 2026, operating from Navi Mumbai Airport, India.",
+    "how_why": "IndiGo is expanding its regional international footprint by connecting the newly developing aviation hub to international destinations like Nepal and the UAE.",
+    "details_extra": "The inaugural international route to Kathmandu is slated for February 15, with subsequent operations extending to the UAE.\n\nThe development unfolds amidst ongoing scrutiny regarding foreign resistance concerning the broader infrastructure project.",
+    "dropped_sources": [],
+    "perspectives_analysis": "Aerospace and domestic Indian financial wire reporting focuses on commercial airline network expansion timelines and regional connectivity milestones out of newly established metropolitan hubs.",
+    "why_it_matters": "The opening of international routes from Navi Mumbai significantly enhances the Mumbai metropolitan region's air passenger capacity, boosting trade, tourism, and connectivity with neighboring South Asian and Middle Eastern markets.",
+    "impact_points": [
+      {
+        "area": "Aviation & Tourism",
+        "detail": "Directly links Navi Mumbai with international destinations in Nepal and the UAE."
+      },
+      {
+        "area": "Infrastructure Utilization",
+        "detail": "Accelerates commercial traffic scaling at the newly developed airport hub."
+      }
+    ],
+    "watch_next": "Operational readiness and ticket bookings for the February 15 Kathmandu flight launch and subsequent UAE route announcements.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "0854098935c787de": {
+    "id": "live-03e74b2ca686",
+    "essence": "The U.S. Treasury market benchmark 10-year yield is tracking to end 2026 above 5%, marking its highest level in 27 years since 2001. Driven by persistent inflationary pressures, interest rate adjustments, and political risk compounded by oil market rallies, the surge reshapes global borrowing costs and investor positioning at the close of the year.",
+    "who_what": "Global bond markets saw the benchmark U.S. Treasury yield surpass 5.1% as part of a multi-decade high annual close.",
+    "when_where": "At the close of December 2026, affecting global financial markets.",
+    "how_why": "Yields climbed due to sustained inflationary angst, ongoing monetary policy adjustments, and geopolitical supply risks lifting oil prices.",
+    "details_extra": "The 10-year yield crossed 5.1% amid concurrent rallies in crude oil driven by regional reports involving Iran, intensifying debt servicing costs globally.",
+    "dropped_sources": [],
+    "perspectives_analysis": "U.S. financial and markets reporting frames the yield milestone through the lens of macroeconomic inflation worries, central bank tightening cycles, and energy price volatility.",
+    "why_it_matters": "A multi-decade high benchmark U.S. yield raises the cost of capital globally, influencing emerging market debt flows, corporate borrowing spreads, and equity valuations.",
+    "impact_points": [
+      {
+        "area": "Global Debt Markets",
+        "detail": "Elevates benchmark borrowing costs to levels not seen since 2001."
+      },
+      {
+        "area": "Cross-Asset Flows",
+        "detail": "Triggers rebalancing across equities and commodities in response to rising risk-free rates."
+      }
+    ],
+    "watch_next": "Early 2027 Federal Reserve policy signals and sovereign debt issuance auctions.",
+    "happening": "U.S. benchmark 10-year Treasury yield is settling above 5% at the end of December 2026, reaching its highest mark in 27 years.",
+    "why_happening": "Driven by persistent inflation concerns, Federal Reserve interest rate paths, and oil price volatility linked to geopolitical reporting.",
+    "investment_lens": "Higher risk-free yields increase discount rates for equities, pressuring growth valuations while offering more attractive fixed-income entry points for capital preservation.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "c4c216e19fb3f39d": {
+    "id": "live-b194f8c4bd9a",
+    "essence": "India's iron ore production has expanded by 56.5% since fiscal year 2017-18, reaching approximately 313 million tonnes in 2025-26 to support a major policy push in the domestic steel sector. Despite this robust upstream growth and a 5% year-on-year rise in crude steel production for calendar year 2026, domestic demand has outpaced output with an 8% growth rate, sustaining import dependencies.",
+    "who_what": "India's heavy industry recorded substantial growth in iron ore and crude steel output amid rising domestic demand.",
+    "when_where": "Throughout 2026, spanning national industrial corridors in India.",
+    "how_why": "Targeted policy pushes and resource expansion boosted iron ore output from 200 million tonnes in FY 2017-18 to 313 million tonnes in FY 2025-26 to feed expanding steel mills.",
+    "details_extra": "Crude steel production grew by 5% year-on-year in calendar year 2026, though consumption expanded at a faster 8% clip.\n\nImport dependence remains a structural bottleneck for the sector despite the substantial gains in domestic raw material extraction.",
+    "dropped_sources": [],
+    "perspectives_analysis": "National public broadcast and industry capex trackers highlight the success of upstream mining expansion alongside commercial trade concerns regarding persistent steel import reliance.",
+    "why_it_matters": "The steel sector is a critical backbone for Indian manufacturing, infrastructure, and capital goods; balancing raw material self-sufficiency with surging domestic demand is vital for industrial growth.",
+    "impact_points": [
+      {
+        "area": "Upstream Mining",
+        "detail": "Iron ore production scaled significantly to over 310 million tonnes."
+      },
+      {
+        "area": "Trade & Supply Chain",
+        "detail": "Consumption growth outpacing domestic output keeps steel import dependence alive."
+      }
+    ],
+    "watch_next": "Upcoming trade policy interventions and capital expenditure updates from major domestic steel manufacturers.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "4284df7278a06d40": {
+    "id": "live-3d68d78135ca",
+    "essence": "The Indian rupee declined 14 paise to 93.85 against the U.S. dollar, pressured by persistent dollar strength nearing a 22-month high, elevated crude oil prices, and expectations of a Federal Reserve rate hike. Concluding 2026 with a roughly 4% annual loss, the domestic currency experienced high volatility, recovering from an all-time low of 96.96 in May following foreign outflows and central bank interventions.",
+    "who_what": "The Indian rupee depreciated against the U.S. dollar under broad forex pressure.",
+    "when_where": "December 2026, India and global foreign exchange markets.",
+    "how_why": "Driven by a strong dollar index, high crude oil prices, geopolitical uncertainty, and Federal Reserve rate hike expectations.",
+    "details_extra": "The domestic unit closed the year at 93.46 per dollar after navigating severe swings throughout 2026. Record lows were touched in May at 96.96 amid oil shocks and sustained foreign capital outflows, tempered periodically by Reserve Bank of India market interventions.",
+    "dropped_sources": [],
+    "perspectives_analysis": "The Hindu highlights immediate intraday technical pressures including Federal Reserve rate expectations and surging crude prices. BusinessLine takes a macroeconomic year-in-review perspective, framing the rupee's trajectory around annual volatility, foreign capital outflows, and RBI stabilization efforts.",
+    "why_it_matters": "Currency depreciation directly inflates import bills for essential commodities like crude oil, aggravating domestic inflationary pressures and influencing monetary policy decisions by the Reserve Bank of India.",
+    "impact_points": [
+      {
+        "area": "Energy Imports",
+        "detail": "Higher dollar-denominated exchange rates increase the cost of crude oil imports for domestic refiners."
+      },
+      {
+        "area": "Monetary Policy",
+        "detail": "Sustained pressure on the rupee limits the RBI's headroom for aggressive domestic interest rate cuts."
+      }
+    ],
+    "watch_next": "Monitor dollar index trajectories, Federal Reserve policy announcements, and RBI forex intervention levels.",
+    "happening": "The Indian rupee fell 14 paise to 93.85 against the U.S. dollar, ending 2026 down 4% after recovering from a record low of 96.96 in May.",
+    "why_happening": "Broad U.S. currency strength near a 22-month high, elevated crude oil prices, geopolitical uncertainties, and anticipated Federal Reserve rate hikes.",
+    "investment_lens": "Exporters may benefit short-term from favorable conversion rates, while import-heavy sectors like oil, gas, and electronics face compressed margins and heightened currency risk.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "68abc1748c6fba7d": {
+    "id": "live-e0eedb24ab6b",
+    "essence": "A retrospective data analysis highlights core socioeconomic trends across India throughout 2026, examining youth protests, long-awaited GDP upgrades, and shifting government priorities through structured charts and reporting.",
+    "who_what": "Media publication curates data-driven storytelling evaluating key national developments.",
+    "when_where": "December 2026, India.",
+    "how_why": "Compiled through statistical analysis and investigative reporting on economic indicators and public sentiment.",
+    "details_extra": "The compilation reviews statistical shifts in national economic output, structural GDP revisions, and employment factors influencing urban youth demonstrations.",
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Data retrospectives offer critical empirical baselines for evaluating policy efficacy, economic growth realism, and social stability in India.",
+    "impact_points": [
+      {
+        "area": "Economic Policy",
+        "detail": "Empirical scrutiny of GDP revisions assists analysts in gauging true fiscal health."
+      },
+      {
+        "area": "Social Stability",
+        "detail": "Documentation of youth protests highlights underlying structural employment challenges."
+      }
+    ],
+    "watch_next": "Further releases on structural reform impacts entering 2027.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "eb170250bfa49a2e": {
+    "id": "live-9754ff7b7ec3",
+    "essence": "India has officially notified the second phase of concessions under its trade pact with the United Kingdom, taking effect January 1, 2027. The framework spans over 11,000 product categories, introducing tariff reductions on imported British spirits including whisky, beer, and gin, alongside adjustments for automobiles.",
+    "who_what": "The Indian government notified tariff cuts on UK imports under bilateral trade pact concessions.",
+    "when_where": "January 1, 2027, India and the United Kingdom.",
+    "how_why": "Implemented as a scheduled phase of the bilateral trade agreement independent of separate industry disputes.",
+    "details_extra": "Officials clarified that the tariff adjustments are executed strictly per the established trade pact schedule and operate independently of separate bilateral discussions regarding Scotch whisky frameworks.",
+    "dropped_sources": [],
+    "perspectives_analysis": "BusinessLine emphasizes the broad commercial breadth of the notification spanning over 11,000 product categories and specific spirit concessions. Hindustan Times reinforces the administrative positioning, explicitly separating the schedule implementation from ongoing bilateral spirits disputes.",
+    "why_it_matters": "Tariff reductions on imported alcoholic beverages and automobiles alter domestic market competition dynamics for consumer goods and signal progressive implementation of bilateral trade frameworks.",
+    "impact_points": [
+      {
+        "area": "Consumer Goods & Retail",
+        "detail": "Lower import tariffs will reduce retail prices for premium UK spirits such as whisky, beer, and gin."
+      },
+      {
+        "area": "Trade Relations",
+        "detail": "Adherence to phased concession timelines reinforces bilateral economic commitments between India and the UK."
+      }
+    ],
+    "watch_next": "Market reception by domestic beverage manufacturers and import volume trends for UK spirits throughout 2027.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "2cc61e214e8bd95f": {
+    "id": "live-e84e39a4b3dc",
+    "essence": "According to ICRA projections, India's data centre capacity is anticipated to double by 2030, driven by escalating digitalization, cloud adoption, and localized data storage mandates.",
+    "who_what": "Rating agency ICRA forecasts substantial growth in India's data centre infrastructure.",
+    "when_where": "December 2026, India.",
+    "how_why": "Driven by rising digital consumption, enterprise cloud migration, and infrastructure investments.",
+    "details_extra": "The anticipated expansion underscores heavy industrial demand for secure, high-capacity digital infrastructure and continuous power supply to support hyperscale facilities.",
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Rapid data centre expansion underpins India's digital economy, creating heavy demand for commercial real estate, robust power supply, and advanced cooling technologies.",
+    "impact_points": [
+      {
+        "area": "Power & Utilities",
+        "detail": "Surging data centre loads will require massive scaling of uninterrupted, green energy procurement."
+      },
+      {
+        "area": "Real Estate & Tech Infrastructure",
+        "detail": "Capital expenditure in specialized construction and server hardware manufacturing will accelerate."
+      }
+    ],
+    "watch_next": "CapEx announcements by major hyperscalers and state-level policy incentives for green data centres.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "cbfb462fb0610c13": {
+    "id": "live-96a1ad647023",
+    "essence": "The National Security Agency has urged corporations to fast-track encryption upgrades, citing mounting risks that artificial intelligence capabilities will soon compromise the cryptographic foundations securing modern internet infrastructure.",
+    "who_what": "The US National Security Agency (NSA) urged corporate entities to accelerate internet security encryption upgrades.",
+    "when_where": "Announced on December 31, 2026, impacting US and global technological infrastructure.",
+    "how_why": "Triggered by rising concerns that rapid advancements in artificial intelligence will enable the decryption of existing internet security protocols.",
+    "details_extra": [
+      "The warning underscores a growing defensive race between advancing AI computational power and cybersecurity standards."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Encryption forms the bedrock of global digital commerce, cloud computing, and secure communications. A transition failure to post-quantum or advanced resilient cryptography exposes critical corporate and state networks to widespread surveillance and data breaches.",
+    "impact_points": [
+      {
+        "area": "Cybersecurity",
+        "detail": "Forces accelerated enterprise migration toward advanced cryptographic standards."
+      },
+      {
+        "area": "Tech Infrastructure",
+        "detail": "Highlights vulnerabilities in internet security systems against AI-driven threats."
+      }
+    ],
+    "watch_next": "Enterprise adoption rates of next-generation encryption protocols and subsequent NSA compliance guidelines.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "0b7a14e1842c3ba5": {
+    "id": "live-ce056390fd6d",
+    "essence": "Market analysts are evaluating Advanced Micro Devices and Nvidia for 2027 performance, noting that AMD shares more than doubled in 2026 while Nvidia experienced a nearly 28 percent slump, though experts maintain a preference for Nvidia.",
+    "who_what": "Market experts compared AI chip stocks AMD and Nvidia for investment potential heading into 2027.",
+    "when_where": "Published on December 31, 2026, focusing on the US stock market.",
+    "how_why": "Driven by contrasting 2026 stock trajectories, where AMD shares more than doubled and Nvidia stock dropped nearly 28 per cent.",
+    "details_extra": [
+      "Despite Nvidia's share price slump in 2026, analysts continue to favour the company over AMD for the upcoming year."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Semiconductor hardware remains the primary bottleneck and value driver for global artificial intelligence deployment. Diverging stock performances dictate capital allocation trends across heavy technology portfolios.",
+    "impact_points": [
+      {
+        "area": "Semiconductors",
+        "detail": "Shifts valuation perspectives between market leader Nvidia and challenger AMD."
+      },
+      {
+        "area": "Equities",
+        "detail": "Provides portfolio rebalancing signals for technology sector investors entering 2027."
+      }
+    ],
+    "watch_next": "Quarterly earnings reports and market share metrics for AI accelerators from both chipmakers in 2027.",
+    "happening": "Market experts are comparing AMD and Nvidia as AI chip investment options for 2027, following a 2026 where AMD shares more than doubled and Nvidia slumped nearly 28 per cent, with analysts ultimately favouring Nvidia.",
+    "why_happening": "Extreme divergence in 2026 equity performance—driven by valuation adjustments, supply dynamics, and competitive positioning—has prompted a reassessment of AI hardware investment strategies for 2027.",
+    "investment_lens": "Investors face a strategic choice between AMD's aggressive share price momentum in 2026 and expert consensus favoring Nvidia's structural market position for 2027, requiring careful risk-reward assessment in the AI semiconductor space.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "eaef627d0fa2888b": {
+    "id": "live-fe4c8cebd024",
+    "essence": "A retrospective review highlights the prominent personalities across politics, protest movements, sports, and cinema who shaped global and domestic narratives throughout the year 2026.",
+    "who_what": "The Hindu published a retrospective feature detailing the defining figures of 2026.",
+    "when_where": "Published on December 31, 2026, covering prominent international and domestic domains.",
+    "how_why": "Compiled to encapsulate the individuals who drove significant cultural, political, and societal developments over the course of the year.",
+    "details_extra": [
+      "The retrospective spans diverse fields including civil activism, competitive sports, governance, and the cinematic arts."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Annual retrospectives capture the socio-political and cultural shifts that influence public sentiment and future policy directions.",
+    "impact_points": [
+      {
+        "area": "Culture & Society",
+        "detail": "Documents key figures influencing public discourse and popular culture."
+      }
+    ],
+    "watch_next": "Year-end cultural retrospectives and prognostications for 2027 leadership trends.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
   }
 }
