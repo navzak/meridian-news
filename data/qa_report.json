@@ -1,67 +1,43 @@
 {
-  "edition_id": "2026-12-30-pm",
-  "generated_label_ist": "30 Dec 2026, 20:27 IST",
-  "delay_from_build_window_min": 47.1,
-  "total_stories": 250,
+  "edition_id": "2026-12-31-am",
+  "generated_label_ist": "31 Dec 2026, 06:42 IST",
+  "delay_from_build_window_min": 57.6,
+  "total_stories": 235,
   "top_count": 24,
-  "ai_synthesized_count": 23,
-  "synthesis_failed_count": 1,
+  "ai_synthesized_count": 24,
+  "synthesis_failed_count": 0,
   "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
   "topic_distribution_top": {
     "india": 4,
-    "international": 5,
-    "aviation": 3,
-    "industrial": 3,
-    "culture": 1,
-    "markets": 3,
     "economy": 3,
-    "tech": 2
+    "international": 5,
+    "industrial": 3,
+    "aviation": 3,
+    "markets": 3,
+    "tech": 2,
+    "culture": 1
   },
   "defence_mil_aviation_top": 2,
   "research_white_papers_top": 1,
-  "multi_view_count": 41,
-  "noise_dropped": 21,
-  "issue_count": 4,
+  "multi_view_count": 36,
+  "noise_dropped": 3,
+  "issue_count": 1,
   "issues": [
-    {
-      "sev": "critical",
-      "check": "synthesis_missing",
-      "count": 1,
-      "items": [
-        "#5 PM Modi targets Opposition over ‘lies’ during tribal we"
-      ]
-    },
-    {
-      "sev": "critical",
-      "check": "year_hallucination",
-      "count": 1,
-      "items": [
-        "#12 mentions '2025' (Charity Commissioner seeks records of Neville)"
-      ]
-    },
-    {
-      "sev": "moderate",
-      "check": "duplicate_alt_urls_top24",
-      "count": 1,
-      "items": [
-        "#5 shares Economic Times URL with #1"
-      ]
-    },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 12,
+      "count": 11,
       "items": [
-        "#5 (0w) PM Modi targets Opposition over ‘lies’ during trib",
-        "#10 (38w) Air India introduces specialised pharma cargo serv",
-        "#13 (35w) How Etihad’s code-share deal could boost global ex",
-        "#14 (34w) 2 Taiwanese military jets catch fire after collidi",
-        "#16 (32w) Indian economy shows resilience; remains exposed t",
-        "#17 (27w) India's data centre race: The hidden materials cha",
-        "#18 (27w) Former Israeli PM Netanyahu refuses to vacate offi",
-        "#19 (27w) Ashwini Vaishnaw defends Railways Amendment Bill, ",
-        "#20 (32w) 27 debt mutual fund schemes with ₹4.18 lakh crore ",
-        "#22 (45w) Scaler commits ₹3,000 crore over 30 years to build"
+        "#5 (49w) Russia Touts New Peace Talks With Ukraine After Tr",
+        "#6 (43w) Yes Bank-SMBC deal: What investors need to know",
+        "#8 (35w) Air India Launches Dedicated Domestic Pharma Cargo",
+        "#10 (42w) Gold Wavers as Traders Look to Fed Minutes for Clu",
+        "#11 (47w) IAF choppers rescue 195 in Kashmir-Ladakh avalanch",
+        "#12 (35w) How Etihad’s code-share deal could boost global ex",
+        "#14 (36w) Chinese share in India's 4.9-MT finished steel imp",
+        "#16 (39w) IndiGo Directed to Refund Airfare for Unjustified ",
+        "#22 (39w) Why working professionals across Kerala and the Gu",
+        "#23 (25w) Center for Government - McKinsey"
       ]
     }
   ]

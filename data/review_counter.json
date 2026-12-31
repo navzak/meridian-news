@@ -1,10 +1,11 @@
 {
-  "completed": 3,
+  "completed": 4,
   "max_reviews": 5,
-  "last_report": "reports/review-2026-12-30-pm.md",
+  "last_report": "reports/review-2026-12-31-am.md",
   "reviewed_editions": [
     "2026-12-28-pm",
     "2026-12-30-am",
-    "2026-12-30-pm"
+    "2026-12-30-pm",
+    "2026-12-31-am"
   ]
 }
