@@ -1,54 +1,54 @@
 {
-  "updated_at_ist": "2026-12-31T20:27:23.289605+05:30",
-  "updated_label_ist": "31 Dec 2026, 20:27 IST",
+  "updated_at_ist": "2027-01-01T06:52:34.554607+05:30",
+  "updated_label_ist": "01 Jan 2027, 06:52 IST",
   "items": [
     {
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "value": "25,310",
-      "delta": "+0.92%",
-      "dir": "up",
+      "value": "25,079",
+      "delta": "-0.78%",
+      "dir": "down",
       "note": "NSE India benchmark · 31 Dec"
     },
     {
       "symbol": "^BSESN",
       "label": "Sensex",
-      "value": "82,115",
-      "delta": "+0.70%",
-      "dir": "up",
+      "value": "81,546",
+      "delta": "-0.77%",
+      "dir": "down",
       "note": "BSE 30-share index · 31 Dec"
     },
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "value": "7,295",
-      "delta": "-0.50%",
+      "value": "7,266",
+      "delta": "-0.90%",
       "dir": "down",
-      "note": "US large-cap benchmark · 31 Dec"
+      "note": "US large-cap benchmark · 01 Jan"
     },
     {
       "symbol": "INR=X",
       "label": "USD / INR",
-      "value": "₹93.46",
-      "delta": "-0.12%",
-      "dir": "down",
+      "value": "₹93.68",
+      "delta": "+0.12%",
+      "dir": "up",
       "note": "Spot exchange rate · 31 Dec"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent Crude",
-      "value": "$88.99",
-      "delta": "-1.29%",
-      "dir": "down",
-      "note": "ICE front-month barrel · 31 Dec"
+      "value": "$90.26",
+      "delta": "+0.12%",
+      "dir": "up",
+      "note": "ICE front-month barrel · 01 Jan"
     },
     {
       "symbol": "GC=F",
       "label": "Gold",
-      "value": "$3,584",
-      "delta": "-0.54%",
+      "value": "$3,589",
+      "delta": "-0.39%",
       "dir": "down",
-      "note": "COMEX spot/futures oz · 31 Dec"
+      "note": "COMEX spot/futures oz · 01 Jan"
     }
   ]
 }

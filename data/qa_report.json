@@ -1,8 +1,8 @@
 {
-  "edition_id": "2026-12-31-pm",
-  "generated_label_ist": "31 Dec 2026, 20:26 IST",
-  "delay_from_build_window_min": 46.7,
-  "total_stories": 249,
+  "edition_id": "2027-01-01-am",
+  "generated_label_ist": "01 Jan 2027, 06:51 IST",
+  "delay_from_build_window_min": 66.8,
+  "total_stories": 229,
   "top_count": 24,
   "ai_synthesized_count": 24,
   "synthesis_failed_count": 0,
@@ -10,50 +10,43 @@
   "topic_distribution_top": {
     "india": 4,
     "international": 5,
-    "aviation": 3,
     "industrial": 3,
-    "markets": 3,
+    "aviation": 3,
     "economy": 3,
+    "markets": 3,
     "tech": 2,
     "culture": 1
   },
   "defence_mil_aviation_top": 1,
   "research_white_papers_top": 1,
-  "multi_view_count": 36,
-  "noise_dropped": 26,
-  "issue_count": 3,
+  "multi_view_count": 46,
+  "noise_dropped": 23,
+  "issue_count": 2,
   "issues": [
-    {
-      "sev": "critical",
-      "check": "year_hallucination",
-      "count": 1,
-      "items": [
-        "#16 mentions '2025' (Iron ore production rises 56.5% since FY 2017)"
-      ]
-    },
     {
       "sev": "moderate",
       "check": "duplicate_alt_urls_top24",
-      "count": 1,
+      "count": 2,
       "items": [
-        "#8 shares Al Jazeera URL with #3"
+        "#3 shares DW URL with #1",
+        "#10 shares ABC News Australia URL with #9"
       ]
     },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 10,
+      "count": 12,
       "items": [
-        "#2 (46w) Russia, Ukraine enter 2-day New Year ceasefire, se",
-        "#11 (37w) Weather Disruptions: IndiGo Adds Six Flights Betwe",
-        "#14 (46w) As Adani faces foreign resistance, IndiGo plans UA",
-        "#18 (27w) Plain Facts: The data, charts and stories that exp",
-        "#19 (45w) India notifies second phase of UK trade pact conce",
-        "#20 (25w) India’s Data Centre Capacity To Double By 2030: IC",
-        "#21 (28w) US urges companies to accelerate efforts to upgrad",
-        "#22 (36w) US stock market: AMD vs Nvidia - which AI chip sto",
-        "#23 (25w) Center for Government - McKinsey",
-        "#24 (24w) Newsmakers of 2026"
+        "#1 (47w) IAF airlifts 36 people from avalanche-hit Gurez; s",
+        "#4 (49w) Petronet LNG declares force majeure for supplies t",
+        "#6 (42w) IndiGo to add 10 A321 XLR aircraft, expand long-ha",
+        "#7 (32w) Air India Introduces Dedicated Cargo Service For P",
+        "#13 (35w) From Business Class To Economy Middle Seat: How An",
+        "#14 (30w) India steps up domestic steel manufacturing push a",
+        "#15 (38w) Rupee ends 2026 down 4% against dollar after volat",
+        "#16 (35w) Jammu & Kashmir Avalanche Updates: PM Modi Speaks ",
+        "#19 (48w) Wanbury bets on new products; shares jump 10%",
+        "#20 (44w) TCS shares gain 3% ahead of January 12 results"
       ]
     }
   ]

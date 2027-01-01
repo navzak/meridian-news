@@ -4784,5 +4784,619 @@
     "why_happening": "",
     "investment_lens": "",
     "_model": "gemini-3.5-flash-lite"
+  },
+  "7e2dbce93c789ad2": {
+    "id": "live-1aa03932744a",
+    "essence": "In December 2026, the Indian Air Force deployed transport assets to airlift 36 people from avalanche-hit Gurez in Jammu and Kashmir's Bandipora district. A massive avalanche struck Gund Gul Sheikh village, prompting extensive search and rescue operations coordinated with military and civil authorities amidst severe weather conditions.",
+    "who_what": "The Indian Air Force and rescue teams airlifted and evacuated 36 people following a massive avalanche in Gurez.",
+    "when_where": "On December 31, 2026, in Gund Gul Sheikh village of Gurez valley, Bandipora district, Jammu and Kashmir.",
+    "how_why": "Heavy snowfall and adverse winter conditions triggered a severe avalanche that buried parts of the remote village, requiring urgent air-support and ground rescue missions.",
+    "details_extra": [
+      "Defense Minister Rajnath Singh stated that every possible assistance is being extended to the affected population.",
+      "Rescue operations faced intense operational challenges due to heavy snow accumulation and disrupted communications across the Himalayan region."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "Indian outlets emphasize the direct humanitarian relief and deployment speed of the IAF and ground forces. International outlets like Al Jazeera, DW, and The Guardian focus on the broader humanitarian crisis, reporting high casualty estimates and severe winter isolation across the region.",
+    "why_it_matters": "Demonstrates the strategic necessity of military logistics and heavy airlift capabilities for disaster management in remote Himalayan border regions.",
+    "impact_points": [
+      {
+        "area": "Defence Aviation",
+        "detail": "Highlights IAF operational readiness in high-altitude terrain search and rescue."
+      },
+      {
+        "area": "Disaster Management",
+        "detail": "Exposes vulnerabilities in remote Himalayan communication and rapid-response infrastructure."
+      }
+    ],
+    "watch_next": "Continuation of search operations, weather clearance updates, and official casualty assessments in Bandipora.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "16fdb329a4d2da03": {
+    "id": "live-7592ac936c30",
+    "essence": "In December 2026, U.S. President Donald Trump signed the Connected Vehicle Security Act, banning Chinese car sales, manufacturing, and imports in the United States until at least 2042. The legislation targets automotive parts and software linked to China, Russia, Iran, and North Korea, framing the measure around national security protection for domestic industries and manufacturing jobs.",
+    "who_what": "U.S. President Donald Trump signed legislation banning Chinese automotive sales, manufacturing, and imports for 15 years.",
+    "when_where": "On December 31, 2026, in the United States.",
+    "how_why": "Passed on national security and economic grounds to restrict foreign technology, protect domestic vehicle makers from cheap electric vehicles, and mitigate supply chain vulnerabilities.",
+    "details_extra": [
+      "The legislative action follows recent scrutiny over semiconductor chip diversions and involves restrictions on connected vehicle software linked to adversarial nations.",
+      "The sweeping move significantly impacts billions of dollars in prospective automotive trade between the U.S. and China, drawing sharp condemnation from Beijing."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "U.S. and Western media frame the bill as a necessary national security safeguard for domestic manufacturing and jobs. Asian reporting, particularly from SCMP and Taipei Times, highlights Beijing's swift condemnation and the severe disruption to cross-border trade flows.",
+    "why_it_matters": "Represents one of the most aggressive structural uncoupling maneuvers in decades within the global automotive and technology supply chains.",
+    "impact_points": [
+      {
+        "area": "Global Trade & Automotives",
+        "detail": "Restricts multi-billion-dollar market access for Chinese electric vehicles and automotive software."
+      },
+      {
+        "area": "Technology & Security",
+        "detail": "Deepens supply chain decoupling across connected vehicle hardware and software components."
+      }
+    ],
+    "watch_next": "Implementation of the law starting January 1, 2027, and potential retaliatory trade measures from Beijing.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "7cb88845bee57a85": {
+    "id": "live-6569cebfe454",
+    "essence": "In December 2026, a catastrophic avalanche struck Gund Gul Sheikh village in the Gurez valley of Jammu and Kashmir, resulting in 28 confirmed fatalities and leaving dozens feared trapped. Rescue efforts by the Army, IAF, NDRF, and local police were heavily impeded by severe winter weather, blocked access routes, and widespread communication breakdowns.",
+    "who_what": "An avalanche buried a remote J&K village, killing at least 28 people with dozens remaining missing.",
+    "when_where": "On December 31, 2026, in Gund Gul Sheikh village, Gurez valley, Jammu and Kashmir.",
+    "how_why": "Decades-heavy winter snowfall and extreme weather triggered the disaster, while communication failures delayed initial emergency reporting.",
+    "details_extra": [
+      "Access roads to the village had remained cut off for a week prior due to accumulating snow, compounding the difficulty of deploying heavy rescue machinery.",
+      "State ministers and disaster response forces mobilized multi-agency ground and air assets as information slowly emerged from the isolated terrain."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "Indian domestic coverage focuses extensively on the tactical bottlenecks hindering rescue teams, such as terrain and communication gaps. International outlets highlight the extreme severity of the winter storm and total village burial metrics.",
+    "why_it_matters": "Highlights critical infrastructure vulnerabilities in remote Himalayan settlements during extreme climatic events.",
+    "impact_points": [
+      {
+        "area": "Civil Administration",
+        "detail": "Exposes urgent need for resilient satellite communication and weather-hardened infrastructure in high-altitude zones."
+      }
+    ],
+    "watch_next": "Progress of multi-agency clearing operations and government relief disbursement packages.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "888d4709f24ad164": {
+    "id": "live-e41aa9024afd",
+    "essence": "In December 2026, Petronet LNG declared and renewed force majeure clauses affecting liquefied natural gas supplies to Indian state-owned firms IOCL, BPCL, and GAIL. The disruption stems from ongoing Middle East hostilities around the Strait of Hormuz and delayed shipments from primary supplier QatarEnergy, which reduced upcoming volumes significantly.",
+    "who_what": "Petronet LNG issued force majeure notices to Indian domestic buyers following supply contractions from Qatar.",
+    "when_where": "On December 31, 2026, affecting Indian energy importers.",
+    "how_why": "Regional conflict around the Hormuz shipping lanes and QatarEnergy cutting next year's contracted volumes by a third led to a shortfall nearing 75 cargoes.",
+    "details_extra": [
+      "Qatar has traditionally served as India's largest and most reliable long-term LNG supplier before current geopolitical conflicts disrupted maritime corridors.",
+      "Domestic downstream oil and gas marketing companies face immediate feedstock adjustments as import shortfalls persist."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "Indian business and financial media focus directly on domestic supply chain vulnerabilities, corporate impact on state-run energy retailers, and the strategic exposure of India's import-dependent gas grid.",
+    "why_it_matters": "Underscores acute energy security vulnerabilities for South Asian economies dependent on Middle Eastern maritime chokepoints.",
+    "impact_points": [
+      {
+        "area": "Oil & Gas / Energy",
+        "detail": "Severe volume cutbacks threaten downstream feedstock availability for major Indian refiners."
+      },
+      {
+        "area": "Supply Chain Logistics",
+        "detail": "Strait of Hormuz disruptions directly imperil long-term LNG contract execution."
+      }
+    ],
+    "watch_next": "Alternative spot-market cargo procurement strategies by Indian utilities and developments in Gulf shipping security.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "cd1832a955fe15f0": {
+    "id": "live-715acafa5810",
+    "essence": "Global oil prices and US Treasury yields surged following reports that US President Donald Trump is considering major military strikes against Iran. In response, Iranian Foreign Minister Abbas Araghchi declared that Tehran is fully prepared for war, warning against any renewed US military aggression and promising an immediate and unlimited response.",
+    "who_what": "US President Donald Trump is weighing new military strikes against Iran, prompting sharp reactions from Iranian Foreign Minister Abbas Araghchi.",
+    "when_where": "January 2027, involving the United States, Iran, and global financial markets.",
+    "how_why": "Oil prices jumped more than 6% and Treasury yields rose as traders reacted to the heightened risk of renewed hostilities and major combat operations in the Middle East.",
+    "details_extra": "Iranian Foreign Minister Abbas Araghchi stated that Tehran is 'loaded, locked' and more prepared for conflict than ever before, rejecting any concept of a limited war and warning Washington against further threats.",
+    "dropped_sources": [],
+    "perspectives_analysis": "UK's BBC News and Germany's DW emphasize the immediate economic shocks, reporting on the 6% jump in oil prices and European anxiety over a Middle East escalation. India Today and The Hindu highlight Foreign Minister Abbas Araghchi's defiant rhetoric and warnings to Washington, reflecting South Asian sensitivities to crude oil supply disruptions. Qatar's Al Jazeera frames the confrontation from a Global South lens, stressing Tehran's explicit threat of an 'immediate and unlimited response' to US aggression.",
+    "why_it_matters": "The escalation directly threatens global energy supplies and macro-financial stability, triggering immediate volatility in crude oil markets and US Treasury yields with spillover risks for emerging economies like India.",
+    "impact_points": [
+      {
+        "area": "Global Markets",
+        "detail": "Crude oil prices surged over 6% alongside rising US Treasury yields amid renewed geopolitical risk."
+      },
+      {
+        "area": "Middle East Security",
+        "detail": "Heightened risk of direct military confrontation between the US and Iran following threats of comprehensive retaliation from Tehran."
+      }
+    ],
+    "watch_next": "Monitor official White House statements regarding Middle East deployments and subsequent movements in international crude benchmarks.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "aff4ec33bfb3b6eb": {
+    "id": "live-4cc3c5d94321",
+    "essence": "IndiGo plans to add 10 Airbus A321 XLR aircraft to its fleet in 2027 to significantly expand its long-haul international network. The carrier has already deployed four existing A321XLR jets to operate long-haul routes connecting destinations such as Athens, Istanbul, and Amsterdam.",
+    "who_what": "Indian carrier IndiGo announced plans to integrate 10 Airbus A321 XLR aircraft into its operations to scale up global long-haul connectivity.",
+    "when_where": "December 2026 / 2027, India and international destinations including Athens, Istanbul, and Amsterdam.",
+    "how_why": "The airline is capitalizing on strong long-haul demand by utilizing narrowbody extra-long-range aircraft to economically serve European destinations.",
+    "details_extra": "The carrier sees significant strategic growth opportunities ahead as it broadens its international footprint beyond traditional regional networks.",
+    "dropped_sources": [
+      "ETHRWorld"
+    ],
+    "perspectives_analysis": "Indian financial and business dailies like Business Standard, Economic Times, Business Today, and BusinessLine focus on the strategic fleet expansion and the operational utility of narrowbody long-haul routes. Aerospace wire reports emphasize IndiGo's evolving global footprint and multi-year aircraft acquisition roadmap.",
+    "why_it_matters": "IndiGo's aggressive deployment of A321XLRs reshapes international aviation out of India, proving the economic viability of narrowbody aircraft on secondary European routes and challenging legacy international carriers.",
+    "impact_points": [
+      {
+        "area": "Aviation Fleet",
+        "detail": "Addition of 10 Airbus A321 XLR aircraft scheduled for 2027."
+      },
+      {
+        "area": "Network Expansion",
+        "detail": "Consolidation of long-haul routes linking Indian hubs to European cities like Athens, Istanbul, and Amsterdam."
+      }
+    ],
+    "watch_next": "Track delivery schedules for the A321XLR aircraft and the announcement of new European or West Asian long-haul city pairs.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "6e2959195dcaff8f": {
+    "id": "live-1e230f57ac58",
+    "essence": "Air India has introduced a dedicated domestic cargo service specifically targeted at transporting pharmaceutical products. The specialized logistics offering addresses the critical cold-chain and temperature-sensitive transport requirements of India's domestic pharma sector.",
+    "who_what": "Air India launched a specialized domestic cargo service tailored for pharmaceutical products.",
+    "when_where": "January 2027, India.",
+    "how_why": "The airline created the dedicated logistics vertical to capture high-value temperature-sensitive freight demand within the domestic market.",
+    "details_extra": "The rollout strengthens India's internal pharmaceutical supply chain by providing dependable air freight solutions for sensitive medical shipments.",
+    "dropped_sources": [
+      "Indian Aviation News Net"
+    ],
+    "perspectives_analysis": "Regional and aerospace industry reports from Deccan Chronicle and The News Mill focus on the operational utility of the new pharma-focused freight service within India's domestic logistics ecosystem.",
+    "why_it_matters": "Dedicated pharma logistics enhance the reliability of India's domestic medical supply chain, reinforcing the country's status as a global healthcare manufacturing hub through improved domestic infrastructure.",
+    "impact_points": [
+      {
+        "area": "Supply Chain",
+        "detail": "Dedicated air cargo handling for temperature-sensitive pharmaceutical goods."
+      },
+      {
+        "area": "Aviation Services",
+        "detail": "Expansion of Air India's domestic cargo utility and vertical-specific offerings."
+      }
+    ],
+    "watch_next": "Observe industry uptake and potential expansion of specialized cold-chain infrastructure across Air India's broader domestic cargo network.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "eae1847e4c030f31": {
+    "id": "live-aa5da01ab38b",
+    "essence": "Cuban President Miguel Díaz-Canel vowed that his country will never surrender in the face of mounting pressure from Washington. Meanwhile, the US Embassy in Havana issued a fresh administrative advisory, and President Donald Trump urged federal enforcement of the Cold War-era Communist Control Act against entities tied to the Cuban regime.",
+    "who_what": "Cuban President Miguel Díaz-Canel rejected US political pressure while the US administration advanced fresh measures against Havana.",
+    "when_where": "December 2026, Havana, Cuba and Washington, D.C., United States.",
+    "how_why": "Political tensions escalated as Washington advanced fresh advisories and legal probes targeting Cuban communist networks amid ongoing fuel shortages on the island.",
+    "details_extra": "Bloomberg noted that extreme gasoline shortages in Cuba continue to hinder the distribution of food and humanitarian aid despite rising US export levels.",
+    "dropped_sources": [
+      "Frontline"
+    ],
+    "perspectives_analysis": "TIME and Bloomberg focus on the diplomatic friction, local economic realities, and fuel shortages hampering aid distribution in Cuba. The Taipei Times highlights Havana's defiant anti-imperialist stance, while The Hindu details the domestic US legal maneuvers involving Cold War-era legislation proposed by President Trump.",
+    "why_it_matters": "The hardening stance between Washington and Havana signals a potential return to aggressive Cold War-style sanctions, impacting Caribbean geopolitical stability and humanitarian logistics.",
+    "impact_points": [
+      {
+        "area": "Geopolitics",
+        "detail": "Renewed diplomatic confrontation and legal scrutiny by the US administration against Cuban state affiliations."
+      },
+      {
+        "area": "Local Economy",
+        "detail": "Severe gasoline shortages in Cuba restricting the internal distribution of essential goods and aid."
+      }
+    ],
+    "watch_next": "Monitor potential implementation of the Communist Control Act investigations and evolving fuel scarcity impacts in Havana.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "1413327d039de529": {
+    "id": "live-3d4217f55cd9",
+    "essence": "Russia and Ukraine enacted a temporary two-day New Year truce amid mutual accusations of violations and localized attacks. Concurrently, both nations executed a major prisoner-of-war exchange, returning a total of 700 detainees—350 from each side—to their homelands between December 30 and 31, 2026, even as hostilities and infrastructure disruptions persisted across border regions.",
+    "who_what": "Russian and Ukrainian authorities implemented a New Year truce and conducted a 700-person prisoner-of-war exchange amidst ongoing border strikes.",
+    "when_where": "December 30-31, 2026, along the Russia-Ukraine border regions and respective state territories.",
+    "how_why": "The brief humanitarian cessation and prisoner swap proceeded via bilateral arrangements despite ongoing military hostilities, reciprocal breach accusations, and sustained power infrastructure challenges.",
+    "details_extra": "The exchange involved Russian servicemen returning via aircraft to the Moscow Region after release from Kyiv-controlled territory, alongside corresponding Ukrainian prisoner releases.\n\nSimultaneous reports highlighted civilian casualties and power outages in regions like Kharkiv, underlining the fragile nature of the holiday ceasefire.",
+    "dropped_sources": [],
+    "perspectives_analysis": "TASS emphasizes the successful repatriation of Russian servicemen to Moscow, framing it as a disciplined state operation. Meduza highlights the stark contrast between ongoing deadly strikes and the declared truce. ABC News Australia and Japan Times focus on the concurrent prisoner exchange alongside civilian impact, power cuts, and mutual violations reported by both nations.",
+    "why_it_matters": "While holiday ceasefires and prisoner swaps demonstrate limited functional communication channels between Moscow and Kyiv, the persistent breach accusations and ongoing regional strikes confirm that foundational conflict drivers remain entirely unmitigated.",
+    "impact_points": [
+      {
+        "area": "Geopolitics",
+        "detail": "Highlights the narrow scope of humanitarian cooperation amid total strategic impasse."
+      },
+      {
+        "area": "Defense",
+        "detail": "Demonstrates continued active combat operations and localized artillery or drone strikes despite declared holiday lulls."
+      }
+    ],
+    "watch_next": "Monitoring whether subsequent planned truces for Orthodox Christian holidays hold or collapse under renewed escalation.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "00b42c1db74c9f29": {
+    "id": "live-f2fe96acd9ae",
+    "essence": "Russia and Ukraine commenced a 48-hour New Year ceasefire, marking the second holiday truce following a similar pause at Christmas, with a third scheduled for Orthodox Christmas in January 2027. Despite mutual accusations of violations and localized drone strikes—including incidents in Kharkiv—both warring parties successfully completed a major exchange of 700 prisoners of war, dividing the total evenly.",
+    "who_what": "Moscow and Kyiv enforced a two-day New Year ceasefire and completed a reciprocal exchange of 700 prisoners of war.",
+    "when_where": "Late December 2026, across the Russia-Ukraine theater.",
+    "how_why": "Diplomatic or military channels enabled structured holiday pauses and large-scale prisoner swaps despite intense baseline hostilities and ongoing front-line violations.",
+    "details_extra": "The 350-for-350 prisoner exchange represents one of the largest structured swaps of the protracted conflict.\n\nObservers noted that while sporadic shelling and drone attacks occurred, the 48-hour framework largely held compared to regular combat intensity.",
+    "dropped_sources": [],
+    "perspectives_analysis": "NPR outlines the sequence of holiday truces spanning Christmas, New Year, and upcoming Orthodox celebrations. France 24 and BBC News highlight that despite localized violations and fatalities in places like Kharkiv, the overall 48-hour truce largely held. ABC News Australia emphasizes the dual reality of broken truces and massive prisoner returns.",
+    "why_it_matters": "The sequencing of structured holiday truces paired with large prisoner exchanges provides a rare mechanism for humanitarian relief without altering the broader military trajectory of the war.",
+    "impact_points": [
+      {
+        "area": "Defense",
+        "detail": "Proves that operational channels for POW logistics remain functional even during active combat surges."
+      }
+    ],
+    "watch_next": "Execution and holding of the upcoming Orthodox Christmas ceasefire slated for January 2027.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "350d94305c59e7a4": {
+    "id": "live-3e0baa7dfa5b",
+    "essence": "United States authorities instituted a 15% import tariff on refined copper under Section 232 trade provisions, incorporating potential exemptions for strategic trade partners to retain diplomatic leverage. Indian trade analysts confirmed that the policy impact on India will be negligible, as Indian refined copper exports to the U.S. represent a minimal fraction of total outbound shipments.",
+    "who_what": "The U.S. government imposed a 15% tariff on refined copper imports, leaving room for trade partner negotiations.",
+    "when_where": "December 2026, impacting global metal trade flows and domestic markets including India and Taiwan.",
+    "how_why": "Washington utilized Section 232 trade authorities to protect domestic industries and enforce trade policy, affecting international metal pricing dynamics.",
+    "details_extra": "Indian copper exports to the U.S. are exceptionally small, with refined copper accounting for less than 0.5% of those volumes, insulating domestic producers from direct shocks.\n\nConversely, global copper price fluctuations sparked varying market reactions in related manufacturing equities.",
+    "dropped_sources": [],
+    "perspectives_analysis": "Japan Times and Taipei Times focus on the broader implementation of U.S. protectionist measures and inflationary concerns. BusinessLine and The Hindu concentrate on the localized perspective, assuring that India's minimal export exposure prevents direct economic headwinds. Mint evaluates the downstream equity impacts on domestic cable manufacturers dealing with shifting copper realisations and working capital requirements.",
+    "why_it_matters": "U.S. Section 232 tariff expansions reshape global metal supply chains and commodity pricing, though structural trade insulation shields specific emerging economies like India from direct disruption.",
+    "impact_points": [
+      {
+        "area": "Global Economy",
+        "detail": "Shifts international refined copper pricing benchmarks and trade routes."
+      },
+      {
+        "area": "Heavy Industry",
+        "detail": "Alters working capital needs and price realizations for downstream manufacturing sectors globally."
+      }
+    ],
+    "watch_next": "Potential bilateral trade exemptions negotiated by primary U.S. partner nations and subsequent global copper price trends.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "7a356131401c2ba1": {
+    "id": "live-8b2349c8a52d",
+    "essence": "Delhi Metro Rail Corporation extended train operations until 1:00 AM on New Year's Eve across all major corridors to accommodate late-night commuters, excluding the Airport Express line and the Magenta Line extension. Concurrently, broader economic policy developments saw authorities extend duty-free cotton imports through June 30, 2027, aimed at moderating input costs for domestic textile and apparel manufacturers.",
+    "who_what": "Delhi Metro extended late-night operational hours for New Year's Eve, while separate government measures extended duty-free cotton imports.",
+    "when_where": "New Delhi and national textile sectors, December 2026.",
+    "how_why": "Public transit adjustments were deployed to manage high volume festive crowds, while trade policy interventions sought to ease raw material pressures in heavy textile manufacturing.",
+    "details_extra": "The extended metro schedule covers all primary corridors to facilitate safe transit during public celebrations.\n\nThe cotton import duty waiver extension through mid-2027 provides structural relief to textile mills facing volatile input pricing.",
+    "dropped_sources": [
+      "BusinessLine"
+    ],
+    "perspectives_analysis": "NDTV and Economic Times provide localized operational reporting focused strictly on commuter convenience and transit schedules for urban New Year celebrations in Delhi.",
+    "why_it_matters": "Urban transit adjustments ensure public safety and crowd management during major celebrations, while parallel trade policy extensions safeguard industrial margins in key manufacturing sectors.",
+    "impact_points": [
+      {
+        "area": "Heavy Industry",
+        "detail": "Duty-free cotton extension lowers input costs across domestic textile and apparel industries."
+      }
+    ],
+    "watch_next": "Evaluation of urban transit crowd management effectiveness and subsequent textile sector cost trends.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "dfa808c9c3967f0c": {
+    "id": "live-af62392e8d9a",
+    "essence": "An international passenger who paid for business class accommodations on an IndiGo flight was downgraded and forced to travel in an economy middle seat, prompting public scrutiny over airline service reliability and passenger rights enforcement.",
+    "who_what": "An international flyer experienced a severe service failure on an IndiGo flight when booked business class seating was swapped for an economy middle seat.",
+    "when_where": "Reported on December 31, 2026, during an international flight operated by IndiGo.",
+    "how_why": "The carrier failed to provide the paid business class product, forcing the passenger into a standard economy middle seat.",
+    "details_extra": [
+      "Such downgrades highlight ongoing concerns regarding contractual service delivery and passenger compensation standards among commercial carriers."
+    ],
+    "dropped_sources": [
+      "ET Infra"
+    ],
+    "perspectives_analysis": "NDTV Profit and NDTV both highlighted the customer service failure and consumer grievance aspect of the downgraded international booking.",
+    "why_it_matters": "Service integrity issues on premium international routes affect carrier reputation and draw regulatory attention from aviation authorities.",
+    "impact_points": [
+      {
+        "area": "Passenger Rights",
+        "detail": "Underscores the need for strict enforcement of compensation and accountability when airlines fail to deliver booked premium seating."
+      }
+    ],
+    "watch_next": "Potential responses from civil aviation authorities or airline statements regarding compensation.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "d13a4d33ce75cea7": {
+    "id": "live-d6b9ad9f4f89",
+    "essence": "India is intensifying its domestic steel manufacturing push as finished steel imports surge by 33.3%, intensifying pressure on local mills and prompting government policy reviews to protect domestic industrial capacity.",
+    "who_what": "Indian steel manufacturers and policymakers face a 33.3% surge in finished steel imports, triggering a renewed push for domestic production capabilities.",
+    "when_where": "Reported on January 1, 2027, concerning the Indian industrial and manufacturing sector.",
+    "how_why": "Rising finished steel imports are undercutting local output, forcing an acceleration of domestic manufacturing initiatives to safeguard heavy industry.",
+    "details_extra": [
+      "The surge in foreign steel entering the market threatens domestic market share and profit margins for domestic heavy industrial producers."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "ET Manufacturing focuses entirely on the industrial implications of surging finished steel imports on domestic factory output.",
+    "why_it_matters": "Steel is a vital foundational input for infrastructure, defense, and construction; heavy reliance on imports poses strategic economic risks.",
+    "impact_points": [
+      {
+        "area": "Heavy Industry",
+        "detail": "Heightened competition from imports challenges domestic mill margins and accelerates calls for protective trade measures."
+      }
+    ],
+    "watch_next": "Potential trade defense measures, anti-dumping duties, or policy incentives for domestic steel mills.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "78b4b727f90e7f13": {
+    "id": "live-308687226159",
+    "essence": "The Indian rupee concluded 2026 with a 4 percent annual decline against the US dollar, settling at ₹93.46 after staging a late-year recovery from a record low of ₹96.96 reached in May amid oil shocks and capital outflows.",
+    "who_what": "The Indian rupee registered its ninth consecutive annual drop, finishing 2026 down 4 percent against the US dollar.",
+    "when_where": "Closed on December 31, 2026, in Indian foreign exchange markets.",
+    "how_why": "The currency faced intense pressure during the first half of the year due to an oil shock and foreign capital outflows, before recovering via RBI interventions and improving external dynamics.",
+    "details_extra": [
+      "The rupee touched an all-time low of ₹96.96 per dollar in May 2026 before trimming losses to close the year at ₹93.46."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "BusinessLine and The Hindu both reported on the currency's annual 4 percent depreciation and its late-year recovery from record lows, noting RBI interventions and external economic drivers.",
+    "why_it_matters": "Exchange rate volatility directly impacts import bills, inflation, and foreign portfolio flows into the Indian economy.",
+    "impact_points": [
+      {
+        "area": "Foreign Exchange",
+        "detail": "Ninth successive annual decline highlights structural external headwinds managed closely by central bank interventions."
+      }
+    ],
+    "watch_next": "Forex market opening trends in early 2027 and RBI reserve management strategies.",
+    "happening": "The Indian rupee ended 2026 down 4% against the US dollar at ₹93.46 after recovering from a record low of ₹96.96 in May.",
+    "why_happening": "Depreciation was driven by an oil shock, foreign capital outflows, and currency volatility, partially offset later by RBI interventions and improving external dynamics.",
+    "investment_lens": "Currency volatility affects import-heavy sectors and foreign institutional investor returns, requiring careful hedging strategies against dollar strength.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "474be47a6f80f241": {
+    "id": "live-500cfa779169",
+    "essence": "Prime Minister Narendra Modi spoke with Jammu and Kashmir Chief Minister Omar Abdullah and Lieutenant Governors regarding a severe avalanche crisis in Gurez that has threatened dozens of lives amid heavy snowfall and treacherous terrain.",
+    "who_what": "Prime Minister Modi coordinated with J&K Chief Minister Omar Abdullah and Lt Governors over rescue operations following a major avalanche.",
+    "when_where": "Reported on December 31, 2026, in Jammu and Kashmir, including the Gurez sector.",
+    "how_why": "Heavy snowfall and difficult terrain severely hampered rescue efforts after an avalanche potentially trapped around 60 people.",
+    "details_extra": [
+      "Chief Minister Omar Abdullah's office confirmed close monitoring of the crisis as coordination and rescue teams deployed to the ground."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "NDTV and Hindustan Times both covered the critical avalanche situation in Jammu and Kashmir, emphasizing rescue challenges, heavy snowfall, and high-level administrative coordination.",
+    "why_it_matters": "Extreme weather events in sensitive Himalayan border regions require rapid civil-military disaster response and federal coordination.",
+    "impact_points": [
+      {
+        "area": "Disaster Management",
+        "detail": "Harsh winter weather and difficult terrain test the speed and effectiveness of regional and national rescue deployment."
+      }
+    ],
+    "watch_next": "Ongoing search and rescue updates from ground coordination teams in Gurez and weather forecasts.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "8bf413654efd428c": {
+    "id": "live-ab71b0ead64a",
+    "essence": "Indian benchmark indices Sensex and Nifty broke a decade-long consecutive winning streak, closing 2026 down between 3% and 4% despite a late recovery session on December 31. The BSE Sensex declined 3.6% to finish at 82,253.23, while the Nifty 50 slipped 3.33% to settle at 25,259.50. Concurrently, broader markets showed resilience, as the Nifty SmallCap index rose over 9% and the Midcap index ended slightly higher for the year.",
+    "who_what": "Indian equity benchmark indices Sensex and Nifty recorded annual losses, concluding a 10-year positive run.",
+    "when_where": "December 31, 2026, on Indian stock exchanges (BSE and NSE).",
+    "how_why": "Selling pressure across frontline equities drove benchmark indices down 3-4% over the full year 2026, despite a year-end rebound on Thursday where the BSE Sensex rose 702.77 points to close at 82,249.19.",
+    "details_extra": "The correction halts a prolonged secular bull run for India's primary indices, even as retail and small-cap interest kept select segments like the Nifty SmallCap index up by over 9% for the year.",
+    "dropped_sources": [],
+    "perspectives_analysis": "The Hindu and Mint both corroborate the 3% annual drop in frontline indices and the end of the 10-year winning run, highlighting index-specific closing metrics like the BSE Sensex finishing near 82,250 and Nifty near 25,259 following late-year session gains.",
+    "why_it_matters": "A break in a 10-year continuous winning streak for India's primary equity gauges marks a notable shift in institutional flows, valuation digestion, and macroeconomic pressures facing large-cap Indian corporations.",
+    "impact_points": [
+      {
+        "area": "Equities & Investor Sentiment",
+        "detail": "Frontline index contraction forces portfolio reallocation away from large-caps toward resilient mid and small-cap segments."
+      },
+      {
+        "area": "Macroeconomic Valuation",
+        "detail": "Signals a cooling off period after a decade of uninterrupted annual gains for the Sensex and Nifty."
+      }
+    ],
+    "watch_next": "Monitor institutional foreign portfolio investor (FPI) flows and corporate earnings trajectory entering early 2027 to gauge whether large-cap weakness persists.",
+    "happening": "Indian benchmark indices Sensex and Nifty concluded calendar year 2026 with losses of 3% to 4%, ending a 10-year consecutive winning streak despite a late session rebound.",
+    "why_happening": "Prolonged macroeconomic adjustments and shifting institutional capital allocation pressured frontline heavyweights throughout 2026, outweighing late December buying momentum.",
+    "investment_lens": "Investors face a shifting landscape where large-cap secular outperformance has paused, requiring closer evaluation of earnings growth versus stretched valuations in broader market segments.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "c9106ef477cb6e62": {
+    "id": "live-cf5bde1b2dc4",
+    "essence": "Tata Trusts has reportedly registered its opposition to proposed Reserve Bank of India oversight concerning the appointment of trustees. The charitable organization submitted that trusts of its nature are already regulated statutorily by the Charity Commissioner operating under the Maharashtra Public Trusts Act, signaling a jurisdictional pushback against expanded central bank financial sector governance into philanthropic entities.",
+    "who_what": "Tata Trusts opposed potential Reserve Bank of India oversight regarding trustee appointments.",
+    "when_where": "December 31, 2026, in India.",
+    "how_why": "Tata Trusts argued in its submission that charitable trusts are governed under the Maharashtra Public Trusts Act by the Charity Commissioner, rendering additional central bank regulation redundant or legally misaligned.",
+    "details_extra": "The regulatory friction highlights complex jurisdictional overlaps between state-level charitable trust governance and federal financial sector oversight frameworks.",
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Determines the boundaries of regulatory jurisdiction for major philanthropic institutions and sets a precedent for how public charitable trusts with vast economic footprints are overseen in India.",
+    "impact_points": [
+      {
+        "area": "Regulatory Governance",
+        "detail": "Tests the jurisdictional scope of RBI oversight over non-profit and charitable entities holding significant commercial assets."
+      }
+    ],
+    "watch_next": "Observe any formal clarifications or revised regulatory drafts from the RBI regarding governance frameworks for charitable trusts.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "9b386b0521ccabe0": {
+    "id": "live-3c008c272484",
+    "essence": "Shares of drugmaker Wanbury surged 10.05% on the National Stock Exchange to trade at ₹167.05 following strategic market optimism driven by the company's bets on new product launches. The stock advanced from its previous close of ₹151.80 as buyers responded favorably to the pharmaceutical firm's commercial pipeline expansion.",
+    "who_what": "Wanbury shares jumped over 10% on the NSE.",
+    "when_where": "December 31, 2026, on the National Stock Exchange (NSE), India.",
+    "how_why": "Investor sentiment rallied following company initiatives centered on new product introductions within its pharmaceutical portfolio.",
+    "details_extra": "The sharp intraday gain pushed the counter to ₹167.05 compared to the prior close of ₹151.80 by late afternoon trading.",
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Highlights localized investor appetite for mid-tier pharmaceutical counters executing new product strategies.",
+    "impact_points": [
+      {
+        "area": "Pharma Equities",
+        "detail": "Demonstrates positive market reception to product pipeline developments in smaller-cap pharmaceutical firms."
+      }
+    ],
+    "watch_next": "Track upcoming quarterly financial disclosures to verify if new product rollouts translate into top-line revenue growth.",
+    "happening": "Wanbury shares rallied 10.05% to reach ₹167.05 on the NSE.",
+    "why_happening": "Market participants bid up the stock due to strategic announcements regarding new pharmaceutical product offerings.",
+    "investment_lens": "Short-term momentum is driven by pipeline optimism; investors should monitor execution risks and margin sustainability before establishing long-term exposure.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "ba87371d5eb0b6a7": {
+    "id": "live-685315401038",
+    "essence": "Tata Consultancy Services (TCS) shares climbed 3% ahead of its scheduled October-December quarter financial performance announcement for FY27. India's premier IT services firm informed stock exchanges that it will release its third-quarter earnings results on January 12 after market hours, prompting pre-earnings buying activity.",
+    "who_what": "TCS shares gained 3% ahead of its Q3 FY27 earnings announcement.",
+    "when_where": "December 31, 2026, on Indian stock exchanges.",
+    "how_why": "Ahead of the officially communicated January 12 post-market hours result disclosure date, institutional and retail buying lifted the IT major's stock price by 3%.",
+    "details_extra": "As a bellwether for the Indian IT services sector, TCS results are closely watched for insights into global tech spending trends, client deal pipelines, and margin trajectories.",
+    "dropped_sources": [],
+    "perspectives_analysis": "",
+    "why_it_matters": "Sets the trading tone for the broader technology sector as the earnings season approaches, reflecting market expectations for tier-1 IT performance.",
+    "impact_points": [
+      {
+        "area": "IT Sector Equities",
+        "detail": "Pre-earnings accumulation in TCS buoys broader technology indices ahead of quarterly results."
+      }
+    ],
+    "watch_next": "Await the official Q3 FY27 financial results announcement on January 12, 2027, for definitive metrics on deal wins and revenue guidance.",
+    "happening": "TCS shares advanced 3% in anticipation of its upcoming quarterly earnings release.",
+    "why_happening": "Market positioning ahead of the January 12 earnings announcement drove buying interest in the IT major.",
+    "investment_lens": "Pre-earnings rallies elevate valuation expectations; investors should analyze commentary on discretionary tech spending and enterprise deal closures during the January 12 release.",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "aa46fc7b2a9c94e2": {
+    "id": "live-ddc8fbd70d98",
+    "essence": "A Bajaj scion emphasizes the necessity of understanding Generation Z consumer behaviors while positioning artificial intelligence as a vital growth enabler rather than a human replacement. Citing upcoming adoption metrics, data reveals that 92 percent of Indian knowledge workers and 93 percent of Indian business leaders expect near-term expansions in artificial intelligence utilization.",
+    "who_what": "A Bajaj scion discussed GenZ consumer trends and artificial intelligence integration.",
+    "when_where": "December 31, 2026, in India.",
+    "how_why": "By highlighting artificial intelligence as an operational enhancer, executives aim to navigate evolving workforce patterns and align with rising technological expectations among Indian professionals.",
+    "details_extra": [
+      "The commentary underscores a broader corporate focus on adapting to digital-native demographics and accelerating workplace automation safely."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "No external cross-border viewpoints or alternative country framing were present in the source material, maintaining a strictly domestic corporate focus.",
+    "why_it_matters": "Understanding shifting youth purchasing patterns combined with enterprise-level artificial intelligence adoption directly dictates future product development and operational strategies across Indian consumer markets.",
+    "impact_points": [
+      {
+        "area": "Enterprise Technology",
+        "detail": "Over 90 percent of local business leaders and knowledge workers plan to expand artificial intelligence use."
+      },
+      {
+        "area": "Consumer Markets",
+        "detail": "Aligning product portfolios with GenZ trends remains critical for sustaining long-term brand relevance."
+      }
+    ],
+    "watch_next": "Monitor subsequent corporate strategic shifts by legacy Indian industrial houses toward youth-oriented marketing and workflow automation.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "23135ae68a07e5dd": {
+    "id": "live-6add7a41d3ce",
+    "essence": "As consumer markets shift toward automated purchasing assistants, upcoming industry discussions are set to examine whether autonomous artificial intelligence agents or human consumers will drive future buying decisions. The capability of mobile-based artificial intelligence to autonomously compare goods, verify pricing, secure discounts, and process transactions introduces a paradigm shift for retail ecosystems.",
+    "who_what": "Techspectations 2027 will explore whether humans or artificial intelligence agents dictate future purchasing decisions.",
+    "when_where": "December 31, 2026.",
+    "how_why": "The transition is propelled by mobile-based artificial intelligence capabilities that streamline product comparison, price checking, offer unlocking, and payment completion independently.",
+    "details_extra": [
+      "The evolving retail landscape forces brands to rethink customer acquisition strategies when algorithms rather than people evaluate competing merchandise."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "The analysis centers entirely on technological progression and digital commerce evolution without involving conflicting geopolitical or international source frames.",
+    "why_it_matters": "The shift from human-driven shopping to autonomous algorithmic purchasing fundamentally alters retail marketing, customer relationship management, and digital payment infrastructure.",
+    "impact_points": [
+      {
+        "area": "Digital Commerce",
+        "detail": "Rise of mobile-based artificial intelligence agents handling end-to-end purchasing tasks."
+      },
+      {
+        "area": "Retail Strategy",
+        "detail": "Need for brands to optimize visibility for machine-driven comparison engines."
+      }
+    ],
+    "watch_next": "Observe outcomes from Techspectations 2027 regarding frameworks for agent-led retail transactions.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "101ff215e902c3b1": {
+    "id": "live-a0e259255f38",
+    "essence": "McKinsey & Company published research and white papers detailing strategic insights, though specific enterprise or macroeconomic indicators were absent from the release text.",
+    "who_what": "McKinsey & Company issued research and white paper documentation.",
+    "when_where": "December 31, 2026.",
+    "how_why": "Released as part of ongoing analytical publications tracking global and industrial trends.",
+    "details_extra": [
+      "The publication represents standard advisory output from the consultancy."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "Standard corporate advisory perspective without multi-source divergence.",
+    "why_it_matters": "Consultancy white papers often signal emerging regulatory, technological, or operational priorities for global enterprises.",
+    "impact_points": [],
+    "watch_next": "Track specific thematic releases from the consultancy for actionable industry data.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
+  },
+  "f51a1f92da530fae": {
+    "id": "live-d291eb804799",
+    "essence": "The United States government issued a formal warning to corporations regarding vulnerabilities in traditional public-key encryption methods. Prompted by recent mathematical breakthroughs achieved by frontier science and technology laboratories, the advisory highlights severe security risks posed by upcoming quantum computing capabilities to standard data protection frameworks.",
+    "who_what": "The United States government warned companies about cybersecurity risks to traditional encryption from quantum computing.",
+    "when_where": "December 31, 2026, in the United States.",
+    "how_why": "New mathematical discoveries by frontier science and technology laboratories revealed that existing public-key encryption methods are increasingly vulnerable to quantum compute decryption.",
+    "details_extra": [
+      "Organizations are urged to accelerate migration toward post-quantum cryptography to safeguard sensitive digital assets and long-term communications.",
+      "The warning reflects escalating urgency among national security and technology regulators regarding cryptographic obsolescence."
+    ],
+    "dropped_sources": [],
+    "perspectives_analysis": "The warning originates strictly from United States frontier science laboratories and federal advisories, focusing heavily on national and corporate infrastructure readiness.",
+    "why_it_matters": "Quantum decryption threats render current commercial and governmental data security architectures obsolete, mandating urgent structural overhauls in global cybersecurity protocols.",
+    "impact_points": [
+      {
+        "area": "Cybersecurity",
+        "detail": "Traditional public-key encryption methods face imminent obsolescence from quantum advancements."
+      },
+      {
+        "area": "Corporate Policy",
+        "detail": "Global enterprises must transition to post-quantum cryptographic standards to protect sensitive data."
+      }
+    ],
+    "watch_next": "Track corporate compliance timelines and the release of standardized post-quantum encryption frameworks by standards bodies.",
+    "happening": "",
+    "why_happening": "",
+    "investment_lens": "",
+    "_model": "gemini-3.5-flash-lite"
   }
 }
