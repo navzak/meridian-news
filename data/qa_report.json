@@ -1,50 +1,60 @@
 {
-  "edition_id": "2027-01-02-am",
-  "generated_label_ist": "02 Jan 2027, 06:42 IST",
-  "delay_from_build_window_min": 57.5,
-  "total_stories": 209,
+  "edition_id": "2027-01-02-pm",
+  "generated_label_ist": "02 Jan 2027, 20:10 IST",
+  "delay_from_build_window_min": 30.3,
+  "total_stories": 182,
   "top_count": 24,
   "ai_synthesized_count": 24,
   "synthesis_failed_count": 0,
   "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
   "topic_distribution_top": {
-    "india": 4,
-    "international": 5,
-    "industrial": 3,
     "aviation": 3,
-    "economy": 4,
+    "international": 5,
+    "india": 4,
+    "industrial": 3,
+    "markets": 3,
+    "economy": 3,
     "tech": 2,
-    "markets": 3
+    "culture": 1
   },
   "defence_mil_aviation_top": 1,
   "research_white_papers_top": 1,
-  "multi_view_count": 42,
-  "noise_dropped": 26,
-  "issue_count": 2,
+  "multi_view_count": 44,
+  "noise_dropped": 24,
+  "issue_count": 3,
   "issues": [
+    {
+      "sev": "critical",
+      "check": "year_hallucination",
+      "count": 1,
+      "items": [
+        "#20 mentions '2024' (Every 1% rise in economic output translated i)"
+      ]
+    },
     {
       "sev": "moderate",
       "check": "duplicate_alt_urls_top24",
-      "count": 1,
+      "count": 2,
       "items": [
-        "#15 shares Al Jazeera URL with #12"
+        "#6 shares Kyiv Post URL with #2",
+        "#6 shares Japan Times URL with #2"
       ]
     },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 14,
+      "count": 11,
       "items": [
-        "#1 (45w) Gurez avalanches: IAF rescues 889 people; Army mob",
-        "#2 (49w) US and Israel launch new strikes on Iran as Middle",
-        "#5 (41w) Five taken to hospital after JetBlue plane slides ",
-        "#7 (41w) Who is Sajin Mangalathu? Air India's new Chief Dig",
-        "#9 (45w) 'Ayodhya Consecration Day' Marked On Kerala Calend",
-        "#10 (39w) RBI to issue ₹10 and ₹20 denomination notes with e",
-        "#11 (40w) New RBI rules from January 1: Key changes for bank",
-        "#12 (43w) Tornado Threat Sweeps Los Angeles With El Niño Sto",
-        "#13 (41w) India's own mobile phone brand to debut in 2027, s",
-        "#15 (45w) Southern California Faces Dangerous Flooding as Po"
+        "#10 (47w) Meet Vikram Misri, former Foreign Secretary who se",
+        "#11 (47w) 'No personal grievance': Ex-Union minister Karan S",
+        "#12 (49w) Army intensifies rescue operations in Gurez; IAF e",
+        "#13 (49w) Indian Railways to add 24 Amrit Bharat trains, boo",
+        "#14 (39w) India brings Iron and Steel Sector under Carbon Cr",
+        "#15 (45w) Government cuts windfall tax on diesel exports to ",
+        "#20 (48w) Every 1% rise in economic output translated into 1",
+        "#21 (31w) Center for Government - McKinsey",
+        "#22 (48w) Tesla Cybercabs block streets in three US cities o",
+        "#23 (42w) HLL becomes first healthcare CPSE to launch AI Cha"
       ]
     }
   ]

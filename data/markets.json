@@ -1,21 +1,21 @@
 {
-  "updated_at_ist": "2027-01-02T06:43:53.262371+05:30",
-  "updated_label_ist": "02 Jan 2027, 06:43 IST",
+  "updated_at_ist": "2027-01-02T20:11:40.000682+05:30",
+  "updated_label_ist": "02 Jan 2027, 20:11 IST",
   "items": [
     {
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "value": "25,310",
-      "delta": "+0.92%",
-      "dir": "up",
+      "value": "25,276",
+      "delta": "-0.14%",
+      "dir": "down",
       "note": "NSE India benchmark · 01 Jan"
     },
     {
       "symbol": "^BSESN",
       "label": "Sensex",
-      "value": "82,249",
-      "delta": "+0.86%",
-      "dir": "up",
+      "value": "82,155",
+      "delta": "-0.12%",
+      "dir": "down",
       "note": "BSE 30-share index · 01 Jan"
     },
     {
@@ -29,10 +29,10 @@
     {
       "symbol": "INR=X",
       "label": "USD / INR",
-      "value": "₹93.68",
-      "delta": "+0.12%",
-      "dir": "up",
-      "note": "Spot exchange rate · 01 Jan"
+      "value": "₹93.55",
+      "delta": "-0.14%",
+      "dir": "down",
+      "note": "Spot exchange rate · 02 Jan"
     },
     {
       "symbol": "BZ=F",
