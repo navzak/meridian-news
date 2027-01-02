@@ -1,52 +1,50 @@
 {
-  "edition_id": "2027-01-01-am",
-  "generated_label_ist": "01 Jan 2027, 06:51 IST",
-  "delay_from_build_window_min": 66.8,
-  "total_stories": 229,
+  "edition_id": "2027-01-02-am",
+  "generated_label_ist": "02 Jan 2027, 06:42 IST",
+  "delay_from_build_window_min": 57.5,
+  "total_stories": 209,
   "top_count": 24,
   "ai_synthesized_count": 24,
   "synthesis_failed_count": 0,
-  "synthesis_model": "gemini-3.5-flash-lite",
+  "synthesis_model": "gemini-3.5-flash, gemini-3.5-flash-lite",
   "topic_distribution_top": {
     "india": 4,
     "international": 5,
     "industrial": 3,
     "aviation": 3,
-    "economy": 3,
-    "markets": 3,
+    "economy": 4,
     "tech": 2,
-    "culture": 1
+    "markets": 3
   },
   "defence_mil_aviation_top": 1,
   "research_white_papers_top": 1,
-  "multi_view_count": 46,
-  "noise_dropped": 23,
+  "multi_view_count": 42,
+  "noise_dropped": 26,
   "issue_count": 2,
   "issues": [
     {
       "sev": "moderate",
       "check": "duplicate_alt_urls_top24",
-      "count": 2,
+      "count": 1,
       "items": [
-        "#3 shares DW URL with #1",
-        "#10 shares ABC News Australia URL with #9"
+        "#15 shares Al Jazeera URL with #12"
       ]
     },
     {
       "sev": "polish",
       "check": "dek_under_50_words",
-      "count": 12,
+      "count": 14,
       "items": [
-        "#1 (47w) IAF airlifts 36 people from avalanche-hit Gurez; s",
-        "#4 (49w) Petronet LNG declares force majeure for supplies t",
-        "#6 (42w) IndiGo to add 10 A321 XLR aircraft, expand long-ha",
-        "#7 (32w) Air India Introduces Dedicated Cargo Service For P",
-        "#13 (35w) From Business Class To Economy Middle Seat: How An",
-        "#14 (30w) India steps up domestic steel manufacturing push a",
-        "#15 (38w) Rupee ends 2026 down 4% against dollar after volat",
-        "#16 (35w) Jammu & Kashmir Avalanche Updates: PM Modi Speaks ",
-        "#19 (48w) Wanbury bets on new products; shares jump 10%",
-        "#20 (44w) TCS shares gain 3% ahead of January 12 results"
+        "#1 (45w) Gurez avalanches: IAF rescues 889 people; Army mob",
+        "#2 (49w) US and Israel launch new strikes on Iran as Middle",
+        "#5 (41w) Five taken to hospital after JetBlue plane slides ",
+        "#7 (41w) Who is Sajin Mangalathu? Air India's new Chief Dig",
+        "#9 (45w) 'Ayodhya Consecration Day' Marked On Kerala Calend",
+        "#10 (39w) RBI to issue ₹10 and ₹20 denomination notes with e",
+        "#11 (40w) New RBI rules from January 1: Key changes for bank",
+        "#12 (43w) Tornado Threat Sweeps Los Angeles With El Niño Sto",
+        "#13 (41w) India's own mobile phone brand to debut in 2027, s",
+        "#15 (45w) Southern California Faces Dangerous Flooding as Po"
       ]
     }
   ]
